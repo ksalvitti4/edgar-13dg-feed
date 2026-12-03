@@ -24,6 +24,13 @@ only the ones under your cutoff, and writes these RSS feeds to docs/:
                     2+ insiders within 30 days, or one large purchase
     uplisting.xml   companies moving up from OTC or a foreign exchange to NYSE /
                     Nasdaq (8-A12B, Form 10 from OTC banks, 40FR12B, 20FR12B)
+    divest.xml      8-Ks where a small company sells, agrees to sell, or exits a
+                    business, segment or subsidiary (Items 1.01, 2.01, 2.05,
+                    7.01, 8.01). Whole-company sales and financing don't count.
+    mixshift.xml    "good co / bad co" setups: each new small-cap 10-Q / 10-K's
+                    segment note is read, and the filing is posted when growing
+                    segments are taking share from a slower core business while
+                    total revenue grows modestly (rules in segment_mix.py).
     index.html      a page listing everything
 
 13D/13G filings whose market cap can't be found are KEPT and marked
@@ -59,6 +66,11 @@ from email.utils import format_datetime
 from html import escape, unescape
 from pathlib import Path
 
+try:                     # segment mix-shift rules (shared with the Investment Universe refresh)
+    import segment_mix
+except ImportError:      # pragma: no cover
+    segment_mix = None
+
 # ----------------------------------------------------------------- settings
 USER_AGENT = os.environ.get("SEC_USER_AGENT", "").strip()
 MAX_CAP = float(os.environ.get("MAX_MARKET_CAP") or 500_000_000)
@@ -73,6 +85,9 @@ CAPITAL_REPEAT_DAYS = 180   # don't re-post the same capital tag for an issuer
 PROXY_REPEAT_DAYS = 60      # don't re-post proxy-fight filings for an issuer
 HISTORY_8K_SCANS = 12       # max older 8-Ks to read per issuer for stacking
 DOC_BUDGET = int(os.environ.get("DOC_BUDGET") or 900)  # filing-document reads per run
+MIX_BUDGET = int(os.environ.get("MIX_BUDGET") or 150)  # 10-Q / 10-K segment reads per run
+MIX_KEEP_DAYS = 120         # mix-shift ideas stay in their feed this long
+MIX_FORMS = {"10-Q": 5, "10-K": 3}  # periodic reports read for segment mix shifts
 
 # Insider buying (Form 4). Purchases are open-market buys (code P) by an
 # officer or director; buys tied to an offering or private placement don't count.
@@ -101,7 +116,9 @@ EVENT_FORMS = {"8-K": 6, "SC TO-I": 2, "PREC14A": 1, "DEFC14A": 1, "DFAN14A": 3,
 PROXY_FORMS = {"PREC14A", "DEFC14A", "DFAN14A"}
 FORM10_FORMS = {"10-12B", "10-12G"}       # registration of a new company (spin-offs, OTC banks)
 LISTING_FORMS = {"8-A12B", "40FR12B", "20FR12B"}  # registration on a U.S. exchange
-SCAN_ITEMS = {"5.02", "1.01", "2.02", "7.01", "8.01"}  # 8-K items worth reading
+SCAN_ITEMS = {"5.02", "1.01", "2.01", "2.02", "2.05", "7.01", "8.01"}  # 8-K items worth reading
+CAP_ITEMS = {"1.01", "2.02", "7.01", "8.01"}              # read for capital allocation
+DIVEST_ITEMS = {"1.01", "2.01", "2.05", "7.01", "8.01"}   # read for divestitures / exits
 FUND_SICS = {"", "6722", "6726"}  # investment companies (interval funds, BDCs)
 SPAC_SIC = "6770"                 # blank checks
 ATOM = "{http://www.w3.org/2005/Atom}"
@@ -112,10 +129,12 @@ STRONG_CHANGE = {"13D", "13G→13D", "13D Item 4", "CEO change",
                  "Activist settlement", "Proxy fight", "Insider buying"}
 WEAK_CHANGE = {"CFO change", "Officer change", "Board change", "Uplisting"}
 STRONG_CAPITAL = {"Tender offer", "New buyback", "Buyback increase",
-                  "Special dividend", "Dividend initiation", "Strategic review", "Spin-off"}
-WEAK_CAPITAL = {"Capital allocation"}
+                  "Special dividend", "Dividend initiation", "Strategic review", "Spin-off",
+                  "Divestiture agreement", "Divestiture closed"}
+WEAK_CAPITAL = {"Capital allocation", "Segment exit"}
+DIVEST_TAGS = {"Divestiture agreement", "Divestiture closed", "Segment exit"}
 LEADERSHIP_TAGS = {"CEO change", "CFO change", "Officer change", "Board change"}
-CAPITAL_TAGS = (STRONG_CAPITAL | WEAK_CAPITAL) - {"Spin-off"}  # spin-offs get their own feed
+CAPITAL_TAGS = (STRONG_CAPITAL | WEAK_CAPITAL) - {"Spin-off"} - DIVEST_TAGS  # these get their own feeds
 
 FEEDS = {  # group -> (file, title)
     "13D": ("13d.xml", "Small-cap 13D filings"),
@@ -127,6 +146,7 @@ FEEDS = {  # group -> (file, title)
     "SPIN": ("spinoff.xml", "Spin-offs (Form 10 filings and small-cap announcements)"),
     "UPLIST": ("uplisting.xml", "Small-cap uplistings to NYSE / Nasdaq"),
     "INSIDER": ("insider.xml", "Small-cap insider buying (Form 4)"),
+    "DIVEST": ("divest.xml", "Small-cap divestitures and segment exits (8-K)"),
 }
 
 # ----------------------------------------------------------------- helpers
@@ -527,6 +547,59 @@ SPIN_NEGATION = re.compile(
     r"\bupdate|where to find|intends to file|proxy statement|Form 10\b", re.I)
 
 
+# Divestitures and segment exits. The same classifier runs in the Investment Universe
+# refresh (refresh_universe.py); keep them in step.
+_OWNER = r"(?:its|our|the company's|the registrant's)"
+_BIZ = (r"(?:business(?:es)?|segments?|divisions?|subsidiar(?:y|ies)|operations|unit|"
+        r"product lines?|brands?|portfolio)")
+_WORDS = r"(?:[\w&/,'().-]+\s+){0,8}?"
+DIVEST_RX = re.compile(
+    r"\b(?:sale|sell(?:ing|s)?|sold|divest(?:iture|ment|ed|ing|s)?|dispos(?:ition|al|ed|ing)|carve-?out)"
+    r"(?:\s+of)?\s+"
+    r"(?:(?:all|substantially all|a majority|\d+%)\s+(?:or substantially all\s+)?(?:of\s+)?)?"
+    r"(?:the\s+)?(?:(?:outstanding\s+)?(?:equity|assets|stock|shares|capital stock|"
+    r"membership interests?|interests?)\s+(?:of|in)\s+)?"
+    + _OWNER + r"\s+" + _WORDS + _BIZ + r"\b", re.I)
+EXIT_RX = re.compile(
+    r"\b(?:exit(?:ing|ed|s)?|wind(?:ing)?[- ]down|wound down|discontinu(?:e|ed|ing)|"
+    r"ceas(?:e|ed|ing)|shut(?:ting)?[- ]down)\b[^.]{0,40}?\b"
+    + _OWNER + r"\s+" + _WORDS + _BIZ + r"\b", re.I)
+DIVEST_NEG = re.compile(
+    r"\bin the event\b|\bif\b|\bwhether\b|no assurance|forward-looking|\bcould\b|\bmay\b|\bmight\b|"
+    r"covenant|restrict\w*|prohibit\w*|\bpermit\w*|change (?:in|of) control|"
+    r"potential|possible|explor\w*|evaluat\w*|consider\w*|strategic alternatives|"
+    r"\bto (?:the company|us|the registrant)\b|\bby (?:the company|us)\b|"
+    r"(?:company|we) (?:has |have )?(?:acquired|purchased|will acquire|agreed to acquire)|"
+    r"discontinued operations|results of operations|sale-?leaseback", re.I)
+CLOSED_RX = re.compile(r"\b(?:complet\w*|consummat\w*|closed|closing of|has sold|have sold|sold)\b", re.I)
+AGREED_RX = re.compile(r"\b(?:definitive|entered into|signed|agreement|agreed|will sell|to sell|"
+                       r"approved|announc\w*|decided|decision|plans? to|intends? to)\b", re.I)
+
+
+def classify_divest(text):
+    """Tags ("Divestiture closed", "Divestiture agreement", "Segment exit") with the sentence
+    that triggered each. Sales of the whole company, financing and boilerplate don't count;
+    "exploring a sale" belongs to the strategic-review tag in the capital feed."""
+    tags, snips = [], {}
+    for s in split_sentences(text):
+        if len(s) > 700 or DIVEST_NEG.search(s):
+            continue
+        if DIVEST_RX.search(s):
+            tag = ("Divestiture closed" if CLOSED_RX.search(s)
+                   else "Divestiture agreement" if AGREED_RX.search(s) else None)
+        elif EXIT_RX.search(s):
+            tag = "Segment exit"
+        else:
+            tag = None
+        if tag and tag not in tags:
+            tags.append(tag)
+            snips[tag] = s
+    if "Divestiture closed" in tags and "Divestiture agreement" in tags:
+        tags.remove("Divestiture agreement")
+        snips.pop("Divestiture agreement")
+    return tags, snips
+
+
 def item_502_text(text):
     """The Item 5.02 section(s) of an 8-K body."""
     text = re.split(r"Pursuant to the requirements of the Securities Exchange Act", text, flags=re.I)[0]
@@ -597,7 +670,7 @@ def scan_8k(cik, acc, items, scanned):
         main_text = html_to_text(sec_get(main[0])[:3_000_000]) if main else ""
         _doc_reads += 1
         ex_text = ""
-        if set(items) & {"1.01", "2.02", "7.01", "8.01"}:
+        if set(items) & (CAP_ITEMS | DIVEST_ITEMS):
             for u in exhibits:
                 ex_text += " " + html_to_text(sec_get(u)[:3_000_000])
                 _doc_reads += 1
@@ -615,9 +688,13 @@ def scan_8k(cik, acc, items, scanned):
         if m:
             result["tags"].append("Activist settlement")
             result["snips"]["Activist settlement"] = m
-    if set(items) & {"1.01", "2.02", "7.01", "8.01"}:
+    if set(items) & CAP_ITEMS:
         t, s = classify_capital(full)
         result["tags"] += t
+        result["snips"].update(s)
+    if set(items) & DIVEST_ITEMS:
+        t, s = classify_divest(full)
+        result["tags"] += [x for x in t if x not in result["tags"]]
         result["snips"].update(s)
     result["snips"] = {k: v[:400] for k, v in result["snips"].items()}
     scanned[acc] = result
@@ -1161,7 +1238,7 @@ def evaluate_stack(cik, now, signals, scanned):
     for acc, d, its in candidates[:HISTORY_8K_SCANS]:
         if _doc_reads >= DOC_BUDGET:
             return False
-        if change and not (set(its) & {"1.01", "2.02", "7.01", "8.01"}):
+        if change and not (set(its) & (CAP_ITEMS | DIVEST_ITEMS)):
             continue  # looking for capital signals
         if capital and not (set(its) & {"5.02", "1.01", "8.01"}):
             continue  # looking for change signals
@@ -1416,7 +1493,8 @@ def write_index(path, items, events, catalysts, insiders=()):
         f"<td>{escape('; '.join(p['role'] + ' ' + fmt_usd(p['usd']) for p in c['people'] if p['insider']))}</td>"
         "</tr>" for c in insiders)
     links = " · ".join(f'<a href="{fn}">{escape(t.replace("Small-cap ", ""))}</a>'
-                       for fn, t in [*FEEDS.values(), ("catalyst.xml", "Catalyst stacks")])
+                       for fn, t in [*FEEDS.values(), ("catalyst.xml", "Catalyst stacks"),
+                                     ("mixshift.xml", "Segment mix shifts")])
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     path.write_text(f"""<!doctype html><html><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -1435,7 +1513,7 @@ tr.conv td{{background:#fff4d6}} h3{{margin-top:32px}}
 <h3>Insider buying (officers and directors, last {INSIDER_WINDOW_DAYS} days)</h3>
 <div class="wrap"><table><tr><th>Flagged</th><th>Ticker</th><th>Issuer</th><th class=n>Size</th><th class=n>Total</th><th>Buyers</th></tr>
 {ins_rows or '<tr><td colspan=6>None yet</td></tr>'}</table></div>
-<h3>Leadership, activism, tender, capital allocation, spin-off and uplisting filings</h3>
+<h3>Leadership, activism, tender, capital allocation, spin-off, divestiture and uplisting filings</h3>
 <div class="wrap"><table><tr><th>Filed</th><th>Signals</th><th>Issuer</th><th>Ticker</th><th class=n>Size</th><th>Form</th></tr>
 {ev_rows or '<tr><td colspan=6>None yet</td></tr>'}</table></div>
 <h3>13D / 13G filings</h3>
@@ -1443,6 +1521,71 @@ tr.conv td{{background:#fff4d6}} h3{{margin-top:32px}}
 <div class="wrap"><table><tr><th>Filed</th><th>Form</th><th>Issuer</th><th>Ticker</th>
 <th class=n>Size</th><th class=n>% class</th><th>Filed by</th></tr>
 {''.join(rows)}</table></div></body></html>""", encoding="utf-8")
+
+
+# ------------------------------------------------------- segment mix shift
+def mix_title(m):
+    tick = f" ({m['ticker']})" if m.get("ticker") else ""
+    return f"[Mix shift] {m['issuer']}{tick} · {fmt_cap(m.get('cap'))} · {m['note']}"
+
+
+def mix_body(m):
+    rows = "".join(
+        f"<tr><td>{escape(r['segment'])}</td><td class=n>{escape(fmt_usd(r['rev']))}</td>"
+        f"<td class=n>{r['growth']:+.0%}</td><td class=n>{r['share_prior']:.0%} → {r['share']:.0%}</td>"
+        f"<td class=n>{(format(r['margin_prior'], '.0%') + ' → ' + format(r['margin'], '.0%')) if r.get('margin') is not None and r.get('margin_prior') is not None else '—'}</td></tr>"
+        for r in m["rows"])
+    return (f"<p><b>{escape(m['form'])}</b>, {m['months']} months to {escape(m['period_end'])} vs the same period a year "
+            f"earlier. Total segment revenue {m['total_growth']:+.0%}.</p>"
+            f"<table><tr><th>Segment</th><th class=n>Revenue</th><th class=n>Growth</th><th class=n>Share</th>"
+            f"<th class=n>Margin</th></tr>{rows}</table>"
+            f"<p>Check that the growth isn't an acquisition, and how much of the growing segments' "
+            f"profit reaches the consolidated line.</p>")
+
+
+def process_mixshift(tickers, caps, mixes, mixseen, now):
+    """Read the segment note of new small-cap 10-Qs and 10-Ks; post the mix shifts."""
+    get_text = lambda u: sec_get(u).decode("utf-8", "replace")
+    get_json = lambda u: json.loads(sec_get(u) or b"null")
+    reads = 0
+    for form_type, pages in MIX_FORMS.items():
+        print(f"Fetching {form_type} for segment mix shifts...")
+        filings = group_by_filing(fetch_current(form_type, pages))
+        new = [f for acc, f in filings.items() if acc not in mixseen]
+        print(f"  {len(filings)} filings, {len(new)} new")
+        for f in new:
+            acc, cik = f["acc"], f["issuer_cik"]
+            if f["form"].upper() != form_type or not tickers.get(cik):
+                mixseen[acc] = now.isoformat()      # amendments and unlisted companies
+                continue
+            if reads >= MIX_BUDGET:
+                break                               # not marked seen: picked up next run
+            cap, _ = get_cap(cik, tickers[cik], caps, now)
+            if cap is None or cap > MAX_CAP or is_fund_or_spac(cik, f["issuer"]):
+                mixseen[acc] = now.isoformat()
+                continue
+            reads += 1
+            try:
+                base = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{acc.replace('-', '')}/"
+                idx = get_json(base + "index.json") or {}
+                names = [i["name"] for i in idx.get("directory", {}).get("item", [])]
+                inst = [n for n in names if n.lower().endswith("_htm.xml")]
+                res = segment_mix.analyze(segment_mix.parse_instance(get_text(base + inst[0]))) if inst else None
+            except Exception as e:  # noqa: BLE001
+                print(f"  couldn't read segments for {acc}: {e}")
+                res = None
+            mixseen[acc] = now.isoformat()
+            if not res or not res["signal"]:
+                continue
+            rec = {"acc": acc, "cik": cik, "issuer": f["issuer"], "ticker": tickers[cik], "cap": cap,
+                   "form": form_type, "updated": now.isoformat(), "link": index_link(cik, acc),
+                   "note": res["note"], "months": res["months"], "period_end": res["period"][1],
+                   "total_growth": res["total_growth"],
+                   "rows": [{k: r[k] for k in ("segment", "rev", "growth", "share", "share_prior",
+                                                "margin", "margin_prior")} for r in res["rows"]]}
+            mixes[acc] = rec
+            print(f"  ★ {mix_title(rec)}")
+    print(f"  {reads} segment notes read")
 
 
 # ----------------------------------------------------------------- main
@@ -1581,6 +1724,9 @@ def process_events(tickers, events, seen, caps, signals, scanned, to_stack, name
                     groups.append("CAP")
                 if "Spin-off" in tags and not has_recent(signals, cik, "Spin-off", CAPITAL_REPEAT_DAYS, now, acc):
                     groups.append("SPIN")
+                if any(t in DIVEST_TAGS and not has_recent(signals, cik, t, CAPITAL_REPEAT_DAYS, now, acc)
+                       for t in tags):
+                    groups.append("DIVEST")
             elif form == "SC TO-I":
                 tags, groups = ["Tender offer"], ["TENDER"]
             elif form in PROXY_FORMS:
@@ -1627,6 +1773,8 @@ def main():
     seen4 = state.get("seen4", {})      # Form 4 acc -> date read (kept 10 days)
     f4_index = state.get("f4_index", {})  # daily-index date -> "pending"/"done"
     insiders = state.get("insiders", {})  # cik -> insider-buying feed record
+    mixes = state.get("mixes", {})      # acc -> mix-shift feed record
+    mixseen = state.get("mixseen", {})  # 10-Q / 10-K acc -> date read
 
     print("Loading ticker map...")
     tickers = load_tickers()
@@ -1661,6 +1809,12 @@ def main():
             to_stack.add(cik)
         insiders[cik] = rec
 
+    if segment_mix is not None:
+        try:
+            process_mixshift(tickers, caps, mixes, mixseen, now)
+        except Exception as e:  # noqa: BLE001  (never let this break the other feeds)
+            print(f"  Mix-shift step failed, skipped this run: {e}")
+
     print(f"Checking {len(to_stack)} issuers for catalyst stacks...")
     pending = []
     for cik in sorted(to_stack):
@@ -1692,6 +1846,8 @@ def main():
     seen4_cutoff = (now - timedelta(days=10)).isoformat()
     seen4 = {a: d for a, d in seen4.items() if d >= seen4_cutoff}
     f4_index = {d: v for d, v in f4_index.items() if d >= seen4_cutoff[:10]}
+    mixes = {k: v for k, v in mixes.items() if v["updated"] >= (now - timedelta(days=MIX_KEEP_DAYS)).isoformat()}
+    mixseen = {a: d for a, d in mixseen.items() if d >= cutoff}
 
     items = sorted(kept.values(), key=lambda x: x["updated"], reverse=True)
     evs = sorted(events.values(), key=lambda x: x["updated"], reverse=True)
@@ -1710,6 +1866,9 @@ def main():
     write_rss(DOCS / "catalyst.xml", "Small-cap catalyst stacks", cats,
               title_fn=catalyst_title, body_fn=catalyst_body,
               guid_fn=lambda c: f"{c['cik']}-{c['n']}")
+    write_rss(DOCS / "mixshift.xml", "Small-cap segment mix shifts (good co / bad co)",
+              sorted(mixes.values(), key=lambda x: x["updated"], reverse=True),
+              title_fn=mix_title, body_fn=mix_body)
     write_index(DOCS / "index.html", items, evs, cats, ins)
 
     STATE_FILE.parent.mkdir(exist_ok=True)
@@ -1717,9 +1876,9 @@ def main():
                                       "signals": signals, "scanned": scanned,
                                       "catalysts": catalysts, "pending": pending,
                                       "buys": buys, "seen4": seen4, "f4_index": f4_index,
-                                      "insiders": insiders}, indent=1))
+                                      "insiders": insiders, "mixes": mixes, "mixseen": mixseen}, indent=1))
     print(f"Done. {len(items)} 13D/G filings, {len(evs)} events, {len(cats)} catalyst stacks, "
-          f"{len(ins)} insider-buying flags. {_doc_reads} documents read.")
+          f"{len(ins)} insider-buying flags, {len(mixes)} mix shifts. {_doc_reads} documents read.")
 
 
 if __name__ == "__main__":

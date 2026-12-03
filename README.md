@@ -1,6 +1,6 @@
 # Small-cap 13D / 13G feed: setup guide
 
-This builds RSS feeds for 13Ds, 13Gs, CEO and board changes, activist settlements and proxy fights, issuer tender offers, capital allocation announcements, and a "catalyst stack" flag, all limited to companies under your market-cap cutoff. It also builds a simple web page listing the same filings. Everything runs free on GitHub. It updates every 2 hours on weekdays, and you read the results in Inoreader.
+This builds RSS feeds for 13Ds, 13Gs, CEO and board changes, activist settlements and proxy fights, issuer tender offers, capital allocation announcements, divestitures and segment exits, and a "catalyst stack" flag, all limited to companies under your market-cap cutoff. It also builds a simple web page listing the same filings. Everything runs free on GitHub. It updates every 2 hours on weekdays, and you read the results in Inoreader.
 
 Each item looks like this:
 
@@ -94,6 +94,8 @@ Add the catalyst feeds the same way:
 - `https://YOUR-USERNAME.github.io/edgar-13dg-feed/insider.xml` — officers and directors buying stock on the open market (Form 4): 2+ insiders in 30 days, or one large purchase
 - `https://YOUR-USERNAME.github.io/edgar-13dg-feed/spinoff.xml` — spin-off registrations (Form 10) showing the parent company and its size, plus small companies announcing a spin-off
 - `https://YOUR-USERNAME.github.io/edgar-13dg-feed/uplisting.xml` — companies moving to NYSE or Nasdaq from OTC or a foreign exchange (TSX, TSXV, CSE, ASX and others)
+- `https://YOUR-USERNAME.github.io/edgar-13dg-feed/divest.xml` — small companies selling, agreeing to sell, or exiting a business, segment or subsidiary (8-K)
+- `https://YOUR-USERNAME.github.io/edgar-13dg-feed/mixshift.xml` — "good co / bad co" setups found in new 10-Qs and 10-Ks (segment mix shifts)
 
 The page at `https://YOUR-USERNAME.github.io/edgar-13dg-feed/` shows the same filings as a table, if you'd rather browse that way.
 
@@ -146,14 +148,36 @@ The page at `https://YOUR-USERNAME.github.io/edgar-13dg-feed/` shows the same fi
 - **40FR12B / 20FR12B:** a foreign company (40FR12B is Canada) registering its shares for a U.S. listing. These show "cap unknown," because a brand-new U.S. ticker often maps to the wrong Yahoo quote, and the size cutoff isn't applied.
 - The item shows where the stock trades now and which exchange it's moving to, when the filing says.
 
+### Divestitures and segment exits
+
+- Reads 8-Ks with Items 1.01, 2.01 (completion of a sale), 2.05 (exit activities), 7.01 or 8.01, including press-release exhibits, and tags them:
+  - **Divestiture closed:** the company completed the sale of a business, segment, division or subsidiary.
+  - **Divestiture agreement:** it signed or announced an agreement to sell one.
+  - **Segment exit:** it decided to exit, wind down or shut down a business, segment or product line.
+- Only sales where the filing company is the **seller** count. Acquisitions, the sale of the whole company, stock offerings, sale-leasebacks, loan-covenant boilerplate, and "exploring a possible sale" (that's a strategic review, in the capital feed) are ignored. A sentence already describing the business as "discontinued operations" is a recap and is ignored too.
+- Each tag is posted once per 180 days per company.
+- Why it matters: selling or closing a money-losing segment raises earnings and cash flow the next quarter, and the trailing numbers that screens use won't show it for a year.
+- Divestitures count as a **capital** signal for the catalyst stack. Segment exits show in the timeline but don't qualify on their own.
+
+### Segment mix shifts (good co / bad co)
+
+- Every new 10-Q and 10-K from a listed company under the market-cap cutoff has its segment note read (the XBRL segment data, `segment_mix.py`). Up to 150 are read per run (`MIX_BUDGET`); the rest wait for the next run.
+- It's posted when, versus the same period a year earlier:
+  - the segments growing 15%+ together are now 10%+ of revenue and gained 3+ points of share,
+  - a segment that was 25%+ of revenue grew 10% or less (the slower core business), and
+  - total segment revenue grew 20% or less, so the shift is muted in the consolidated numbers.
+- The item shows each segment's revenue, growth, share of revenue and, where the filing tags segment profit, its margin a year ago and now. A segment that more than doubled is marked "possible acquisition".
+- Companies with a single segment are skipped. Items stay in the feed for 120 days.
+- The same rules run in the quarterly Investment Universe refresh, so change them in `segment_mix.py` (`GROW_MIN`, `COW_GROWTH_MAX`, `TOTAL_GROWTH_MAX` and the rest) and both follow.
+
 ### Catalyst stacking flag
 
 The script keeps a 12-month history of signals for each company, from these feeds and from the company's EDGAR filing history. A company lands in `catalyst.xml` when it has both:
 
 - a **change** signal: 13D, 13G→13D, 13D Item 4 tag, CEO change, activist settlement, proxy fight, or insider buying, and
-- a **capital** signal: tender offer, new buyback, buyback increase, special dividend, dividend initiation, strategic review, or spin-off.
+- a **capital** signal: tender offer, new buyback, buyback increase, special dividend, dividend initiation, strategic review, spin-off, or divestiture.
 
-Board, CFO and officer changes, uplistings, and "capital allocation" language show up in the timeline but don't qualify on their own, since they're too common. Each item shows the signal timeline and whether the company is actually spending on buybacks (from XBRL cash-flow data vs. the prior year). A company re-appears in the feed whenever a new signal is added to its stack.
+Board, CFO and officer changes, uplistings, segment exits, and "capital allocation" language show up in the timeline but don't qualify on their own, since they're too common. Each item shows the signal timeline and whether the company is actually spending on buybacks (from XBRL cash-flow data vs. the prior year). A company re-appears in the feed whenever a new signal is added to its stack.
 
 The script reads at most 900 filing documents per run (set with a `DOC_BUDGET` variable) plus up to 800 Form 4s (`FORM4_BUDGET`). Anything left over is picked up on the next run, so the first few runs after an upgrade take longer and fill in gradually.
 
