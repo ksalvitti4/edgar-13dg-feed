@@ -55665,6 +55665,229 @@
    "cap_src": "yahoo",
    "pct": 11.41,
    "event_date": "12/01/2026"
+  },
+  "0001193125-26-487571": {
+   "acc": "0001193125-26-487571",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1713407/000119312526487571/0001193125-26-487571-index.htm",
+   "updated": "2026-12-03T21:55:25-05:00",
+   "filers": [
+    "Brookfield Corp Ltd."
+   ],
+   "filer_ciks": [
+    "0002161815"
+   ],
+   "issuer": "BROOKFIELD REAL ESTATE INCOME TRUST INC.",
+   "issuer_cik": "0001713407",
+   "ticker": null,
+   "group": "13D",
+   "cap": 0.0,
+   "cap_src": "float",
+   "pct": 39.33,
+   "event_date": "12/01/2026"
+  },
+  "0001104659-26-134507": {
+   "acc": "0001104659-26-134507",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1677703/000110465926134507/0001104659-26-134507-index.htm",
+   "updated": "2026-12-03T21:36:42-05:00",
+   "filers": [
+    "DD Revocable Trust"
+   ],
+   "filer_ciks": [
+    "0002127518"
+   ],
+   "issuer": "CONDUENT Inc",
+   "issuer_cik": "0001677703",
+   "ticker": "CNDT",
+   "group": "13D",
+   "cap": 158795353.4706068,
+   "cap_src": "yahoo",
+   "pct": 7.65,
+   "event_date": "12/01/2026",
+   "intent": [
+    "nominating"
+   ]
+  },
+  "0001193125-26-487553": {
+   "acc": "0001193125-26-487553",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1793229/000119312526487553/0001193125-26-487553-index.htm",
+   "updated": "2026-12-03T21:30:37-05:00",
+   "filers": [
+    "Hellman & Friedman Investors VIII, L.P."
+   ],
+   "filer_ciks": [
+    "0001801252"
+   ],
+   "issuer": "Claritev Corp",
+   "issuer_cik": "0001793229",
+   "ticker": "CTEV",
+   "group": "13D",
+   "cap": 400745192.2256756,
+   "cap_src": "yahoo",
+   "pct": 16.9,
+   "event_date": "12/01/2026"
+  },
+  "0001193125-26-487521": {
+   "acc": "0001193125-26-487521",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/2119505/000119312526487521/0001193125-26-487521-index.htm",
+   "updated": "2026-12-03T21:11:52-05:00",
+   "filers": [
+    "CS RE Holdings, LLC"
+   ],
+   "filer_ciks": [
+    "0002140787"
+   ],
+   "issuer": "Core University Living Real Estate Income Trust",
+   "issuer_cik": "0002119505",
+   "ticker": null,
+   "group": "13D",
+   "cap": null,
+   "cap_src": null,
+   "pct": 16.56,
+   "event_date": "12/01/2026"
+  },
+  "0001140361-26-046890": {
+   "acc": "0001140361-26-046890",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1282648/000114036126046890/0001140361-26-046890-index.htm",
+   "updated": "2026-12-03T21:00:16-05:00",
+   "filers": [
+    "OAKTREE CAPITAL MANAGEMENT LP"
+   ],
+   "filer_ciks": [
+    "0000949509"
+   ],
+   "issuer": "BATTALION OIL CORP",
+   "issuer_cik": "0001282648",
+   "ticker": "BATL",
+   "group": "13D",
+   "cap": 35108839.33937967,
+   "cap_src": "yahoo",
+   "pct": 19.13,
+   "event_date": "12/01/2026"
+  },
+  "0001193125-26-487515": {
+   "acc": "0001193125-26-487515",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1414932/000119312526487515/0001193125-26-487515-index.htm",
+   "updated": "2026-12-03T21:00:04-05:00",
+   "filers": [
+    "Oaktree Capital I, L.P."
+   ],
+   "filer_ciks": [
+    "0001403530"
+   ],
+   "issuer": "Oaktree Specialty Lending Corp",
+   "issuer_cik": "0001414932",
+   "ticker": "OCSL",
+   "group": "13D",
+   "cap": 1039409188.2009802,
+   "cap_src": "yahoo",
+   "pct": 8.94,
+   "event_date": "12/01/2026"
+  },
+  "0001193125-26-487514": {
+   "acc": "0001193125-26-487514",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1653384/000119312526487514/0001193125-26-487514-index.htm",
+   "updated": "2026-12-03T21:00:02-05:00",
+   "filers": [
+    "OCM Growth Holdings LLC"
+   ],
+   "filer_ciks": [
+    "0001693272"
+   ],
+   "issuer": "Runway Growth Finance Corp.",
+   "issuer_cik": "0001653384",
+   "ticker": "RWAY",
+   "group": "13D",
+   "cap": 259466685.955451,
+   "cap_src": "yahoo",
+   "pct": 17.07,
+   "event_date": "12/01/2026"
+  },
+  "0000950142-26-003202": {
+   "acc": "0000950142-26-003202",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1547546/000095014226003202/0000950142-26-003202-index.htm",
+   "updated": "2026-12-03T20:39:43-05:00",
+   "filers": [
+    "HUNT COMPANIES EQUITY HOLDINGS, LLC"
+   ],
+   "filer_ciks": [
+    "0001728217"
+   ],
+   "issuer": "Lument Finance Trust, Inc.",
+   "issuer_cik": "0001547546",
+   "ticker": "LFT",
+   "group": "13D",
+   "cap": 19921619.359485626,
+   "cap_src": "yahoo",
+   "pct": 10.99,
+   "event_date": "12/01/2026"
+  },
+  "0001493152-26-055311": {
+   "acc": "0001493152-26-055311",
+   "form": "SCHEDULE 13D",
+   "link": "https://www.sec.gov/Archives/edgar/data/1846416/000149315226055311/0001493152-26-055311-index.htm",
+   "updated": "2026-12-03T20:30:01-05:00",
+   "filers": [
+    "Dowd Kevin Francis"
+   ],
+   "filer_ciks": [
+    "0002095401"
+   ],
+   "issuer": "ONE Nuclear Energy Inc.",
+   "issuer_cik": "0001846416",
+   "ticker": "ONEN",
+   "group": "13D",
+   "cap": 68263354.01332533,
+   "cap_src": "yahoo",
+   "pct": 27.93,
+   "event_date": "09/23/2026"
+  },
+  "0001493152-26-055310": {
+   "acc": "0001493152-26-055310",
+   "form": "SCHEDULE 13D",
+   "link": "https://www.sec.gov/Archives/edgar/data/1846416/000149315226055310/0001493152-26-055310-index.htm",
+   "updated": "2026-12-03T20:28:55-05:00",
+   "filers": [
+    "Taylor Richard David"
+   ],
+   "filer_ciks": [
+    "0002100446"
+   ],
+   "issuer": "ONE Nuclear Energy Inc.",
+   "issuer_cik": "0001846416",
+   "ticker": "ONEN",
+   "group": "13D",
+   "cap": 68263354.01332533,
+   "cap_src": "yahoo",
+   "pct": 27.93,
+   "event_date": "09/23/2026"
+  },
+  "0001193125-26-487471": {
+   "acc": "0001193125-26-487471",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1951089/000119312526487471/0001193125-26-487471-index.htm",
+   "updated": "2026-12-03T20:07:03-05:00",
+   "filers": [
+    "Rimbal Pty Ltd"
+   ],
+   "filer_ciks": [
+    "0002132437"
+   ],
+   "issuer": "Critical Metals Corp.",
+   "issuer_cik": "0001951089",
+   "ticker": "CRML",
+   "group": "13D",
+   "cap": 617618439.5455592,
+   "cap_src": "yahoo",
+   "pct": 6.4,
+   "event_date": "12/01/2026"
   }
  },
  "seen": {
@@ -69698,7 +69921,20 @@
   "0001989386-26-000021": "2026-12-03T23:44:41.452391+00:00",
   "0000921895-26-003298": "2026-12-03T23:44:41.452391+00:00",
   "0001193125-26-486395": "2026-12-03T23:44:41.452391+00:00",
-  "0000945621-26-001496": "2026-12-04T00:43:26.432171+00:00"
+  "0000945621-26-001496": "2026-12-04T00:43:26.432171+00:00",
+  "0001193125-26-487571": "2026-12-04T03:25:06.552989+00:00",
+  "0001104659-26-134507": "2026-12-04T03:25:06.552989+00:00",
+  "0001104659-26-134505": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487553": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487533": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487521": "2026-12-04T03:25:06.552989+00:00",
+  "0001140361-26-046890": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487515": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487514": "2026-12-04T03:25:06.552989+00:00",
+  "0000950142-26-003202": "2026-12-04T03:25:06.552989+00:00",
+  "0001493152-26-055311": "2026-12-04T03:25:06.552989+00:00",
+  "0001493152-26-055310": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487471": "2026-12-04T03:25:06.552989+00:00"
  },
  "caps": {
   "0001677250": {
@@ -70122,9 +70358,9 @@
    "checked": "2026-11-30T23:27:10.201270+00:00"
   },
   "0002084261": {
-   "cap": 30346875.0,
+   "cap": 35015625.0,
    "src": "yahoo",
-   "checked": "2026-10-26T23:55:54.876573+00:00"
+   "checked": "2026-12-04T03:25:06.552989+00:00"
   },
   "0000859796": {
    "cap": 268265313.75320435,
@@ -71002,9 +71238,9 @@
    "checked": "2026-11-05T23:41:14.211032+00:00"
   },
   "0001793229": {
-   "cap": 337056251.99189186,
+   "cap": 400745192.2256756,
    "src": "yahoo",
-   "checked": "2026-11-24T17:53:37.600461+00:00"
+   "checked": "2026-12-04T03:25:06.552989+00:00"
   },
   "0001667313": {
    "cap": 43290815.13041544,
@@ -71097,9 +71333,9 @@
    "checked": "2026-11-26T00:29:26.771812+00:00"
   },
   "0001774342": {
-   "cap": 505885525.39183617,
+   "cap": 501118646.1778908,
    "src": "yahoo",
-   "checked": "2026-11-20T21:51:48.661172+00:00"
+   "checked": "2026-12-04T03:25:06.552989+00:00"
   },
   "0001104038": {
    "cap": 7960628.713785112,
@@ -72247,9 +72483,9 @@
    "checked": "2026-11-05T18:05:01.719769+00:00"
   },
   "0000846913": {
-   "cap": 44254652.24253261,
+   "cap": 40826474.40671015,
    "src": "yahoo",
-   "checked": "2026-11-03T21:51:39.174510+00:00"
+   "checked": "2026-12-04T03:25:06.552989+00:00"
   },
   "0001789832": {
    "cap": 3909888663.5005245,
@@ -72672,9 +72908,9 @@
    "checked": "2026-11-09T18:53:09.265663+00:00"
   },
   "0001674168": {
-   "cap": 2761538776.9718933,
+   "cap": 3341507643.8907394,
    "src": "yahoo",
-   "checked": "2026-10-29T13:12:38.788167+00:00"
+   "checked": "2026-12-04T03:25:06.552989+00:00"
   },
   "0001593538": {
    "cap": 1000000000.0,
@@ -73972,9 +74208,9 @@
    "checked": "2026-12-03T16:39:41.705051+00:00"
   },
   "0001653384": {
-   "cap": 256171854.4990039,
+   "cap": 259466685.955451,
    "src": "yahoo",
-   "checked": "2026-11-26T00:29:26.771812+00:00"
+   "checked": "2026-12-04T03:25:06.552989+00:00"
   },
   "0001420720": {
    "cap": 62909991.15730429,
@@ -74367,9 +74603,9 @@
    "checked": "2026-10-14T02:18:12.664220+00:00"
   },
   "0001474167": {
-   "cap": 21314232.52877386,
+   "cap": 15693813.219670057,
    "src": "yahoo",
-   "checked": "2026-11-12T18:22:42.523563+00:00"
+   "checked": "2026-12-04T03:25:06.552989+00:00"
   },
   "0000727346": {
    "cap": 17574248.07,
@@ -75682,9 +75918,9 @@
    "checked": "2026-11-12T18:22:42.523563+00:00"
   },
   "0001677703": {
-   "cap": 144161274.42353034,
+   "cap": 158795353.4706068,
    "src": "yahoo",
-   "checked": "2026-11-25T02:34:09.971195+00:00"
+   "checked": "2026-12-04T03:25:06.552989+00:00"
   },
   "0002069238": {
    "cap": 281394100.39881134,
@@ -79857,9 +80093,9 @@
    "checked": "2026-11-06T21:34:30.608981+00:00"
   },
   "0001730984": {
-   "cap": 328149507.5186119,
+   "cap": 327385102.66116714,
    "src": "yahoo",
-   "checked": "2026-11-20T03:26:27.127027+00:00"
+   "checked": "2026-12-04T03:25:06.552989+00:00"
   },
   "0000949870": {
    "cap": 2217584628.4742737,
@@ -86787,9 +87023,9 @@
    "checked": "2026-11-02T23:37:27.039914+00:00"
   },
   "0001803696": {
-   "cap": 2279490708.9137077,
+   "cap": 1764777275.12887,
    "src": "yahoo",
-   "checked": "2026-11-02T23:37:27.039914+00:00"
+   "checked": "2026-12-04T03:25:06.552989+00:00"
   },
   "0001466085": {
    "cap": 3509741594.5131483,
@@ -90642,9 +90878,9 @@
    "checked": "2026-11-05T23:41:14.211032+00:00"
   },
   "0001796022": {
-   "cap": 3924179207.2169495,
+   "cap": 4033871312.315254,
    "src": "yahoo",
-   "checked": "2026-11-12T18:22:42.523563+00:00"
+   "checked": "2026-12-04T03:25:06.552989+00:00"
   },
   "0001636422": {
    "cap": 112884571.5,
@@ -91217,9 +91453,9 @@
    "checked": "2026-11-17T02:58:11.799670+00:00"
   },
   "0001533998": {
-   "cap": 18510715.918537855,
+   "cap": 22009693.43820715,
    "src": "yahoo",
-   "checked": "2026-11-26T00:29:26.771812+00:00"
+   "checked": "2026-12-04T03:25:06.552989+00:00"
   },
   "0001537054": {
    "cap": 443535083.4829173,
@@ -91659,7 +91895,7 @@
   "0002119505": {
    "cap": null,
    "src": null,
-   "checked": "2026-11-10T02:46:21.587924+00:00"
+   "checked": "2026-12-04T03:25:06.552989+00:00"
   },
   "0000883107": {
    "cap": 156836441.92122817,
@@ -93532,9 +93768,9 @@
    "checked": "2026-11-13T01:09:56.810024+00:00"
   },
   "0001282648": {
-   "cap": 32193022.420748472,
+   "cap": 35108839.33937967,
    "src": "yahoo",
-   "checked": "2026-11-26T00:29:26.771812+00:00"
+   "checked": "2026-12-04T03:25:06.552989+00:00"
   },
   "0001859035": {
    "cap": 38125015.21,
@@ -95017,9 +95253,9 @@
    "checked": "2026-11-17T13:33:41.563231+00:00"
   },
   "0001414932": {
-   "cap": 1059668818.1686277,
+   "cap": 1039409188.2009802,
    "src": "yahoo",
-   "checked": "2026-11-17T13:33:41.563231+00:00"
+   "checked": "2026-12-04T03:25:06.552989+00:00"
   },
   "0001630176": {
    "cap": 19918509.18985319,
@@ -95762,9 +95998,9 @@
    "checked": "2026-11-24T04:51:19.193629+00:00"
   },
   "0001812447": {
-   "cap": 6545094.711673021,
+   "cap": 10723601.131432056,
    "src": "yahoo",
-   "checked": "2026-11-24T04:51:19.193629+00:00"
+   "checked": "2026-12-04T03:25:06.552989+00:00"
   },
   "0000787253": {
    "cap": 5445487.499846101,
@@ -95999,7 +96235,7 @@
   "0000900391": {
    "cap": 11014609.0,
    "src": "yahoo",
-   "checked": "2026-11-26T00:29:26.771812+00:00"
+   "checked": "2026-12-04T03:25:06.552989+00:00"
   },
   "0002074872": {
    "cap": 483027310.5,
@@ -96525,6 +96761,11 @@
    "cap": 361308.7842,
    "src": "yahoo",
    "checked": "2026-12-04T00:43:26.432171+00:00"
+  },
+  "0001713407": {
+   "cap": 0.0,
+   "src": "float",
+   "checked": "2026-12-04T03:25:06.552989+00:00"
   }
  },
  "events": {
@@ -118130,6 +118371,12 @@
     "d": "2026-03-31",
     "acc": "0000921895-26-000845",
     "link": "https://www.sec.gov/Archives/edgar/data/2084261/000092189526000845/0000921895-26-000845-index.htm"
+   },
+   {
+    "t": "Insider buying",
+    "d": "2026-12-02",
+    "acc": "0001437749-26-038812",
+    "link": "https://www.sec.gov/Archives/edgar/data/2084261/000143774926038812/0001437749-26-038812-index.htm"
    }
   ],
   "0001738758": [
@@ -118388,6 +118635,18 @@
     "d": "2026-09-30",
     "acc": "0001493152-26-045190",
     "link": "https://www.sec.gov/Archives/edgar/data/1846416/000149315226045190/0001493152-26-045190-index.htm"
+   },
+   {
+    "t": "13D",
+    "d": "2026-12-03",
+    "acc": "0001493152-26-055311",
+    "link": "https://www.sec.gov/Archives/edgar/data/1846416/000149315226055311/0001493152-26-055311-index.htm"
+   },
+   {
+    "t": "13D",
+    "d": "2026-12-03",
+    "acc": "0001493152-26-055310",
+    "link": "https://www.sec.gov/Archives/edgar/data/1846416/000149315226055310/0001493152-26-055310-index.htm"
    }
   ],
   "0001351636": [
@@ -135596,6 +135855,30 @@
     "d": "2026-09-30",
     "acc": "0001677703-26-000118",
     "link": "https://www.sec.gov/Archives/edgar/data/1677703/000167770326000118/0001677703-26-000118-index.htm"
+   },
+   {
+    "t": "13D Item 4",
+    "d": "2026-12-03",
+    "acc": "0001104659-26-134507",
+    "link": "https://www.sec.gov/Archives/edgar/data/1677703/000110465926134507/0001104659-26-134507-index.htm"
+   },
+   {
+    "t": "Board change",
+    "d": "2026-03-06",
+    "acc": "0001677703-26-000030",
+    "link": "https://www.sec.gov/Archives/edgar/data/1677703/000167770326000030/0001677703-26-000030-index.htm"
+   },
+   {
+    "t": "Board change",
+    "d": "2026-01-23",
+    "acc": "0001140361-26-002237",
+    "link": "https://www.sec.gov/Archives/edgar/data/1677703/000114036126002237/0001140361-26-002237-index.htm"
+   },
+   {
+    "t": "CEO change",
+    "d": "2026-01-23",
+    "acc": "0001140361-26-002237",
+    "link": "https://www.sec.gov/Archives/edgar/data/1677703/000114036126002237/0001140361-26-002237-index.htm"
    }
   ],
   "0001997637": [
@@ -136274,6 +136557,12 @@
     "d": "2026-11-30",
     "acc": "0001758021-26-000040",
     "link": "https://www.sec.gov/Archives/edgar/data/1758021/000175802126000040/0001758021-26-000040-index.htm"
+   },
+   {
+    "t": "Insider buying",
+    "d": "2026-12-03",
+    "acc": "0001213900-26-126457",
+    "link": "https://www.sec.gov/Archives/edgar/data/1758021/000121390026126457/0001213900-26-126457-index.htm"
    }
   ],
   "0001290658": [
@@ -137126,6 +137415,44 @@
     "d": "2026-04-30",
     "acc": "0001288847-26-000077",
     "link": "https://www.sec.gov/Archives/edgar/data/1288847/000128884726000077/0001288847-26-000077-index.htm"
+   }
+  ],
+  "0001803696": [
+   {
+    "t": "Insider buying",
+    "d": "2026-12-02",
+    "acc": "0001193125-26-486939",
+    "link": "https://www.sec.gov/Archives/edgar/data/1803696/000119312526486939/0001193125-26-486939-index.htm"
+   },
+   {
+    "t": "CEO change",
+    "d": "2026-09-28",
+    "acc": "0001193125-26-405315",
+    "link": "https://www.sec.gov/Archives/edgar/data/1803696/000119312526405315/0001193125-26-405315-index.htm"
+   },
+   {
+    "t": "CEO change",
+    "d": "2026-05-04",
+    "acc": "0001193125-26-203979",
+    "link": "https://www.sec.gov/Archives/edgar/data/1803696/000119312526203979/0001193125-26-203979-index.htm"
+   },
+   {
+    "t": "Board change",
+    "d": "2026-05-04",
+    "acc": "0001193125-26-203979",
+    "link": "https://www.sec.gov/Archives/edgar/data/1803696/000119312526203979/0001193125-26-203979-index.htm"
+   },
+   {
+    "t": "Capital allocation",
+    "d": "2026-05-04",
+    "acc": "0001193125-26-203975",
+    "link": "https://www.sec.gov/Archives/edgar/data/1803696/000119312526203975/0001193125-26-203975-index.htm"
+   },
+   {
+    "t": "Officer change",
+    "d": "2026-01-26",
+    "acc": "0001193125-26-022581",
+    "link": "https://www.sec.gov/Archives/edgar/data/1803696/000119312526022581/0001193125-26-022581-index.htm"
    }
   ]
  },
@@ -186278,6 +186605,104 @@
    "tags": [],
    "snips": {},
    "d": "2026-12-03"
+  },
+  "0001677703-26-000030": {
+   "tags": [
+    "Board change"
+   ],
+   "snips": {
+    "Board change": "Director Election Effective March 4, 2026, the board of directors (the \u201cBoard\u201d) of the Company elected Greta Van, Chief Audit Executive of Jack Henry & Associates, to the Board."
+   },
+   "d": "2026-12-04"
+  },
+  "0001677703-26-000018": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-04"
+  },
+  "0001140361-26-002237": {
+   "tags": [
+    "Board change",
+    "CEO change"
+   ],
+   "snips": {
+    "Board change": "Agadi stepped down as Chairman of the Board but will continue to serve as a member of the Board.",
+    "CEO change": "Agadi continues to provide services to the Company following the appointment of a successor Chief Executive Officer."
+   },
+   "d": "2026-12-04"
+  },
+  "0001193125-26-443634": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-04"
+  },
+  "0001193125-26-405315": {
+   "tags": [
+    "CEO change"
+   ],
+   "snips": {
+    "CEO change": "Davis, Adeia Inc.\u2019s (the \u201cCompany\u201d) chief executive officer, notified the Company and the Company\u2019s Board of Directors (the \u201cBoard\u201d) of his intention to step down as the Company\u2019s chief executive officer and as a member of the Board to focus on his health and personal pursuits."
+   },
+   "d": "2026-12-04"
+  },
+  "0001193125-26-330539": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-04"
+  },
+  "0001193125-26-291571": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-04"
+  },
+  "0001193125-26-203979": {
+   "tags": [
+    "CEO change",
+    "Board change"
+   ],
+   "snips": {
+    "CEO change": "Davis, the Company\u2019s chief executive officer, notified the Company and the Board of Directors (the \u201cBoard\u201d) on May 4, 2026, of his intention to step down as the Company\u2019s chief executive officer and as a member of the Board to focus on his health and personal pursuits.",
+    "Board change": "Davis intends to remain as chief executive officer and as a member of the Board until such time as a successor has been named, with a target date for the search to be completed by the fourth quarter of 2026, as further detailed in the press release attached as Exhibit 99.1 hereto."
+   },
+   "d": "2026-12-04"
+  },
+  "0001193125-26-203975": {
+   "tags": [
+    "Capital allocation"
+   ],
+   "snips": {
+    "Capital allocation": "We also remained disciplined in our capital allocation, reducing debt to less than $400 million while continuing to return capital to shareholders and invest in our patent portfolios, including tuck-in acquisitions.\u201d First Quarter Financial Highlights \u2022 Revenue was $104.8 million as compared to $182.6 million in the fourth quarter of 2025 \u2022 GAAP diluted earnings per share (EPS) was $0.21 and non-G"
+   },
+   "d": "2026-12-04"
+  },
+  "0001193125-26-135788": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-04"
+  },
+  "0001193125-26-097618": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-04"
+  },
+  "0001193125-26-063996": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-04"
+  },
+  "0001193125-26-022581": {
+   "tags": [
+    "Officer change"
+   ],
+   "snips": {
+    "Officer change": "Mark Kokes was appointed Chief Revenue Officer effective as of January 26, 2026 (the \u201cEffective Date\u201d), having previously been the Company\u2019s Chief Licensing Officer & General Manager, Media."
+   },
+   "d": "2026-12-04"
+  },
+  "0001193125-25-327611": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-04"
   }
  },
  "catalysts": {
@@ -192206,6 +192631,29 @@
    "n": 2,
    "updated": "2026-12-03T23:44:41.452391+00:00",
    "buyback": "$100.0M spent on buybacks in the 9 months to 2026-09-30 (prior year: $0)"
+  },
+  "0001758021": {
+   "cik": "0001758021",
+   "issuer": "Karat Packaging Inc.",
+   "ticker": "KRT",
+   "cap": 682144144.2759705,
+   "timeline": [
+    {
+     "t": "Buyback increase",
+     "d": "2026-11-30",
+     "acc": "0001758021-26-000040",
+     "link": "https://www.sec.gov/Archives/edgar/data/1758021/000175802126000040/0001758021-26-000040-index.htm"
+    },
+    {
+     "t": "Insider buying",
+     "d": "2026-12-03",
+     "acc": "0001213900-26-126457",
+     "link": "https://www.sec.gov/Archives/edgar/data/1758021/000121390026126457/0001213900-26-126457-index.htm"
+    }
+   ],
+   "n": 2,
+   "updated": "2026-12-04T03:25:06.552989+00:00",
+   "buyback": "$2.0M spent on buybacks in the 9 months to 2026-09-30 (prior year: $0)"
   }
  },
  "pending": [],
@@ -197946,6 +198394,24 @@
     "issuer": "AMES NATIONAL CORP",
     "ticker": "ATLO",
     "link": "https://www.sec.gov/Archives/edgar/data/1132651/000177339926000009/0001773399-26-000009-index.htm"
+   },
+   {
+    "acc": "0002015957-26-000001",
+    "key": "0002015957",
+    "owner": "Trost Scot A.",
+    "role": "Director",
+    "insider": true,
+    "d": "2026-12-01",
+    "filed": "2026-12-03T20:00:00-04:00",
+    "usd": 6514,
+    "shares": 200.0,
+    "price": 32.5711,
+    "pct_added": 20.0,
+    "new_position": false,
+    "plan": false,
+    "issuer": "AMES NATIONAL CORP",
+    "ticker": "ATLO",
+    "link": "https://www.sec.gov/Archives/edgar/data/1132651/000201595726000001/0002015957-26-000001-index.htm"
    }
   ],
   "0001350653": [
@@ -198820,6 +199286,42 @@
     "issuer": "RGC RESOURCES INC",
     "ticker": "RGCO",
     "link": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926034861/0001437749-26-034861-index.htm"
+   },
+   {
+    "acc": "0001437749-26-038786",
+    "key": "0001968153",
+    "owner": "Miles Christen Brooke",
+    "role": "VP, Human Resources",
+    "insider": true,
+    "d": "2026-12-01",
+    "filed": "2026-12-03T20:00:00-04:00",
+    "usd": 150,
+    "shares": 6.778,
+    "price": 22.13,
+    "pct_added": 0.1,
+    "new_position": false,
+    "plan": false,
+    "issuer": "RGC RESOURCES INC",
+    "ticker": "RGCO",
+    "link": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038786/0001437749-26-038786-index.htm"
+   },
+   {
+    "acc": "0001437749-26-038788",
+    "key": "0001801438",
+    "owner": "Oliver Lawrence T.",
+    "role": "Senior VP and Secretary",
+    "insider": true,
+    "d": "2026-12-01",
+    "filed": "2026-12-03T20:00:00-04:00",
+    "usd": 300,
+    "shares": 13.556,
+    "price": 22.13,
+    "pct_added": 0.0,
+    "new_position": false,
+    "plan": false,
+    "issuer": "RGC RESOURCES INC",
+    "ticker": "RGCO",
+    "link": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038788/0001437749-26-038788-index.htm"
    }
   ],
   "0000752642": [
@@ -200586,6 +201088,24 @@
     "issuer": "Karat Packaging Inc.",
     "ticker": "KRT",
     "link": "https://www.sec.gov/Archives/edgar/data/1758021/000121390026117672/0001213900-26-117672-index.htm"
+   },
+   {
+    "acc": "0001213900-26-126457",
+    "key": "0001790953",
+    "owner": "Yu Alan",
+    "role": "Chief Executive Officer, Director",
+    "insider": true,
+    "d": "2026-12-03",
+    "filed": "2026-12-03T20:00:00-04:00",
+    "usd": 1136975,
+    "shares": 32738.0,
+    "price": 34.7295,
+    "pct_added": 0.5,
+    "new_position": false,
+    "plan": false,
+    "issuer": "Karat Packaging Inc.",
+    "ticker": "KRT",
+    "link": "https://www.sec.gov/Archives/edgar/data/1758021/000121390026126457/0001213900-26-126457-index.htm"
    }
   ],
   "0000926282": [
@@ -212024,6 +212544,24 @@
     "issuer": "BayCom Corp",
     "ticker": "BCML",
     "link": "https://www.sec.gov/Archives/edgar/data/1730984/000143774926038092/0001437749-26-038092-index.htm"
+   },
+   {
+    "acc": "0001437749-26-038821",
+    "key": "0001738152",
+    "owner": "Laverne Robert G.",
+    "role": "Director",
+    "insider": true,
+    "d": "2026-12-03",
+    "filed": "2026-12-03T20:00:00-04:00",
+    "usd": 59360,
+    "shares": 2000.0,
+    "price": 29.68,
+    "pct_added": 2.1,
+    "new_position": false,
+    "plan": false,
+    "issuer": "BayCom Corp",
+    "ticker": "BCML",
+    "link": "https://www.sec.gov/Archives/edgar/data/1730984/000143774926038821/0001437749-26-038821-index.htm"
    }
   ],
   "0001817760": [
@@ -214558,6 +215096,24 @@
     "issuer": "Granite Ridge Resources, Inc.",
     "ticker": "GRNT",
     "link": "https://www.sec.gov/Archives/edgar/data/1928446/000162828026076527/0001628280-26-076527-index.htm"
+   },
+   {
+    "acc": "0001628280-26-076958",
+    "key": "0000923380",
+    "owner": "MCCARTNEY JOHN",
+    "role": "Director",
+    "insider": true,
+    "d": "2026-12-02",
+    "filed": "2026-12-03T20:00:00-04:00",
+    "usd": 11740,
+    "shares": 2000.0,
+    "price": 5.87,
+    "pct_added": 1.3,
+    "new_position": false,
+    "plan": false,
+    "issuer": "Granite Ridge Resources, Inc.",
+    "ticker": "GRNT",
+    "link": "https://www.sec.gov/Archives/edgar/data/1928446/000162828026076958/0001628280-26-076958-index.htm"
    }
   ],
   "0000039092": [
@@ -215800,6 +216356,24 @@
     "issuer": "DarioHealth Corp.",
     "ticker": "DRIO",
     "link": "https://www.sec.gov/Archives/edgar/data/1533998/000110465926132809/0001104659-26-132809-index.htm"
+   },
+   {
+    "acc": "0001104659-26-134316",
+    "key": "0001668046",
+    "owner": "Raphael Erez",
+    "role": "Chief Executive Officer, Director",
+    "insider": true,
+    "d": "2026-12-02",
+    "filed": "2026-12-03T20:00:00-04:00",
+    "usd": 2700,
+    "shares": 1500.0,
+    "price": 1.8,
+    "pct_added": 0.3,
+    "new_position": false,
+    "plan": false,
+    "issuer": "DarioHealth Corp.",
+    "ticker": "DRIO",
+    "link": "https://www.sec.gov/Archives/edgar/data/1533998/000110465926134316/0001104659-26-134316-index.htm"
    }
   ],
   "0001829794": [
@@ -215858,6 +216432,24 @@
     "issuer": "BranchOut Food Inc.",
     "ticker": "BOF",
     "link": "https://www.sec.gov/Archives/edgar/data/1962481/000149315226054989/0001493152-26-054989-index.htm"
+   },
+   {
+    "acc": "0001493152-26-055252",
+    "key": "0002009064",
+    "owner": "Jones Byron Riche",
+    "role": "Director",
+    "insider": true,
+    "d": "2026-12-02",
+    "filed": "2026-12-03T20:00:00-04:00",
+    "usd": 3340,
+    "shares": 2000.0,
+    "price": 1.67,
+    "pct_added": 1.3,
+    "new_position": false,
+    "plan": false,
+    "issuer": "BranchOut Food Inc.",
+    "ticker": "BOF",
+    "link": "https://www.sec.gov/Archives/edgar/data/1962481/000149315226055252/0001493152-26-055252-index.htm"
    }
   ],
   "0001187953": [
@@ -216202,6 +216794,24 @@
     "issuer": "Venu Holding Corp",
     "ticker": "VENU",
     "link": "https://www.sec.gov/Archives/edgar/data/1770501/000149315226055055/0001493152-26-055055-index.htm"
+   },
+   {
+    "acc": "0001493152-26-055260",
+    "key": "0001005645",
+    "owner": "ROTH JAY W",
+    "role": "CEO & Chairman, Director",
+    "insider": true,
+    "d": "2026-12-02",
+    "filed": "2026-12-03T20:00:00-04:00",
+    "usd": 1861,
+    "shares": 1329.0,
+    "price": 1.4,
+    "pct_added": 0.0,
+    "new_position": false,
+    "plan": false,
+    "issuer": "Venu Holding Corp",
+    "ticker": "VENU",
+    "link": "https://www.sec.gov/Archives/edgar/data/1770501/000149315226055260/0001493152-26-055260-index.htm"
    }
   ],
   "0001503274": [
@@ -217984,6 +218594,24 @@
     "issuer": "Primis Financial Corp.",
     "ticker": "FRST",
     "link": "https://www.sec.gov/Archives/edgar/data/1325670/000119312526487327/0001193125-26-487327-index.htm"
+   },
+   {
+    "acc": "0001193125-26-486846",
+    "key": "0002142452",
+    "owner": "Weichert Margaret M",
+    "role": "Director",
+    "insider": true,
+    "d": "2026-12-03",
+    "filed": "2026-12-03T20:00:00-04:00",
+    "usd": 6735,
+    "shares": 500.0,
+    "price": 13.47,
+    "pct_added": 68.1,
+    "new_position": false,
+    "plan": false,
+    "issuer": "Primis Financial Corp.",
+    "ticker": "FRST",
+    "link": "https://www.sec.gov/Archives/edgar/data/1325670/000119312526486846/0001193125-26-486846-index.htm"
    }
   ],
   "0000039311": [
@@ -218024,6 +218652,182 @@
     "issuer": "PETMED EXPRESS INC",
     "ticker": "PETS",
     "link": "https://www.sec.gov/Archives/edgar/data/1040130/000121390026126474/0001213900-26-126474-index.htm"
+   }
+  ],
+  "0001803696": [
+   {
+    "acc": "0001193125-26-486933",
+    "key": "0001208325",
+    "owner": "MOLONEY DANIEL M",
+    "role": "Director",
+    "insider": true,
+    "d": "2026-12-01",
+    "filed": "2026-12-03T20:00:00-04:00",
+    "usd": 162700,
+    "shares": 10000.0,
+    "price": 16.27,
+    "pct_added": 8.5,
+    "new_position": false,
+    "plan": false,
+    "issuer": "Adeia Inc.",
+    "ticker": "ADEA",
+    "link": "https://www.sec.gov/Archives/edgar/data/1803696/000119312526486933/0001193125-26-486933-index.htm"
+   },
+   {
+    "acc": "0001193125-26-486939",
+    "key": "0001232246",
+    "owner": "VIJ SANDEEP",
+    "role": "Director",
+    "insider": true,
+    "d": "2026-12-02",
+    "filed": "2026-12-03T20:00:00-04:00",
+    "usd": 98271,
+    "shares": 6100.0,
+    "price": 16.11,
+    "pct_added": 29.1,
+    "new_position": false,
+    "plan": false,
+    "issuer": "Adeia Inc.",
+    "ticker": "ADEA",
+    "link": "https://www.sec.gov/Archives/edgar/data/1803696/000119312526486939/0001193125-26-486939-index.htm"
+   }
+  ],
+  "0001474167": [
+   {
+    "acc": "0001477932-26-007386",
+    "key": "0001660125",
+    "owner": "Siokas Grigorios",
+    "role": "Chief Executive Officer, Director",
+    "insider": true,
+    "d": "2026-12-02",
+    "filed": "2026-12-03T20:00:00-04:00",
+    "usd": 165000,
+    "shares": 60219.0,
+    "price": 2.74,
+    "pct_added": 8.3,
+    "new_position": false,
+    "plan": false,
+    "issuer": "Cosmos Health Inc.",
+    "ticker": "COSM",
+    "link": "https://www.sec.gov/Archives/edgar/data/1474167/000147793226007386/0001477932-26-007386-index.htm"
+   }
+  ],
+  "0000700565": [
+   {
+    "acc": "0000700565-26-000053",
+    "key": "0001615220",
+    "owner": "Zimmer James Edwin",
+    "role": "Director",
+    "insider": true,
+    "d": "2026-12-03",
+    "filed": "2026-12-03T20:00:00-04:00",
+    "usd": 23422,
+    "shares": 500.0,
+    "price": 46.8448,
+    "pct_added": 12.3,
+    "new_position": false,
+    "plan": false,
+    "issuer": "FIRST MID BANCSHARES, INC.",
+    "ticker": "FMBH",
+    "link": "https://www.sec.gov/Archives/edgar/data/700565/000070056526000053/0000700565-26-000053-index.htm"
+   }
+  ],
+  "0000846913": [
+   {
+    "acc": "0001437749-26-038820",
+    "key": "0001855199",
+    "owner": "Nuggihalli Ramesh",
+    "role": "President & CEO",
+    "insider": true,
+    "d": "2026-12-01",
+    "filed": "2026-12-03T20:00:00-04:00",
+    "usd": 2990,
+    "shares": 2300.0,
+    "price": 1.3,
+    "pct_added": 156.4,
+    "new_position": false,
+    "plan": false,
+    "issuer": "FUEL TECH, INC.",
+    "ticker": "FTEK",
+    "link": "https://www.sec.gov/Archives/edgar/data/846913/000143774926038820/0001437749-26-038820-index.htm"
+   }
+  ],
+  "0001710482": [
+   {
+    "acc": "0001318894-26-000007",
+    "key": "0001318894",
+    "owner": "Kinney Jonathan Craig",
+    "role": "Director",
+    "insider": true,
+    "d": "2026-12-02",
+    "filed": "2026-12-03T20:00:00-04:00",
+    "usd": 54254,
+    "shares": 2407.0,
+    "price": 22.54,
+    "pct_added": 0.9,
+    "new_position": false,
+    "plan": false,
+    "issuer": "John Marshall Bancorp, Inc.",
+    "ticker": "JMSB",
+    "link": "https://www.sec.gov/Archives/edgar/data/1710482/000131889426000007/0001318894-26-000007-index.htm"
+   }
+  ],
+  "0001812447": [
+   {
+    "acc": "0001096906-26-001925",
+    "key": "0001464400",
+    "owner": "LAUN MARCUS G",
+    "role": "Interim CEO, Pres, Director",
+    "insider": true,
+    "d": "2026-12-02",
+    "filed": "2026-12-03T20:00:00-04:00",
+    "usd": 4350,
+    "shares": 5000.0,
+    "price": 0.87,
+    "pct_added": 2.3,
+    "new_position": false,
+    "plan": false,
+    "issuer": "Sky Quarry Inc.",
+    "ticker": "SKYQ",
+    "link": "https://www.sec.gov/Archives/edgar/data/1812447/000109690626001925/0001096906-26-001925-index.htm"
+   }
+  ],
+  "0002084261": [
+   {
+    "acc": "0001437749-26-038812",
+    "key": "0002114055",
+    "owner": "Totten Kenneth R.",
+    "role": "President & CEO, Director",
+    "insider": true,
+    "d": "2026-12-02",
+    "filed": "2026-12-03T20:00:00-04:00",
+    "usd": 321068,
+    "shares": 21516.0,
+    "price": 14.9223,
+    "pct_added": 219.6,
+    "new_position": false,
+    "plan": false,
+    "issuer": "URSB Bancorp, Inc.",
+    "ticker": "URSB",
+    "link": "https://www.sec.gov/Archives/edgar/data/2084261/000143774926038812/0001437749-26-038812-index.htm"
+   },
+   {
+    "acc": "0001437749-26-038813",
+    "key": "0002114082",
+    "owner": "Van Steyn David",
+    "role": "CFO & Treasurer",
+    "insider": true,
+    "d": "2026-12-02",
+    "filed": "2026-12-03T20:00:00-04:00",
+    "usd": 19981,
+    "shares": 1339.0,
+    "price": 14.9223,
+    "pct_added": 9.0,
+    "new_position": false,
+    "plan": false,
+    "issuer": "URSB Bancorp, Inc.",
+    "ticker": "URSB",
+    "link": "https://www.sec.gov/Archives/edgar/data/2084261/000143774926038813/0001437749-26-038813-index.htm"
    }
   ]
  },
@@ -222591,7 +223395,420 @@
   "0001193125-26-487387": "2026-12-04T00:43:26.432171+00:00",
   "0001635088-26-000161": "2026-12-04T00:43:26.432171+00:00",
   "0001540299-26-000012": "2026-12-04T00:43:26.432171+00:00",
-  "0001610717-26-000478": "2026-12-04T00:43:26.432171+00:00"
+  "0001610717-26-000478": "2026-12-04T00:43:26.432171+00:00",
+  "0001401786-26-000011": "2026-12-04T03:25:06.552989+00:00",
+  "0001501545-26-000003": "2026-12-04T03:25:06.552989+00:00",
+  "0001471716-26-000003": "2026-12-04T03:25:06.552989+00:00",
+  "0001065168-26-000008": "2026-12-04T03:25:06.552989+00:00",
+  "0001449535-26-000012": "2026-12-04T03:25:06.552989+00:00",
+  "0001779787-26-000007": "2026-12-04T03:25:06.552989+00:00",
+  "0001915342-26-000006": "2026-12-04T03:25:06.552989+00:00",
+  "0001243399-26-000003": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487569": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487568": "2026-12-04T03:25:06.552989+00:00",
+  "0001493152-26-055316": "2026-12-04T03:25:06.552989+00:00",
+  "0001231845-26-000010": "2026-12-04T03:25:06.552989+00:00",
+  "0001008891-26-000003": "2026-12-04T03:25:06.552989+00:00",
+  "0002108300-26-000002": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077326": "2026-12-04T03:25:06.552989+00:00",
+  "0001477932-26-007397": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487562": "2026-12-04T03:25:06.552989+00:00",
+  "0001493152-26-055315": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487557": "2026-12-04T03:25:06.552989+00:00",
+  "0001636282-26-000135": "2026-12-04T03:25:06.552989+00:00",
+  "0001981599-26-000145": "2026-12-04T03:25:06.552989+00:00",
+  "0001636282-26-000134": "2026-12-04T03:25:06.552989+00:00",
+  "0001636282-26-000133": "2026-12-04T03:25:06.552989+00:00",
+  "0001104659-26-134504": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487552": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487551": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487550": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126618": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126617": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487548": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487547": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487546": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487545": "2026-12-04T03:25:06.552989+00:00",
+  "0001794567-26-000017": "2026-12-04T03:25:06.552989+00:00",
+  "0001794156-26-000036": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126614": "2026-12-04T03:25:06.552989+00:00",
+  "0001810019-26-000124": "2026-12-04T03:25:06.552989+00:00",
+  "0001810019-26-000123": "2026-12-04T03:25:06.552989+00:00",
+  "0001810019-26-000122": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126612": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487530": "2026-12-04T03:25:06.552989+00:00",
+  "0001828689-26-000021": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487527": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487523": "2026-12-04T03:25:06.552989+00:00",
+  "0001297602-26-000039": "2026-12-04T03:25:06.552989+00:00",
+  "0001850351-26-000003": "2026-12-04T03:25:06.552989+00:00",
+  "0002108317-26-000002": "2026-12-04T03:25:06.552989+00:00",
+  "0001437749-26-038866": "2026-12-04T03:25:06.552989+00:00",
+  "0001437749-26-038865": "2026-12-04T03:25:06.552989+00:00",
+  "0001614749-26-000023": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126609": "2026-12-04T03:25:06.552989+00:00",
+  "0001735307-26-000008": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487508": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487504": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487503": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487500": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487498": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487497": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487495": "2026-12-04T03:25:06.552989+00:00",
+  "0001569789-26-000019": "2026-12-04T03:25:06.552989+00:00",
+  "0001635088-26-000165": "2026-12-04T03:25:06.552989+00:00",
+  "0001635088-26-000164": "2026-12-04T03:25:06.552989+00:00",
+  "0001493152-26-055313": "2026-12-04T03:25:06.552989+00:00",
+  "0001761862-26-000017": "2026-12-04T03:25:06.552989+00:00",
+  "0001717324-26-000019": "2026-12-04T03:25:06.552989+00:00",
+  "0002111354-26-000018": "2026-12-04T03:25:06.552989+00:00",
+  "0002002093-26-000015": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126603": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126602": "2026-12-04T03:25:06.552989+00:00",
+  "0001225208-26-009443": "2026-12-04T03:25:06.552989+00:00",
+  "0001225208-26-009442": "2026-12-04T03:25:06.552989+00:00",
+  "0001225208-26-009441": "2026-12-04T03:25:06.552989+00:00",
+  "0001225208-26-009440": "2026-12-04T03:25:06.552989+00:00",
+  "0001225208-26-009439": "2026-12-04T03:25:06.552989+00:00",
+  "0001225208-26-009438": "2026-12-04T03:25:06.552989+00:00",
+  "0001225208-26-009437": "2026-12-04T03:25:06.552989+00:00",
+  "0001225208-26-009436": "2026-12-04T03:25:06.552989+00:00",
+  "0001225208-26-009435": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126601": "2026-12-04T03:25:06.552989+00:00",
+  "0002107261-26-000015": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126599": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126598": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126597": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487481": "2026-12-04T03:25:06.552989+00:00",
+  "0001989210-26-000034": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487479": "2026-12-04T03:25:06.552989+00:00",
+  "0001110803-26-000221": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487477": "2026-12-04T03:25:06.552989+00:00",
+  "0001821978-26-000005": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487474": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487472": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077317": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077316": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077315": "2026-12-04T03:25:06.552989+00:00",
+  "0001840244-26-000025": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077314": "2026-12-04T03:25:06.552989+00:00",
+  "0001533175-26-000022": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126592": "2026-12-04T03:25:06.552989+00:00",
+  "0001824159-26-000023": "2026-12-04T03:25:06.552989+00:00",
+  "0002108207-26-000002": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077309": "2026-12-04T03:25:06.552989+00:00",
+  "0001554855-26-002464": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487465": "2026-12-04T03:25:06.552989+00:00",
+  "0002108690-26-000002": "2026-12-04T03:25:06.552989+00:00",
+  "0002081969-26-000002": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487464": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487461": "2026-12-04T03:25:06.552989+00:00",
+  "0001794887-26-000005": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487459": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487458": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487457": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487455": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487454": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487453": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487452": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487451": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487446": "2026-12-04T03:25:06.552989+00:00",
+  "0001820892-26-000005": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-487442": "2026-12-04T03:25:06.552989+00:00",
+  "0001214659-26-015065": "2026-12-04T03:25:06.552989+00:00",
+  "0001193485-26-000010": "2026-12-04T03:25:06.552989+00:00",
+  "0001316736-26-000001": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486937": "2026-12-04T03:25:06.552989+00:00",
+  "0001932559-26-000004": "2026-12-04T03:25:06.552989+00:00",
+  "0001865982-26-000013": "2026-12-04T03:25:06.552989+00:00",
+  "0002060030-26-000017": "2026-12-04T03:25:06.552989+00:00",
+  "0001253231-26-000002": "2026-12-04T03:25:06.552989+00:00",
+  "0001705584-26-000007": "2026-12-04T03:25:06.552989+00:00",
+  "0001845413-26-000002": "2026-12-04T03:25:06.552989+00:00",
+  "0001856656-26-000003": "2026-12-04T03:25:06.552989+00:00",
+  "0001990755-26-000003": "2026-12-04T03:25:06.552989+00:00",
+  "0002062627-26-000002": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077056": "2026-12-04T03:25:06.552989+00:00",
+  "0002015957-26-000001": "2026-12-04T03:25:06.552989+00:00",
+  "0001104659-26-134302": "2026-12-04T03:25:06.552989+00:00",
+  "0001104659-26-134305": "2026-12-04T03:25:06.552989+00:00",
+  "0001104659-26-134307": "2026-12-04T03:25:06.552989+00:00",
+  "0001104659-26-134310": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486984": "2026-12-04T03:25:06.552989+00:00",
+  "0001331748-26-000016": "2026-12-04T03:25:06.552989+00:00",
+  "0000896622-26-000196": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486990": "2026-12-04T03:25:06.552989+00:00",
+  "0000350698-26-000032": "2026-12-04T03:25:06.552989+00:00",
+  "0002110638-26-000023": "2026-12-04T03:25:06.552989+00:00",
+  "0002036536-26-000012": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486933": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486939": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077087": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077085": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077086": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077088": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077089": "2026-12-04T03:25:06.552989+00:00",
+  "0001772661-26-000028": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077095": "2026-12-04T03:25:06.552989+00:00",
+  "0001225208-26-009357": "2026-12-04T03:25:06.552989+00:00",
+  "0001225208-26-009358": "2026-12-04T03:25:06.552989+00:00",
+  "0001225208-26-009359": "2026-12-04T03:25:06.552989+00:00",
+  "0001225208-26-009360": "2026-12-04T03:25:06.552989+00:00",
+  "0001225208-26-009362": "2026-12-04T03:25:06.552989+00:00",
+  "0001225208-26-009363": "2026-12-04T03:25:06.552989+00:00",
+  "0001493152-26-055258": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077100": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126437": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126439": "2026-12-04T03:25:06.552989+00:00",
+  "0001493152-26-055259": "2026-12-04T03:25:06.552989+00:00",
+  "0001493152-26-055261": "2026-12-04T03:25:06.552989+00:00",
+  "0001493152-26-055262": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486919": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486920": "2026-12-04T03:25:06.552989+00:00",
+  "0001011438-26-000743": "2026-12-04T03:25:06.552989+00:00",
+  "0001188262-26-000023": "2026-12-04T03:25:06.552989+00:00",
+  "0001689847-26-000017": "2026-12-04T03:25:06.552989+00:00",
+  "0001738789-26-000016": "2026-12-04T03:25:06.552989+00:00",
+  "0001769488-26-000016": "2026-12-04T03:25:06.552989+00:00",
+  "0001875451-26-000016": "2026-12-04T03:25:06.552989+00:00",
+  "0001959251-26-000015": "2026-12-04T03:25:06.552989+00:00",
+  "0001437749-26-038775": "2026-12-04T03:25:06.552989+00:00",
+  "0000875320-26-000305": "2026-12-04T03:25:06.552989+00:00",
+  "0002036190-26-000004": "2026-12-04T03:25:06.552989+00:00",
+  "0001683168-26-009276": "2026-12-04T03:25:06.552989+00:00",
+  "0001683168-26-009277": "2026-12-04T03:25:06.552989+00:00",
+  "0001683168-26-009278": "2026-12-04T03:25:06.552989+00:00",
+  "0002117905-26-000057": "2026-12-04T03:25:06.552989+00:00",
+  "0001796414-26-000018": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486935": "2026-12-04T03:25:06.552989+00:00",
+  "0000070858-26-000612": "2026-12-04T03:25:06.552989+00:00",
+  "0001104659-26-134336": "2026-12-04T03:25:06.552989+00:00",
+  "0002067425-26-000006": "2026-12-04T03:25:06.552989+00:00",
+  "0001640334-26-001892": "2026-12-04T03:25:06.552989+00:00",
+  "0001225208-26-009350": "2026-12-04T03:25:06.552989+00:00",
+  "0002130974-26-000002": "2026-12-04T03:25:06.552989+00:00",
+  "0001437749-26-038777": "2026-12-04T03:25:06.552989+00:00",
+  "0001062993-26-006386": "2026-12-04T03:25:06.552989+00:00",
+  "0001072918-26-000010": "2026-12-04T03:25:06.552989+00:00",
+  "0001201232-26-000033": "2026-12-04T03:25:06.552989+00:00",
+  "0001437749-26-038805": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077072": "2026-12-04T03:25:06.552989+00:00",
+  "0001954216-26-000007": "2026-12-04T03:25:06.552989+00:00",
+  "0001653242-26-000171": "2026-12-04T03:25:06.552989+00:00",
+  "0001660085-26-000005": "2026-12-04T03:25:06.552989+00:00",
+  "0001437749-26-038821": "2026-12-04T03:25:06.552989+00:00",
+  "0001855623-26-000024": "2026-12-04T03:25:06.552989+00:00",
+  "0001746822-26-000007": "2026-12-04T03:25:06.552989+00:00",
+  "0002147380-26-000008": "2026-12-04T03:25:06.552989+00:00",
+  "0002036989-26-000016": "2026-12-04T03:25:06.552989+00:00",
+  "0001437749-26-038825": "2026-12-04T03:25:06.552989+00:00",
+  "0000875320-26-000307": "2026-12-04T03:25:06.552989+00:00",
+  "0001493152-26-055252": "2026-12-04T03:25:06.552989+00:00",
+  "0001104659-26-134333": "2026-12-04T03:25:06.552989+00:00",
+  "0001104659-26-134337": "2026-12-04T03:25:06.552989+00:00",
+  "0001104659-26-134338": "2026-12-04T03:25:06.552989+00:00",
+  "0001104659-26-134339": "2026-12-04T03:25:06.552989+00:00",
+  "0001104659-26-134340": "2026-12-04T03:25:06.552989+00:00",
+  "0001104659-26-134341": "2026-12-04T03:25:06.552989+00:00",
+  "0002053086-26-000007": "2026-12-04T03:25:06.552989+00:00",
+  "0001688319-26-000012": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486981": "2026-12-04T03:25:06.552989+00:00",
+  "0001225208-26-009368": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486983": "2026-12-04T03:25:06.552989+00:00",
+  "0002163509-26-000005": "2026-12-04T03:25:06.552989+00:00",
+  "0001771383-26-000004": "2026-12-04T03:25:06.552989+00:00",
+  "0001786065-26-000004": "2026-12-04T03:25:06.552989+00:00",
+  "0001942639-26-000004": "2026-12-04T03:25:06.552989+00:00",
+  "0001945352-26-000004": "2026-12-04T03:25:06.552989+00:00",
+  "0002102673-26-000007": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077079": "2026-12-04T03:25:06.552989+00:00",
+  "0001564252-26-000012": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486989": "2026-12-04T03:25:06.552989+00:00",
+  "0001477932-26-007383": "2026-12-04T03:25:06.552989+00:00",
+  "0001853867-26-000022": "2026-12-04T03:25:06.552989+00:00",
+  "0001872870-26-000023": "2026-12-04T03:25:06.552989+00:00",
+  "0001936541-26-000022": "2026-12-04T03:25:06.552989+00:00",
+  "0001974721-26-000020": "2026-12-04T03:25:06.552989+00:00",
+  "0001999642-26-000020": "2026-12-04T03:25:06.552989+00:00",
+  "0002031802-26-000014": "2026-12-04T03:25:06.552989+00:00",
+  "0002075228-26-000036": "2026-12-04T03:25:06.552989+00:00",
+  "0001964738-26-000068": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486944": "2026-12-04T03:25:06.552989+00:00",
+  "0000024741-26-000283": "2026-12-04T03:25:06.552989+00:00",
+  "0001437749-26-038779": "2026-12-04T03:25:06.552989+00:00",
+  "0002125773-26-000021": "2026-12-04T03:25:06.552989+00:00",
+  "0001781127-26-000014": "2026-12-04T03:25:06.552989+00:00",
+  "0002064832-26-000342": "2026-12-04T03:25:06.552989+00:00",
+  "0002064832-26-000343": "2026-12-04T03:25:06.552989+00:00",
+  "0001714468-26-000016": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486987": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126441": "2026-12-04T03:25:06.552989+00:00",
+  "0001104659-26-134311": "2026-12-04T03:25:06.552989+00:00",
+  "0001104659-26-134304": "2026-12-04T03:25:06.552989+00:00",
+  "0001104659-26-134306": "2026-12-04T03:25:06.552989+00:00",
+  "0001104659-26-134308": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486315": "2026-12-04T03:25:06.552989+00:00",
+  "0001398344-26-021179": "2026-12-04T03:25:06.552989+00:00",
+  "0001477932-26-007386": "2026-12-04T03:25:06.552989+00:00",
+  "0001225208-26-009373": "2026-12-04T03:25:06.552989+00:00",
+  "0001347535-26-000013": "2026-12-04T03:25:06.552989+00:00",
+  "0001104659-26-134316": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077105": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486941": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-076962": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077069": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126436": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126440": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-076979": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-076981": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-076983": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-076985": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-076987": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-076989": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-076991": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-076993": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-076995": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-076997": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-076973": "2026-12-04T03:25:06.552989+00:00",
+  "0002157579-26-000005": "2026-12-04T03:25:06.552989+00:00",
+  "0001739090-26-000014": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077070": "2026-12-04T03:25:06.552989+00:00",
+  "0001174947-26-001024": "2026-12-04T03:25:06.552989+00:00",
+  "0001684794-26-000004": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077108": "2026-12-04T03:25:06.552989+00:00",
+  "0001437749-26-038782": "2026-12-04T03:25:06.552989+00:00",
+  "0001964738-26-000067": "2026-12-04T03:25:06.552989+00:00",
+  "0001445826-26-000022": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-076964": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486905": "2026-12-04T03:25:06.552989+00:00",
+  "0000700565-26-000053": "2026-12-04T03:25:06.552989+00:00",
+  "0001437749-26-038820": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486916": "2026-12-04T03:25:06.552989+00:00",
+  "0002073587-26-000046": "2026-12-04T03:25:06.552989+00:00",
+  "0002073590-26-000040": "2026-12-04T03:25:06.552989+00:00",
+  "0002073591-26-000041": "2026-12-04T03:25:06.552989+00:00",
+  "0002073801-26-000053": "2026-12-04T03:25:06.552989+00:00",
+  "0001518338-26-000009": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486938": "2026-12-04T03:25:06.552989+00:00",
+  "0001178913-26-005474": "2026-12-04T03:25:06.552989+00:00",
+  "0001178913-26-005475": "2026-12-04T03:25:06.552989+00:00",
+  "0001178913-26-005476": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077083": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126295": "2026-12-04T03:25:06.552989+00:00",
+  "0001683168-26-009282": "2026-12-04T03:25:06.552989+00:00",
+  "0002015707-26-000005": "2026-12-04T03:25:06.552989+00:00",
+  "0002015720-26-000005": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077099": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077096": "2026-12-04T03:25:06.552989+00:00",
+  "0002029118-26-000149": "2026-12-04T03:25:06.552989+00:00",
+  "0000063296-26-000156": "2026-12-04T03:25:06.552989+00:00",
+  "0001380615-26-000020": "2026-12-04T03:25:06.552989+00:00",
+  "0002154593-26-000007": "2026-12-04T03:25:06.552989+00:00",
+  "0001178913-26-005473": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077068": "2026-12-04T03:25:06.552989+00:00",
+  "0001140361-26-046831": "2026-12-04T03:25:06.552989+00:00",
+  "0001999371-26-026927": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077102": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077103": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077106": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077110": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-076958": "2026-12-04T03:25:06.552989+00:00",
+  "0001992352-26-000012": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126405": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126407": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486982": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126468": "2026-12-04T03:25:06.552989+00:00",
+  "0001965451-26-000010": "2026-12-04T03:25:06.552989+00:00",
+  "0001851021-26-000028": "2026-12-04T03:25:06.552989+00:00",
+  "0001225208-26-009375": "2026-12-04T03:25:06.552989+00:00",
+  "0001963953-26-000015": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126421": "2026-12-04T03:25:06.552989+00:00",
+  "0001225208-26-009369": "2026-12-04T03:25:06.552989+00:00",
+  "0001850060-26-000012": "2026-12-04T03:25:06.552989+00:00",
+  "0001437749-26-038814": "2026-12-04T03:25:06.552989+00:00",
+  "0001437749-26-038815": "2026-12-04T03:25:06.552989+00:00",
+  "0001437749-26-038817": "2026-12-04T03:25:06.552989+00:00",
+  "0001437749-26-038818": "2026-12-04T03:25:06.552989+00:00",
+  "0002098091-26-000007": "2026-12-04T03:25:06.552989+00:00",
+  "0001104659-26-134279": "2026-12-04T03:25:06.552989+00:00",
+  "0002009638-26-000006": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486926": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077109": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077111": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486313": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486380": "2026-12-04T03:25:06.552989+00:00",
+  "0000076334-26-000174": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486406": "2026-12-04T03:25:06.552989+00:00",
+  "0001823308-26-000018": "2026-12-04T03:25:06.552989+00:00",
+  "0001140361-26-046829": "2026-12-04T03:25:06.552989+00:00",
+  "0001437749-26-038774": "2026-12-04T03:25:06.552989+00:00",
+  "0001318894-26-000007": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486806": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486807": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126457": "2026-12-04T03:25:06.552989+00:00",
+  "0001955149-26-000005": "2026-12-04T03:25:06.552989+00:00",
+  "0001435737-26-000005": "2026-12-04T03:25:06.552989+00:00",
+  "0001969228-26-000005": "2026-12-04T03:25:06.552989+00:00",
+  "0002049487-26-000006": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486374": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486943": "2026-12-04T03:25:06.552989+00:00",
+  "0001096906-26-001925": "2026-12-04T03:25:06.552989+00:00",
+  "0001187308-26-000006": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077075": "2026-12-04T03:25:06.552989+00:00",
+  "0001140361-26-046828": "2026-12-04T03:25:06.552989+00:00",
+  "0001140361-26-046827": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077092": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077093": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077094": "2026-12-04T03:25:06.552989+00:00",
+  "0001285785-26-000162": "2026-12-04T03:25:06.552989+00:00",
+  "0001586648-26-000041": "2026-12-04T03:25:06.552989+00:00",
+  "0002082930-26-000026": "2026-12-04T03:25:06.552989+00:00",
+  "0001586695-26-000019": "2026-12-04T03:25:06.552989+00:00",
+  "0001591630-26-000005": "2026-12-04T03:25:06.552989+00:00",
+  "0001225208-26-009371": "2026-12-04T03:25:06.552989+00:00",
+  "0001437749-26-038784": "2026-12-04T03:25:06.552989+00:00",
+  "0001808471-26-000030": "2026-12-04T03:25:06.552989+00:00",
+  "0001437749-26-038786": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486335": "2026-12-04T03:25:06.552989+00:00",
+  "0001437749-26-038796": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486834": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077084": "2026-12-04T03:25:06.552989+00:00",
+  "0001633076-26-000016": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486824": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126293": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486325": "2026-12-04T03:25:06.552989+00:00",
+  "0001140361-26-046826": "2026-12-04T03:25:06.552989+00:00",
+  "0002114309-26-000012": "2026-12-04T03:25:06.552989+00:00",
+  "0002037711-26-000010": "2026-12-04T03:25:06.552989+00:00",
+  "0001437749-26-038788": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126446": "2026-12-04T03:25:06.552989+00:00",
+  "0001628280-26-077066": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486936": "2026-12-04T03:25:06.552989+00:00",
+  "0001617890-26-000008": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486967": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486401": "2026-12-04T03:25:06.552989+00:00",
+  "0002024169-26-000029": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486846": "2026-12-04T03:25:06.552989+00:00",
+  "0001213900-26-126450": "2026-12-04T03:25:06.552989+00:00",
+  "0001493152-26-055260": "2026-12-04T03:25:06.552989+00:00",
+  "0001586647-26-000013": "2026-12-04T03:25:06.552989+00:00",
+  "0002037547-26-000010": "2026-12-04T03:25:06.552989+00:00",
+  "0001235746-26-000004": "2026-12-04T03:25:06.552989+00:00",
+  "0000310354-26-000128": "2026-12-04T03:25:06.552989+00:00",
+  "0002161226-26-000005": "2026-12-04T03:25:06.552989+00:00",
+  "0001767799-26-000009": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486358": "2026-12-04T03:25:06.552989+00:00",
+  "0002109093-26-000006": "2026-12-04T03:25:06.552989+00:00",
+  "0001214659-26-015062": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486948": "2026-12-04T03:25:06.552989+00:00",
+  "0001140361-26-046830": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486346": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486387": "2026-12-04T03:25:06.552989+00:00",
+  "0001193125-26-486932": "2026-12-04T03:25:06.552989+00:00",
+  "0001214659-26-015048": "2026-12-04T03:25:06.552989+00:00",
+  "0001437749-26-038812": "2026-12-04T03:25:06.552989+00:00",
+  "0001437749-26-038813": "2026-12-04T03:25:06.552989+00:00",
+  "0001813798-26-000027": "2026-12-04T03:25:06.552989+00:00"
  },
  "f4_index": {
   "2026-11-24": "done",
@@ -222599,7 +223816,8 @@
   "2026-11-27": "done",
   "2026-11-30": "done",
   "2026-12-01": "done",
-  "2026-12-02": "done"
+  "2026-12-02": "done",
+  "2026-12-03": "done"
  },
  "insiders": {
   "0002066836": {
@@ -227900,10 +229118,10 @@
    "cik": "0001730984",
    "issuer": "BayCom Corp",
    "ticker": "BCML",
-   "cap": 328149507.5186119,
+   "cap": 327385102.66116714,
    "kind": "Cluster",
    "n": 2,
-   "total": 219770,
+   "total": 279130,
    "people": [
     {
      "owner": "PERDUE MICHAEL J",
@@ -227922,18 +229140,18 @@
      "owner": "Laverne Robert G.",
      "role": "Director",
      "insider": true,
-     "usd": 68770,
+     "usd": 128130,
      "first": "2026-11-20",
      "plan": false,
-     "pct_added": 2.5,
+     "pct_added": 4.6,
      "new_position": false,
-     "link": "https://www.sec.gov/Archives/edgar/data/1730984/000143774926038092/0001437749-26-038092-index.htm",
-     "n": 2,
-     "last": "2026-11-23"
+     "link": "https://www.sec.gov/Archives/edgar/data/1730984/000143774926038821/0001437749-26-038821-index.htm",
+     "n": 3,
+     "last": "2026-12-03"
     }
    ],
    "start": "2026-11-19",
-   "link": "https://www.sec.gov/Archives/edgar/data/1730984/000143774926038092/0001437749-26-038092-index.htm",
+   "link": "https://www.sec.gov/Archives/edgar/data/1730984/000143774926038821/0001437749-26-038821-index.htm",
    "updated": "2026-11-20T21:51:48.661172+00:00"
   },
   "0001841644": {
@@ -229615,11 +230833,24 @@
    "cik": "0001533998",
    "issuer": "DarioHealth Corp.",
    "ticker": "DRIO",
-   "cap": 18510715.918537855,
+   "cap": 22009693.43820715,
    "kind": "Cluster",
    "n": 4,
-   "total": 119742,
+   "total": 122442,
    "people": [
+    {
+     "owner": "Raphael Erez",
+     "role": "Chief Executive Officer, Director",
+     "insider": true,
+     "usd": 41110,
+     "first": "2026-11-24",
+     "plan": false,
+     "pct_added": 6.0,
+     "new_position": false,
+     "link": "https://www.sec.gov/Archives/edgar/data/1533998/000110465926134316/0001104659-26-134316-index.htm",
+     "n": 2,
+     "last": "2026-12-02"
+    },
     {
      "owner": "Matheis Dennis",
      "role": "Director",
@@ -229632,19 +230863,6 @@
      "link": "https://www.sec.gov/Archives/edgar/data/1533998/000110465926132811/0001104659-26-132811-index.htm",
      "n": 1,
      "last": "2026-11-25"
-    },
-    {
-     "owner": "Raphael Erez",
-     "role": "Chief Executive Officer, Director",
-     "insider": true,
-     "usd": 38410,
-     "first": "2026-11-24",
-     "plan": false,
-     "pct_added": 5.7,
-     "new_position": false,
-     "link": "https://www.sec.gov/Archives/edgar/data/1533998/000110465926132064/0001104659-26-132064-index.htm",
-     "n": 1,
-     "last": "2026-11-24"
     },
     {
      "owner": "PALUMBO JOHN R",
@@ -229674,7 +230892,7 @@
     }
    ],
    "start": "2026-11-24",
-   "link": "https://www.sec.gov/Archives/edgar/data/1533998/000110465926132810/0001104659-26-132810-index.htm",
+   "link": "https://www.sec.gov/Archives/edgar/data/1533998/000110465926134316/0001104659-26-134316-index.htm",
    "updated": "2026-11-30T23:27:10.201270+00:00"
   },
   "0001286613": {
@@ -230594,6 +231812,126 @@
    "start": "2026-11-27",
    "link": "https://www.sec.gov/Archives/edgar/data/1288847/000150497026000006/0001504970-26-000006-index.htm",
    "updated": "2026-12-03T23:44:41.452391+00:00"
+  },
+  "0001803696": {
+   "cik": "0001803696",
+   "issuer": "Adeia Inc.",
+   "ticker": "ADEA",
+   "cap": 1764777275.12887,
+   "kind": "Cluster",
+   "n": 2,
+   "total": 260971,
+   "people": [
+    {
+     "owner": "MOLONEY DANIEL M",
+     "role": "Director",
+     "insider": true,
+     "usd": 162700,
+     "first": "2026-12-01",
+     "plan": false,
+     "pct_added": 8.5,
+     "new_position": false,
+     "link": "https://www.sec.gov/Archives/edgar/data/1803696/000119312526486933/0001193125-26-486933-index.htm",
+     "n": 1,
+     "last": "2026-12-01"
+    },
+    {
+     "owner": "VIJ SANDEEP",
+     "role": "Director",
+     "insider": true,
+     "usd": 98271,
+     "first": "2026-12-02",
+     "plan": false,
+     "pct_added": 29.1,
+     "new_position": false,
+     "link": "https://www.sec.gov/Archives/edgar/data/1803696/000119312526486939/0001193125-26-486939-index.htm",
+     "n": 1,
+     "last": "2026-12-02"
+    }
+   ],
+   "start": "2026-12-01",
+   "link": "https://www.sec.gov/Archives/edgar/data/1803696/000119312526486939/0001193125-26-486939-index.htm",
+   "updated": "2026-12-04T03:25:06.552989+00:00"
+  },
+  "0001758021": {
+   "cik": "0001758021",
+   "issuer": "Karat Packaging Inc.",
+   "ticker": "KRT",
+   "cap": 682144144.2759705,
+   "kind": "Large buy",
+   "n": 1,
+   "total": 1136975,
+   "people": [
+    {
+     "owner": "Yu Alan",
+     "role": "Chief Executive Officer, Director",
+     "insider": true,
+     "usd": 1136975,
+     "first": "2026-12-03",
+     "plan": false,
+     "pct_added": 0.5,
+     "new_position": false,
+     "link": "https://www.sec.gov/Archives/edgar/data/1758021/000121390026126457/0001213900-26-126457-index.htm",
+     "n": 1,
+     "last": "2026-12-03"
+    },
+    {
+     "owner": "Guo Jian",
+     "role": "Chief Financial Officer, Director",
+     "insider": true,
+     "usd": 6004,
+     "first": "2026-11-09",
+     "plan": false,
+     "pct_added": null,
+     "new_position": true,
+     "link": "https://www.sec.gov/Archives/edgar/data/1758021/000121390026117672/0001213900-26-117672-index.htm",
+     "n": 1,
+     "last": "2026-11-09"
+    }
+   ],
+   "start": "2026-12-03",
+   "link": "https://www.sec.gov/Archives/edgar/data/1758021/000121390026126457/0001213900-26-126457-index.htm",
+   "updated": "2026-12-04T03:25:06.552989+00:00"
+  },
+  "0002084261": {
+   "cik": "0002084261",
+   "issuer": "URSB Bancorp, Inc.",
+   "ticker": "URSB",
+   "cap": 35015625.0,
+   "kind": "Cluster",
+   "n": 2,
+   "total": 341049,
+   "people": [
+    {
+     "owner": "Totten Kenneth R.",
+     "role": "President & CEO, Director",
+     "insider": true,
+     "usd": 321068,
+     "first": "2026-12-02",
+     "plan": false,
+     "pct_added": 219.6,
+     "new_position": false,
+     "link": "https://www.sec.gov/Archives/edgar/data/2084261/000143774926038812/0001437749-26-038812-index.htm",
+     "n": 1,
+     "last": "2026-12-02"
+    },
+    {
+     "owner": "Van Steyn David",
+     "role": "CFO & Treasurer",
+     "insider": true,
+     "usd": 19981,
+     "first": "2026-12-02",
+     "plan": false,
+     "pct_added": 9.0,
+     "new_position": false,
+     "link": "https://www.sec.gov/Archives/edgar/data/2084261/000143774926038813/0001437749-26-038813-index.htm",
+     "n": 1,
+     "last": "2026-12-02"
+    }
+   ],
+   "start": "2026-12-02",
+   "link": "https://www.sec.gov/Archives/edgar/data/2084261/000143774926038812/0001437749-26-038812-index.htm",
+   "updated": "2026-12-04T03:25:06.552989+00:00"
   }
  },
  "mixes": {
@@ -230628,6 +231966,2574 @@
      "share_prior": 0.4845728553593722,
      "margin": -0.4068010075566751,
      "margin_prior": -0.20929947245736719
+    }
+   ]
+  },
+  "0001140361-26-039933": {
+   "acc": "0001140361-26-039933",
+   "cik": "0000008177",
+   "issuer": "ATLANTIC AMERICAN CORP",
+   "ticker": "AAME",
+   "cap": 25292562.72,
+   "form": "10-K",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-10-16",
+   "link": "https://www.sec.gov/Archives/edgar/data/8177/000114036126039933/0001140361-26-039933-index.htm",
+   "note": "mix shift (12M to 2025-12-31): American Southern +23% now 42% of revenue (from 38%); Bankers Fidelity +5%; total +12%; American Southern margin 1% -> 6%",
+   "months": 12,
+   "period_end": "2025-12-31",
+   "total_growth": 0.11694557667678152,
+   "rows": [
+    {
+     "segment": "Bankers Fidelity",
+     "rev": 121701000.0,
+     "growth": 0.04957180926754812,
+     "share": 0.5790350130127178,
+     "share_prior": 0.6162042375898774,
+     "margin": 0.07094436364532748,
+     "margin_prior": 0.07149448483437255
+    },
+    {
+     "segment": "American Southern",
+     "rev": 88478000.0,
+     "growth": 0.22511769592910547,
+     "share": 0.42096498698728224,
+     "share_prior": 0.3837957624101226,
+     "margin": 0.057731865548497935,
+     "margin_prior": 0.007103295486014954
+    }
+   ]
+  },
+  "0000014707-26-000144": {
+   "acc": "0000014707-26-000144",
+   "cik": "0000014707",
+   "issuer": "CALERES INC",
+   "ticker": "CAL",
+   "cap": 334008177.36,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-09-10",
+   "link": "https://www.sec.gov/Archives/edgar/data/14707/000001470726000144/0000014707-26-000144-index.htm",
+   "note": "mix shift (6M to 2026-08-01): Brand Portfolio +22% now 50% of revenue (from 44%); Famous Footwear -5%; total +7%",
+   "months": 6,
+   "period_end": "2026-08-01",
+   "total_growth": 0.07106611496406035,
+   "rows": [
+    {
+     "segment": "Brand Portfolio",
+     "rev": 696867000.0,
+     "growth": 0.22040051487263912,
+     "share": 0.5011455915221913,
+     "share_prior": 0.439822873885837,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Famous Footwear",
+     "rev": 693681000.0,
+     "growth": -0.046183736691650545,
+     "share": 0.49885440847780876,
+     "share_prior": 0.560177126114163,
+     "margin": null,
+     "margin_prior": null
+    }
+   ]
+  },
+  "0000027996-26-000135": {
+   "acc": "0000027996-26-000135",
+   "cik": "0000027996",
+   "issuer": "DELUXE CORP",
+   "ticker": "DLX",
+   "cap": 953862532.1400001,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-05",
+   "link": "https://www.sec.gov/Archives/edgar/data/27996/000002799626000135/0000027996-26-000135-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Merchant Services +17%, Data Solutions +21% now 40% of revenue (from 33%); Print -14%; total -0%; Merchant Services margin 21% -> 24%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": -0.004255319148936176,
+   "rows": [
+    {
+     "segment": "Print",
+     "rev": 736700000.0,
+     "growth": -0.13563299307755483,
+     "share": 0.4629839115133233,
+     "share_prior": 0.5333541927409261,
+     "margin": 0.34749558843491246,
+     "margin_prior": 0.322304352927373
+    },
+    {
+     "segment": "Merchant Services",
+     "rev": 347500000.0,
+     "growth": 0.16924629878869446,
+     "share": 0.21838863750628457,
+     "share_prior": 0.18598247809762203,
+     "margin": 0.2414388489208633,
+     "margin_prior": 0.21366083445491252
+    },
+    {
+     "segment": "Data Solutions",
+     "rev": 282600000.0,
+     "growth": 0.20614596670934704,
+     "share": 0.17760180995475114,
+     "share_prior": 0.14662077596996245,
+     "margin": 0.2427459306440198,
+     "margin_prior": 0.29492104139991465
+    },
+    {
+     "segment": "B2 BPayments",
+     "rev": 224400000.0,
+     "growth": 0.04761904761904767,
+     "share": 0.14102564102564102,
+     "share_prior": 0.13404255319148936,
+     "margin": 0.25846702317290554,
+     "margin_prior": 0.2138188608776844
+    }
+   ]
+  },
+  "0000028823-26-000040": {
+   "acc": "0000028823-26-000040",
+   "cik": "0000028823",
+   "issuer": "DIEBOLD NIXDORF, Inc",
+   "ticker": "DBD",
+   "cap": 1756562234.8,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-10-28",
+   "link": "https://www.sec.gov/Archives/edgar/data/28823/000002882326000040/0000028823-26-000040-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Retail +22% now 31% of revenue (from 26%); Banking -2%; total +4%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.03894132889135671,
+   "rows": [
+    {
+     "segment": "Banking",
+     "rev": 1950500000.0,
+     "growth": -0.024262131065532766,
+     "share": 0.6949442405672142,
+     "share_prior": 0.7399592818804368,
+     "margin": 0.27454498846449626,
+     "margin_prior": 0.2666833416708354
+    },
+    {
+     "segment": "Retail",
+     "rev": 856200000.0,
+     "growth": 0.21879003558718857,
+     "share": 0.30505575943278584,
+     "share_prior": 0.2600407181195632,
+     "margin": 0.2168885774351787,
+     "margin_prior": 0.24284697508896796
+    }
+   ]
+  },
+  "0001193125-26-445403": {
+   "acc": "0001193125-26-445403",
+   "cik": "0000031235",
+   "issuer": "EASTMAN KODAK CO",
+   "ticker": "KODK",
+   "cap": 810306000.0,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-03",
+   "link": "https://www.sec.gov/Archives/edgar/data/31235/000119312526445403/0001193125-26-445403-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Advanced Materials And Chemicals +21%, Brand +38% now 36% of revenue (from 32%); Print +4%; total +10%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.09778357235984347,
+   "rows": [
+    {
+     "segment": "Print",
+     "rev": 540000000.0,
+     "growth": 0.03846153846153855,
+     "share": 0.6413301662707839,
+     "share_prior": 0.6779661016949152,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Advanced Materials And Chemicals",
+     "rev": 280000000.0,
+     "growth": 0.21212121212121215,
+     "share": 0.332541567695962,
+     "share_prior": 0.3011734028683181,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Brand",
+     "rev": 22000000.0,
+     "growth": 0.375,
+     "share": 0.026128266033254157,
+     "share_prior": 0.020860495436766623,
+     "margin": null,
+     "margin_prior": null
+    }
+   ]
+  },
+  "0001628280-26-069796": {
+   "acc": "0001628280-26-069796",
+   "cik": "0000049754",
+   "issuer": "Dine Brands Global, Inc.",
+   "ticker": "DIN",
+   "cap": 454670948.99999994,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-04",
+   "link": "https://www.sec.gov/Archives/edgar/data/49754/000162828026069796/0001628280-26-069796-index.htm",
+   "note": "mix shift (9M to 2026-09-27): Company Owned Restaurants +88% now 20% of revenue (from 12%); Franchise -2%; total +8%; Company Owned Restaurants margin -10% -> -4%",
+   "months": 9,
+   "period_end": "2026-09-27",
+   "total_growth": 0.08055009823182702,
+   "rows": [
+    {
+     "segment": "Franchise",
+     "rev": 490900000.0,
+     "growth": -0.022695600238901048,
+     "share": 0.6865734265734266,
+     "share_prior": 0.7591053347438417,
+     "margin": 0.508250152780607,
+     "margin_prior": 0.5100537527374079
+    },
+    {
+     "segment": "Company Owned Restaurants",
+     "rev": 145100000.0,
+     "growth": 0.8771021992238033,
+     "share": 0.20293706293706293,
+     "share_prior": 0.116820311319329,
+     "margin": -0.03583735354927636,
+     "margin_prior": -0.09831824062095731
+    },
+    {
+     "segment": "Rental",
+     "rev": 79000000.0,
+     "growth": -0.037758830694275325,
+     "share": 0.11048951048951049,
+     "share_prior": 0.12407435393682938,
+     "margin": 0.23924050632911392,
+     "margin_prior": 0.22533495736906212
+    }
+   ]
+  },
+  "0000065270-26-000045": {
+   "acc": "0000065270-26-000045",
+   "cik": "0000065270",
+   "issuer": "METHODE ELECTRONICS INC",
+   "ticker": "MEI",
+   "cap": 404214901.02,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-09-02",
+   "link": "https://www.sec.gov/Archives/edgar/data/65270/000006527026000045/0000065270-26-000045-index.htm",
+   "note": "mix shift (3M to 2026-08-01): Industrial +27% now 59% of revenue (from 51%); Automotive -0%; total +10%",
+   "months": 3,
+   "period_end": "2026-08-01",
+   "total_growth": 0.10353430353430348,
+   "rows": [
+    {
+     "segment": "Industrial",
+     "rev": 156800000.0,
+     "growth": 0.2696356275303644,
+     "share": 0.5908063300678221,
+     "share_prior": 0.5135135135135135,
+     "margin": 0.20153061224489796,
+     "margin_prior": 0.2145748987854251
+    },
+    {
+     "segment": "Automotive",
+     "rev": 105700000.0,
+     "growth": -0.0037700282752121117,
+     "share": 0.39826676714393366,
+     "share_prior": 0.4411642411642412,
+     "margin": -0.11069063386944182,
+     "margin_prior": -0.117813383600377
+    },
+    {
+     "segment": "Interface",
+     "rev": 2900000.0,
+     "growth": -0.7339449541284404,
+     "share": 0.01092690278824416,
+     "share_prior": 0.045322245322245325,
+     "margin": -0.27586206896551724,
+     "margin_prior": 0.27522935779816515
+    }
+   ]
+  },
+  "0001104659-26-126202": {
+   "acc": "0001104659-26-126202",
+   "cik": "0000101538",
+   "issuer": "UNITED STATES ANTIMONY CORP",
+   "ticker": "UAMY",
+   "cap": 386763234.06,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-12",
+   "link": "https://www.sec.gov/Archives/edgar/data/101538/000110465926126202/0001104659-26-126202-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Zeolite +48% now 16% of revenue (from 10%); Antimony -11%; total -5%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": -0.05276881958528434,
+   "rows": [
+    {
+     "segment": "Antimony",
+     "rev": 20925712.0,
+     "growth": -0.11226991710049772,
+     "share": 0.842314610648338,
+     "share_prior": 0.8987716855544607,
+     "margin": -0.4237014730968294,
+     "margin_prior": -0.0708351836802709
+    },
+    {
+     "segment": "Zeolite",
+     "rev": 3917395.0,
+     "growth": 0.4755211356412219,
+     "share": 0.15768538935166201,
+     "share_prior": 0.10122831444553929,
+     "margin": -0.41743862949740834,
+     "margin_prior": -0.25102347601041536
+    }
+   ]
+  },
+  "0000352825-26-000058": {
+   "acc": "0000352825-26-000058",
+   "cik": "0000352825",
+   "issuer": "FOSTER L B CO",
+   "ticker": "FSTR",
+   "cap": 415761900.32000005,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-04",
+   "link": "https://www.sec.gov/Archives/edgar/data/352825/000035282526000058/0000352825-26-000058-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Rail Technologies And Services +20% now 41% of revenue (from 38%); Infrastructure Solutions +4%; total +10%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.09823280676559754,
+   "rows": [
+    {
+     "segment": "Rail Technologies And Services",
+     "rev": 249709000.0,
+     "growth": 0.2018183043277375,
+     "share": 0.41228488733982643,
+     "share_prior": 0.3767497860365261,
+     "margin": 0.06286917972520013,
+     "margin_prior": 0.04709879870629909
+    },
+    {
+     "segment": "Infrastructure Solutions",
+     "rev": 177981000.0,
+     "growth": 0.03561619923193304,
+     "share": 0.2938575563300868,
+     "share_prior": 0.31162510698173695,
+     "margin": 0.06446193694832594,
+     "margin_prior": 0.06091586174793436
+    },
+    {
+     "segment": "Precast Concrete Products",
+     "rev": 127316000.0,
+     "growth": 0.08215894602634943,
+     "share": 0.21020653126862604,
+     "share_prior": 0.21332883647388196,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Steel Products",
+     "rev": 50665000.0,
+     "growth": -0.06539383877513372,
+     "share": 0.08365102506146076,
+     "share_prior": 0.098296270507855,
+     "margin": null,
+     "margin_prior": null
+    }
+   ]
+  },
+  "0001437749-26-036929": {
+   "acc": "0001437749-26-036929",
+   "cik": "0000352955",
+   "issuer": "CKX LANDS, INC.",
+   "ticker": "CKX",
+   "cap": 30714809.840000004,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-13",
+   "link": "https://www.sec.gov/Archives/edgar/data/352955/000143774926036929/0001437749-26-036929-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Surface +131% (possible acquisition) now 88% of revenue (from 35%); Oil And Gas -80%; total -9%; Surface margin 97% -> 100%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": -0.08888901290391893,
+   "rows": [
+    {
+     "segment": "Surface",
+     "rev": 573723.0,
+     "growth": 1.3059328062764517,
+     "share": 0.8785324792855644,
+     "share_prior": 0.3471222544816319,
+     "margin": 0.9999111069279077,
+     "margin_prior": 0.9702977857984028
+    },
+    {
+     "segment": "Oil And Gas",
+     "rev": 72917.0,
+     "growth": -0.8045806968598159,
+     "share": 0.11165658827006325,
+     "share_prior": 0.5205808367945153,
+     "margin": 0.8906427856329799,
+     "margin_prior": 0.8947822614577722
+    },
+    {
+     "segment": "Timber",
+     "rev": 6407.0,
+     "growth": -0.9324334300026365,
+     "share": 0.009810932444372304,
+     "share_prior": 0.13229690872385277,
+     "margin": 0.985640705478383,
+     "margin_prior": 0.8989823358818877
+    }
+   ]
+  },
+  "0000768899-26-000040": {
+   "acc": "0000768899-26-000040",
+   "cik": "0000768899",
+   "issuer": "TrueBlue, Inc.",
+   "ticker": "TBI",
+   "cap": 349350960.42,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-04",
+   "link": "https://www.sec.gov/Archives/edgar/data/768899/000076889926000040/0000768899-26-000040-index.htm",
+   "note": "mix shift (9M to 2026-09-27): People Ready +26% now 61% of revenue (from 55%); People Management -1%; total +14%",
+   "months": 9,
+   "period_end": "2026-09-27",
+   "total_growth": 0.13732041318429578,
+   "rows": [
+    {
+     "segment": "People Ready",
+     "rev": 825329000.0,
+     "growth": 0.2620346286586326,
+     "share": 0.6058332060979047,
+     "share_prior": 0.5459647910076564,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "People Management",
+     "rev": 396458000.0,
+     "growth": -0.01449700464838799,
+     "share": 0.2910202128159354,
+     "share_prior": 0.33585207781810106,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "People Solutions",
+     "rev": 140517000.0,
+     "growth": -0.007381924527768757,
+     "share": 0.10314658108615991,
+     "share_prior": 0.11818313117424252,
+     "margin": null,
+     "margin_prior": null
+    }
+   ]
+  },
+  "0000790816-26-000045": {
+   "acc": "0000790816-26-000045",
+   "cik": "0000790816",
+   "issuer": "BRANDYWINE REALTY TRUST",
+   "ticker": "BDN",
+   "cap": 481229002.72,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-10-29",
+   "link": "https://www.sec.gov/Archives/edgar/data/790816/000079081626000045/0000790816-26-000045-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Philadelphia CBD +18% now 59% of revenue (from 53%); Pennsylvania Suburbs +7%; total +7%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.06890512598395548,
+   "rows": [
+    {
+     "segment": "Philadelphia CBD",
+     "rev": 201008000.0,
+     "growth": 0.18017155841029586,
+     "share": 0.5902174615199404,
+     "share_prior": 0.5345718303139869,
+     "margin": 0.5987522884661307,
+     "margin_prior": 0.6302393715396223
+    },
+    {
+     "segment": "Pennsylvania Suburbs",
+     "rev": 101727000.0,
+     "growth": 0.07302434496434751,
+     "share": 0.2986998114902838,
+     "share_prior": 0.2975531367305688,
+     "margin": 0.6354851710951861,
+     "margin_prior": 0.6884519640521497
+    },
+    {
+     "segment": "Austin Texas",
+     "rev": 37831000.0,
+     "growth": -0.2927066389963916,
+     "share": 0.11108272698977584,
+     "share_prior": 0.16787503295544423,
+     "margin": 0.5596204171182364,
+     "margin_prior": 0.5869276646661805
+    }
+   ]
+  },
+  "0001628280-26-068450": {
+   "acc": "0001628280-26-068450",
+   "cik": "0000791963",
+   "issuer": "OPPENHEIMER HOLDINGS INC",
+   "ticker": "OPY",
+   "cap": 922234750.4999999,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-10-30",
+   "link": "https://www.sec.gov/Archives/edgar/data/791963/000162828026068450/0001628280-26-068450-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Capital Markets +23% now 36% of revenue (from 33%); Wealth Management +6%; total +12%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.11723511892009841,
+   "rows": [
+    {
+     "segment": "Wealth Management",
+     "rev": 716866000.0,
+     "growth": 0.06294334653982103,
+     "share": 0.6393584885130308,
+     "share_prior": 0.6720148907951888,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Capital Markets",
+     "rev": 404361000.0,
+     "growth": 0.2284745577338474,
+     "share": 0.3606415114869692,
+     "share_prior": 0.3279851092048112,
+     "margin": null,
+     "margin_prior": null
+    }
+   ]
+  },
+  "0000792987-26-000055": {
+   "acc": "0000792987-26-000055",
+   "cik": "0000792987",
+   "issuer": "ASTEC INDUSTRIES INC",
+   "ticker": "ASTE",
+   "cap": 866428832.0,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-05",
+   "link": "https://www.sec.gov/Archives/edgar/data/792987/000079298726000055/0000792987-26-000055-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Material Solutions +34% now 43% of revenue (from 37%); Infrastructure Group +3%; total +15%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.1455733808674986,
+   "rows": [
+    {
+     "segment": "Infrastructure Group",
+     "rev": 654300000.0,
+     "growth": 0.03234458819816988,
+     "share": 0.5656120331950207,
+     "share_prior": 0.6276490394137453,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Material Solutions",
+     "rev": 502500000.0,
+     "growth": 0.33643617021276606,
+     "share": 0.43438796680497926,
+     "share_prior": 0.3723509605862547,
+     "margin": null,
+     "margin_prior": null
+    }
+   ]
+  },
+  "0001437749-26-034679": {
+   "acc": "0001437749-26-034679",
+   "cik": "0000846913",
+   "issuer": "FUEL TECH, INC.",
+   "ticker": "FTEK",
+   "cap": 40826476.190000005,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-03",
+   "link": "https://www.sec.gov/Archives/edgar/data/846913/000143774926034679/0001437749-26-034679-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Air Pollution Control +25% now 38% of revenue (from 34%); FUELCHEM +1%; total +9%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.09320638188368502,
+   "rows": [
+    {
+     "segment": "FUELCHEM",
+     "rev": 13106000.0,
+     "growth": 0.014789005032907365,
+     "share": 0.6170142648651193,
+     "share_prior": 0.6646937725167267,
+     "margin": 0.4653593773844041,
+     "margin_prior": 0.49144405729771584
+    },
+    {
+     "segment": "Air Pollution Control",
+     "rev": 8135000.0,
+     "growth": 0.24865694551036066,
+     "share": 0.38298573513488066,
+     "share_prior": 0.33530622748327327,
+     "margin": 0.38414259373079285,
+     "margin_prior": 0.4300844205679202
+    }
+   ]
+  },
+  "0000866273-26-000088": {
+   "acc": "0000866273-26-000088",
+   "cik": "0000866273",
+   "issuer": "MATRIX SERVICE CO",
+   "ticker": "MTRX",
+   "cap": 235248010.90000004,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-05",
+   "link": "https://www.sec.gov/Archives/edgar/data/866273/000086627326000088/0000866273-26-000088-index.htm",
+   "note": "mix shift (3M to 2026-09-30): Process And Industrial Facilities +34% now 17% of revenue (from 13%); Utility And Power Infrastructure -21%; total +4%",
+   "months": 3,
+   "period_end": "2026-09-30",
+   "total_growth": 0.03548167865435814,
+   "rows": [
+    {
+     "segment": "Storage And Terminal Solutions",
+     "rev": 122875000.0,
+     "growth": 0.12256644040234232,
+     "share": 0.5600450314946992,
+     "share_prior": 0.5165987049517661,
+     "margin": 0.08951373346897254,
+     "margin_prior": 0.05935555778876109
+    },
+    {
+     "segment": "Utility And Power Infrastructure",
+     "rev": 59145000.0,
+     "growth": -0.20611803868404455,
+     "share": 0.26957365931030713,
+     "share_prior": 0.3516122029034755,
+     "margin": 0.0857553470284893,
+     "margin_prior": 0.09105918041368573
+    },
+    {
+     "segment": "Process And Industrial Facilities",
+     "rev": 37382000.0,
+     "growth": 0.33870505658215166,
+     "share": 0.17038130919499367,
+     "share_prior": 0.13178909214475845,
+     "margin": 0.036835910331175434,
+     "margin_prior": 0.05117461681707492
+    }
+   ]
+  },
+  "0001437749-26-036029": {
+   "acc": "0001437749-26-036029",
+   "cik": "0000884269",
+   "issuer": "ALPHA PRO TECH LTD",
+   "ticker": "APT",
+   "cap": 62297174.82,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-10",
+   "link": "https://www.sec.gov/Archives/edgar/data/884269/000143774926036029/0001437749-26-036029-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Disposable Protective Apparel +26% now 42% of revenue (from 37%); Building Supply +1%; total +10%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.10123898495991512,
+   "rows": [
+    {
+     "segment": "Building Supply",
+     "rev": 28982000.0,
+     "growth": 0.00880643252462665,
+     "share": 0.5812325772616971,
+     "share_prior": 0.6344883941783167,
+     "margin": -0.013663653302049548,
+     "margin_prior": -0.009015280726791744
+    },
+    {
+     "segment": "Disposable Protective Apparel",
+     "rev": 20881000.0,
+     "growth": 0.2616918429003021,
+     "share": 0.418767422738303,
+     "share_prior": 0.36551160582168335,
+     "margin": -0.010631674728221829,
+     "margin_prior": -0.0027794561933534743
+    }
+   ]
+  },
+  "0001493152-26-050165": {
+   "acc": "0001493152-26-050165",
+   "cik": "0000891532",
+   "issuer": "PERMA FIX ENVIRONMENTAL SERVICES INC",
+   "ticker": "PESI",
+   "cap": 294995917.23,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-05",
+   "link": "https://www.sec.gov/Archives/edgar/data/891532/000149315226050165/0001493152-26-050165-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Services +16% now 34% of revenue (from 27%); Treatment -18%; total -9%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": -0.08703409560695408,
+   "rows": [
+    {
+     "segment": "Treatment",
+     "rev": 27768000.0,
+     "growth": -0.17592592592592593,
+     "share": 0.6617888891536977,
+     "share_prior": 0.7331752213929807,
+     "margin": -0.20566839527513686,
+     "margin_prior": 0.12114197530864197
+    },
+    {
+     "segment": "Services",
+     "rev": 14191000.0,
+     "growth": 0.1572209084237135,
+     "share": 0.33821111084630234,
+     "share_prior": 0.2668247786070193,
+     "margin": 0.06187019942216898,
+     "margin_prior": 0.0553698116284759
+    }
+   ]
+  },
+  "0000909494-26-000013": {
+   "acc": "0000909494-26-000013",
+   "cik": "0000909494",
+   "issuer": "TUCOWS INC /PA/",
+   "ticker": "TCX",
+   "cap": 169660295.28,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-05",
+   "link": "https://www.sec.gov/Archives/edgar/data/909494/000090949426000013/0000909494-26-000013-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Ting +27% now 19% of revenue (from 15%); Tucows Domains -4%; total +1%; Ting margin -11% -> 4%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.012486989473159404,
+   "rows": [
+    {
+     "segment": "Tucows Domains",
+     "rev": 193001000.0,
+     "growth": -0.03834157133176541,
+     "share": 0.5940301815014419,
+     "share_prior": 0.6254277113314677,
+     "margin": 0.17910788027005042,
+     "margin_prior": 0.18027265117391478
+    },
+    {
+     "segment": "Ting",
+     "rev": 63272000.0,
+     "growth": 0.2730528560793546,
+     "share": 0.19474239845368282,
+     "share_prior": 0.15488292083990352,
+     "margin": 0.04102920723226704,
+     "margin_prior": -0.10838816120399992
+    },
+    {
+     "segment": "Wavelo Platform Services",
+     "rev": 35041000.0,
+     "growth": -0.024145037317589435,
+     "share": 0.10785131470817265,
+     "share_prior": 0.11189987971105723,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Wavelo",
+     "rev": 33587000.0,
+     "growth": -0.02896874728960075,
+     "share": 0.10337610533670256,
+     "share_prior": 0.10778948811757154,
+     "margin": 0.32789472117188195,
+     "margin_prior": 0.4074705831333661
+    }
+   ]
+  },
+  "0001628280-26-072131": {
+   "acc": "0001628280-26-072131",
+   "cik": "0000912728",
+   "issuer": "FORWARD AIR CORP",
+   "ticker": "FWRD",
+   "cap": 787446548.2299999,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-09",
+   "link": "https://www.sec.gov/Archives/edgar/data/912728/000162828026072131/0001628280-26-072131-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Expedited Freight +21% now 45% of revenue (from 40%); Omni Logistics -4%; total +6%; Expedited Freight margin 7% -> 10%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.06285690389789012,
+   "rows": [
+    {
+     "segment": "Omni Logistics",
+     "rev": 953278000.0,
+     "growth": -0.03842359563028941,
+     "share": 0.4630433526025599,
+     "share_prior": 0.511814580600329,
+     "margin": -0.22771321692098212,
+     "margin_prior": 0.020486801093436355
+    },
+    {
+     "segment": "Expedited Freight",
+     "rev": 929176000.0,
+     "growth": 0.21360812192818734,
+     "share": 0.45133609523962187,
+     "share_prior": 0.3952723091879021,
+     "margin": 0.09836672492617114,
+     "margin_prior": 0.07127976792998193
+    },
+    {
+     "segment": "Intermodal",
+     "rev": 176269000.0,
+     "growth": -0.02056453853420015,
+     "share": 0.08562055215781822,
+     "share_prior": 0.09291311021176879,
+     "margin": 0.07097674576925041,
+     "margin_prior": 0.07811857531810858
+    }
+   ]
+  },
+  "0001628280-26-060057": {
+   "acc": "0001628280-26-060057",
+   "cik": "0000915779",
+   "issuer": "DAKTRONICS INC /SD/",
+   "ticker": "DAKT",
+   "cap": 915684056.0,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-09-02",
+   "link": "https://www.sec.gov/Archives/edgar/data/915779/000162828026060057/0001628280-26-060057-index.htm",
+   "note": "mix shift (3M to 2026-08-01): International +66%, Transportation +29% now 21% of revenue (from 15%); Live Events +8%; total +7%; International margin 24% -> 39%; Transportation margin 31% -> 33%",
+   "months": 3,
+   "period_end": "2026-08-01",
+   "total_growth": 0.07121001771916036,
+   "rows": [
+    {
+     "segment": "Live Events",
+     "rev": 86398000.0,
+     "growth": 0.08268170426065158,
+     "share": 0.36833287148551574,
+     "share_prior": 0.3644301554536653,
+     "margin": 0.23580406953864672,
+     "margin_prior": 0.25295739348370927
+    },
+    {
+     "segment": "High School Park And Recreation",
+     "rev": 54711000.0,
+     "growth": -0.07811683825635674,
+     "share": 0.23324451644533498,
+     "share_prior": 0.2710255192444696,
+     "margin": 0.36107912485606186,
+     "margin_prior": 0.3697069776062817
+    },
+    {
+     "segment": "Commercial",
+     "rev": 43703000.0,
+     "growth": -0.05337145580176317,
+     "share": 0.18631509389721398,
+     "share_prior": 0.21083517527355095,
+     "margin": 0.3054710202960895,
+     "margin_prior": 0.29566573526544937
+    },
+    {
+     "segment": "International",
+     "rev": 28375000.0,
+     "growth": 0.6610080196686765,
+     "share": 0.12096860145375482,
+     "share_prior": 0.07801454067186672,
+     "margin": 0.38713656387665196,
+     "margin_prior": 0.24228765439325645
+    },
+    {
+     "segment": "Transportation",
+     "rev": 21378000.0,
+     "growth": 0.28977375565610863,
+     "share": 0.09113891671818046,
+     "share_prior": 0.0756946093564474,
+     "margin": 0.3338011039386285,
+     "margin_prior": 0.31107088989441933
+    }
+   ]
+  },
+  "0000918541-26-000120": {
+   "acc": "0000918541-26-000120",
+   "cik": "0000918541",
+   "issuer": "NN INC",
+   "ticker": "NNBR",
+   "cap": 314980659.84,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-10-28",
+   "link": "https://www.sec.gov/Archives/edgar/data/918541/000091854126000120/0000918541-26-000120-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Power Solutions +36% now 48% of revenue (from 42%); Mobile Solutions +7%; total +19%; Power Solutions margin 11% -> 14%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.19150403789701786,
+   "rows": [
+    {
+     "segment": "Mobile Solutions",
+     "rev": 197485000.0,
+     "growth": 0.07097729355683668,
+     "share": 0.522042438004404,
+     "share_prior": 0.5807925868998274,
+     "margin": -0.05220649669595159,
+     "margin_prior": -0.036068916522503075
+    },
+    {
+     "segment": "Power Solutions",
+     "rev": 180808000.0,
+     "growth": 0.35848829783237535,
+     "share": 0.477957561995596,
+     "share_prior": 0.4192074131001726,
+     "margin": 0.13575726737754967,
+     "margin_prior": 0.10696870656298132
+    }
+   ]
+  },
+  "0001437749-26-035431": {
+   "acc": "0001437749-26-035431",
+   "cik": "0000928658",
+   "issuer": "COVENANT LOGISTICS GROUP, INC.",
+   "ticker": "CVLG",
+   "cap": 867402418.6999999,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-06",
+   "link": "https://www.sec.gov/Archives/edgar/data/928658/000143774926035431/0001437749-26-035431-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Managed Freight +51% now 31% of revenue (from 24%); Dedicated +10%; total +14%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.14138508362627933,
+   "rows": [
+    {
+     "segment": "Dedicated",
+     "rev": 330913000.0,
+     "growth": 0.09972217237276748,
+     "share": 0.3336102387805407,
+     "share_prior": 0.346249043490268,
+     "margin": 0.059777041095393654,
+     "margin_prior": 0.04078350049517125
+    },
+    {
+     "segment": "Managed Freight",
+     "rev": 311908000.0,
+     "growth": 0.5095731294163197,
+     "share": 0.31445033092553293,
+     "share_prior": 0.23775523707057747,
+     "margin": 0.041066596560524256,
+     "margin_prior": 0.05305391540025167
+    },
+    {
+     "segment": "Expedited",
+     "rev": 267564000.0,
+     "growth": -0.0665015263846489,
+     "share": 0.2697448874147482,
+     "share_prior": 0.3298160624593663,
+     "margin": 0.07120913127326546,
+     "margin_prior": 0.06327082424771042
+    },
+    {
+     "segment": "Warehousing",
+     "rev": 81530000.0,
+     "growth": 0.08860522872326215,
+     "share": 0.08219454287917816,
+     "share_prior": 0.08617965697978816,
+     "margin": 0.06192812461670551,
+     "margin_prior": 0.0835580954415574
+    }
+   ]
+  },
+  "0000934549-26-000044": {
+   "acc": "0000934549-26-000044",
+   "cik": "0000934549",
+   "issuer": "ACACIA RESEARCH CORP",
+   "ticker": "ACTG",
+   "cap": 412821630.18000007,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-05",
+   "link": "https://www.sec.gov/Archives/edgar/data/934549/000093454926000044/0000934549-26-000044-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Energy Operations +23% now 26% of revenue (from 20%); Manufacturing Operations -7%; total -5%; Energy Operations margin 23% -> 40%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": -0.05044129218859661,
+   "rows": [
+    {
+     "segment": "Manufacturing Operations",
+     "rev": 81964000.0,
+     "growth": -0.07229120213693108,
+     "share": 0.36714655581734945,
+     "share_prior": 0.3757937942621382,
+     "margin": 0.17716314479527598,
+     "margin_prior": 0.24711661441296645
+    },
+    {
+     "segment": "Intellectual Property Operations",
+     "rev": 61898000.0,
+     "growth": -0.20673083084494226,
+     "share": 0.27726364638112216,
+     "share_prior": 0.33189000659279894,
+     "margin": 0.13772658244208213,
+     "margin_prior": 0.4518576426713145
+    },
+    {
+     "segment": "Energy Operations",
+     "rev": 58669000.0,
+     "growth": 0.22741061528483852,
+     "share": 0.2627997814070577,
+     "share_prior": 0.20330915973713873,
+     "margin": 0.39838756413097204,
+     "margin_prior": 0.2282892947551204
+    },
+    {
+     "segment": "Industrial Operations",
+     "rev": 20715000.0,
+     "growth": -0.010083150148141096,
+     "share": 0.09279001639447067,
+     "share_prior": 0.08900703940792412,
+     "margin": 0.5152787834902245,
+     "margin_prior": 0.48169740992067284
+    }
+   ]
+  },
+  "0001437749-26-033927": {
+   "acc": "0001437749-26-033927",
+   "cik": "0001001385",
+   "issuer": "NWPX Infrastructure, Inc.",
+   "ticker": "NWPX",
+   "cap": 869203980.5200001,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-10-29",
+   "link": "https://www.sec.gov/Archives/edgar/data/1001385/000143774926033927/0001437749-26-033927-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Water Transmission Systems +27% now 71% of revenue (from 67%); Precast Infrastructure And Engineered Systems +4%; total +19%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.19172053431377445,
+   "rows": [
+    {
+     "segment": "Water Transmission Systems",
+     "rev": 338551000.0,
+     "growth": 0.26845635069314344,
+     "share": 0.7095690410419138,
+     "share_prior": 0.6666433545473619,
+     "margin": 0.20333125585214634,
+     "margin_prior": 0.18488197826901462
+    },
+    {
+     "segment": "Precast Infrastructure And Engineered Systems",
+     "rev": 138571000.0,
+     "growth": 0.03826500029970625,
+     "share": 0.2904309589580862,
+     "share_prior": 0.3333566454526381,
+     "margin": 0.21919449235410007,
+     "margin_prior": 0.2063103158904274
+    }
+   ]
+  },
+  "0001562762-26-000125": {
+   "acc": "0001562762-26-000125",
+   "cik": "0001041514",
+   "issuer": "LESAKA TECHNOLOGIES INC",
+   "ticker": "LSAK",
+   "cap": 267404811.66,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-04",
+   "link": "https://www.sec.gov/Archives/edgar/data/1041514/000156276226000125/0001562762-26-000125-index.htm",
+   "note": "mix shift (3M to 2026-09-30): Enterprise +72% now 16% of revenue (from 10%); Merchant -7%; total +2%",
+   "months": 3,
+   "period_end": "2026-09-30",
+   "total_growth": 0.023862109338619764,
+   "rows": [
+    {
+     "segment": "Merchant",
+     "rev": 115549000.0,
+     "growth": -0.06670059043511267,
+     "share": 0.750761813799063,
+     "share_prior": 0.8236119796170887,
+     "margin": 0.040813853862863375,
+     "margin_prior": 0.07224147261463407
+    },
+    {
+     "segment": "Enterprise",
+     "rev": 25074000.0,
+     "growth": 0.7222336698949103,
+     "share": 0.16291444944740074,
+     "share_prior": 0.0968520908449861,
+     "margin": 0.06999282124910265,
+     "margin_prior": 0.087162579847517
+    },
+    {
+     "segment": "Consumer",
+     "rev": 13286000.0,
+     "growth": 0.11124121779859486,
+     "share": 0.08632373675353618,
+     "share_prior": 0.07953592953792525,
+     "margin": 0.9527321993075418,
+     "margin_prior": 0.7103546336567413
+    }
+   ]
+  },
+  "0001047340-26-000050": {
+   "acc": "0001047340-26-000050",
+   "cik": "0001047340",
+   "issuer": "DEL MONTE CORP",
+   "ticker": "DMC",
+   "cap": 1174448310.24,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-10-28",
+   "link": "https://www.sec.gov/Archives/edgar/data/1047340/000104734026000050/0001047340-26-000050-index.htm",
+   "note": "mix shift (9M to 2026-09-25): Prepared Food +183% (possible acquisition) now 17% of revenue (from 6%); Freshand Value Added Products -13%; total +2%; Prepared Food margin 12% -> 17%",
+   "months": 9,
+   "period_end": "2026-09-25",
+   "total_growth": 0.0168644786241976,
+   "rows": [
+    {
+     "segment": "Freshand Value Added Products",
+     "rev": 1579500000.0,
+     "growth": -0.12787808514162669,
+     "share": 0.47029924073246987,
+     "share_prior": 0.5483529126801502,
+     "margin": 0.10965495409939854,
+     "margin_prior": 0.10954668433548673
+    },
+    {
+     "segment": "Banana",
+     "rev": 1031600000.0,
+     "growth": -0.08845100291596708,
+     "share": 0.307160934941194,
+     "share_prior": 0.3426486617415526,
+     "margin": 0.021519968980224895,
+     "margin_prior": 0.0454183971017054
+    },
+    {
+     "segment": "Prepared Food",
+     "rev": 579800000.0,
+     "growth": 1.826913700633837,
+     "share": 0.17263659371743337,
+     "share_prior": 0.06209882523919099,
+     "margin": 0.17126595377716453,
+     "margin_prior": 0.11701608971233544
+    },
+    {
+     "segment": "Other Productsand Services",
+     "rev": 167600000.0,
+     "growth": 0.08198837959974181,
+     "share": 0.04990323060890278,
+     "share_prior": 0.046899600339106215,
+     "margin": 0.10859188544152745,
+     "margin_prior": 0.12459651387992253
+    }
+   ]
+  },
+  "0001193125-26-447492": {
+   "acc": "0001193125-26-447492",
+   "cik": "0001057379",
+   "issuer": "HACKETT GROUP, INC.",
+   "ticker": "HCKT",
+   "cap": 315263962.13,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-04",
+   "link": "https://www.sec.gov/Archives/edgar/data/1057379/000119312526447492/0001193125-26-447492-index.htm",
+   "note": "mix shift (9M to 2026-09-25): Sap Solutions +24% now 24% of revenue (from 18%); Global SAnd BT -16%; total -10%; Sap Solutions margin 42% -> 44%",
+   "months": 9,
+   "period_end": "2026-09-25",
+   "total_growth": -0.0955301794453507,
+   "rows": [
+    {
+     "segment": "Global SAnd BT",
+     "rev": 109945000.0,
+     "growth": -0.15742564393387848,
+     "share": 0.5287978260346776,
+     "share_prior": 0.5676432843936923,
+     "margin": 0.45595525035244894,
+     "margin_prior": 0.4761010675392951
+    },
+    {
+     "segment": "Sap Solutions",
+     "rev": 50698000.0,
+     "growth": 0.2365969071662033,
+     "share": 0.24384003078180988,
+     "share_prior": 0.17834910277324634,
+     "margin": 0.4437453153970571,
+     "margin_prior": 0.41702034245572955
+    },
+    {
+     "segment": "Oracle Solutions",
+     "rev": 47272000.0,
+     "growth": -0.19040931666381233,
+     "share": 0.2273621431835125,
+     "share_prior": 0.25400761283306145,
+     "margin": 0.35484007446268406,
+     "margin_prior": 0.30597705086487414
+    }
+   ]
+  },
+  "0001121484-26-000038": {
+   "acc": "0001121484-26-000038",
+   "cik": "0001121484",
+   "issuer": "OIL STATES INTERNATIONAL, INC",
+   "ticker": "OIS",
+   "cap": 472484464.0,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-10-30",
+   "link": "https://www.sec.gov/Archives/edgar/data/1121484/000112148426000038/0001121484-26-000038-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Downhole Technologies +25% now 24% of revenue (from 19%); Offshore Manufactured Products -6%; total -4%; Downhole Technologies margin -12% -> 4%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": -0.038199965750911224,
+   "rows": [
+    {
+     "segment": "Offshore Manufactured Products",
+     "rev": 288527000.0,
+     "growth": -0.06264274273981596,
+     "share": 0.61156329352715,
+     "share_prior": 0.627510580522054,
+     "margin": 0.14952846700655398,
+     "margin_prior": 0.15876078997040372
+    },
+    {
+     "segment": "Downhole Technologies",
+     "rev": 114328000.0,
+     "growth": 0.25295078194351595,
+     "share": 0.24233020903545252,
+     "share_prior": 0.18601944043512653,
+     "margin": 0.03880939052550556,
+     "margin_prior": -0.11817374817802229
+    },
+    {
+     "segment": "Completion And Production Services",
+     "rev": 68931000.0,
+     "growth": -0.246392180871999,
+     "share": 0.14610649743739745,
+     "share_prior": 0.1864699790428195,
+     "margin": 0.1586659122891007,
+     "margin_prior": 0.06918266497572921
+    }
+   ]
+  },
+  "0001176334-26-000035": {
+   "acc": "0001176334-26-000035",
+   "cik": "0001176334",
+   "issuer": "MARTIN MIDSTREAM PARTNERS L.P.",
+   "ticker": "MMLP",
+   "cap": 77466878.28,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-10-26",
+   "link": "https://www.sec.gov/Archives/edgar/data/1176334/000117633426000035/0001176334-26-000035-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Specialty Product +22%, Sulfur Services +30% now 63% of revenue (from 59%); Transportation +6%; total +17%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.1680364471081457,
+   "rows": [
+    {
+     "segment": "Specialty Product",
+     "rev": 234256000.0,
+     "growth": 0.21966407380796182,
+     "share": 0.3700720851941782,
+     "share_prior": 0.3544071624693691,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Transportation",
+     "rev": 166075000.0,
+     "growth": 0.061046511627907085,
+     "share": 0.2623613548793762,
+     "share_prior": 0.2888163916034366,
+     "margin": 1.078627126298359,
+     "margin_prior": 1.0795169946332737
+    },
+    {
+     "segment": "Sulfur Services",
+     "rev": 162482000.0,
+     "growth": 0.2950178134489547,
+     "share": 0.2566852185067638,
+     "share_prior": 0.23151626760355468,
+     "margin": 0.21726714343742692,
+     "margin_prior": 0.31911976854471696
+    },
+    {
+     "segment": "Terminalling And Storage",
+     "rev": 70188000.0,
+     "growth": 0.03395548222677247,
+     "share": 0.1108813414196818,
+     "share_prior": 0.1252601783236397,
+     "margin": 1.0830626317889098,
+     "margin_prior": 1.0818761692912806
+    }
+   ]
+  },
+  "0001185348-26-000036": {
+   "acc": "0001185348-26-000036",
+   "cik": "0001185348",
+   "issuer": "PRA GROUP INC",
+   "ticker": "PRAA",
+   "cap": 406377382.32,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-09",
+   "link": "https://www.sec.gov/Archives/edgar/data/1185348/000118534826000036/0001185348-26-000036-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Europe +34% now 50% of revenue (from 44%); United States +6%; total +18%; Europe margin 58% -> 68%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.18274944244875457,
+   "rows": [
+    {
+     "segment": "United States",
+     "rev": 457607000.0,
+     "growth": 0.0575691534722913,
+     "share": 0.502837206746882,
+     "share_prior": 0.5623560634022843,
+     "margin": 0.1676416663206638,
+     "margin_prior": 0.14616232606188626
+    },
+    {
+     "segment": "Europe",
+     "rev": 452443000.0,
+     "growth": 0.3436014242484535,
+     "share": 0.49716279325311796,
+     "share_prior": 0.4376439365977157,
+     "margin": 0.6753867337985117,
+     "margin_prior": 0.5836538090331087
+    }
+   ]
+  },
+  "0001104659-26-122380": {
+   "acc": "0001104659-26-122380",
+   "cik": "0001227636",
+   "issuer": "Neuronetics, Inc.",
+   "ticker": "STIM",
+   "cap": 166907478.03,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-04",
+   "link": "https://www.sec.gov/Archives/edgar/data/1227636/000110465926122380/0001104659-26-122380-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Greenbrook +18% now 63% of revenue (from 59%); Neurostar -1%; total +10%; Greenbrook margin 30% -> 34%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.09875209536226492,
+   "rows": [
+    {
+     "segment": "Greenbrook",
+     "rev": 74612000.0,
+     "growth": 0.17515868390795553,
+     "share": 0.6323908326552753,
+     "share_prior": 0.5912739802570312,
+     "margin": 0.3441135474186458,
+     "margin_prior": 0.29583720527318835
+    },
+    {
+     "segment": "Neurostar",
+     "rev": 43372000.0,
+     "growth": -0.011779717013374658,
+     "share": 0.3676091673447247,
+     "share_prior": 0.4087260197429689,
+     "margin": 0.7745088997509915,
+     "margin_prior": 0.7250336075098545
+    }
+   ]
+  },
+  "0001262976-26-000044": {
+   "acc": "0001262976-26-000044",
+   "cik": "0001262976",
+   "issuer": "CIMPRESS plc",
+   "ticker": "CMPR",
+   "cap": 1312298074.1,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-10-29",
+   "link": "https://www.sec.gov/Archives/edgar/data/1262976/000126297626000044/0001262976-26-000044-index.htm",
+   "note": "mix shift (3M to 2026-09-30): Print Brothers +28% now 26% of revenue (from 22%); Vista Print +2%; total +9%",
+   "months": 3,
+   "period_end": "2026-09-30",
+   "total_growth": 0.08865698913332198,
+   "rows": [
+    {
+     "segment": "Vista Print",
+     "rev": 464412000.0,
+     "growth": 0.020889892264167154,
+     "share": 0.5081260872895171,
+     "share_prior": 0.541855708906912,
+     "margin": 0.5279966925919227,
+     "margin_prior": 0.5561288081792183
+    },
+    {
+     "segment": "Print Brothers",
+     "rev": 235919000.0,
+     "growth": 0.2772330830324128,
+     "share": 0.25812554022560913,
+     "share_prior": 0.22001479383328232,
+     "margin": 0.27557339595369595,
+     "margin_prior": 0.2846338333937881
+    },
+    {
+     "segment": "The Print Group",
+     "rev": 109274000.0,
+     "growth": 0.12991417640368108,
+     "share": 0.11955972296683699,
+     "share_prior": 0.1151941720396551,
+     "margin": 0.3341691527719311,
+     "margin_prior": 0.36892772205563024
+    },
+    {
+     "segment": "National Pen",
+     "rev": 104365000.0,
+     "growth": 0.011200573593388219,
+     "share": 0.1141886495180367,
+     "share_prior": 0.12293532522015058,
+     "margin": 0.5222727926028841,
+     "margin_prior": 0.48297144628859884
+    }
+   ]
+  },
+  "0001273441-26-000039": {
+   "acc": "0001273441-26-000039",
+   "cik": "0001273441",
+   "issuer": "GRAN TIERRA ENERGY INC.",
+   "ticker": "GTE",
+   "cap": 325512661.2,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-06",
+   "link": "https://www.sec.gov/Archives/edgar/data/1273441/000127344126000039/0001273441-26-000039-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Ecuador +149% (possible acquisition) now 24% of revenue (from 11%); Colombia -2%; total +13%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.13016727222869684,
+   "rows": [
+    {
+     "segment": "Colombia",
+     "rev": 323818000.0,
+     "growth": -0.01676388159313047,
+     "share": 0.6138217854814007,
+     "share_prior": 0.7055490333858916,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Ecuador",
+     "rev": 124843000.0,
+     "growth": 1.4907327973185964,
+     "share": 0.23664945483220357,
+     "share_prior": 0.10737943031466374,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Canada",
+     "rev": 78883000.0,
+     "growth": -0.09664231236114607,
+     "share": 0.14952875968639584,
+     "share_prior": 0.1870715362994447,
+     "margin": null,
+     "margin_prior": null
+    }
+   ]
+  },
+  "0001345126-26-000071": {
+   "acc": "0001345126-26-000071",
+   "cik": "0001345126",
+   "issuer": "Compass Diversified Holdings",
+   "ticker": "CODI",
+   "cap": 1080388471.76,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-04",
+   "link": "https://www.sec.gov/Archives/edgar/data/1345126/000134512626000071/0001345126-26-000071-index.htm",
+   "note": "mix shift (9M to 2026-09-30): BOA +16%, Arnold +19%, The Honey Pot +22% now 33% of revenue (from 27%); A5.11 Tactical -5%; total -5%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": -0.04515085891874504,
+   "rows": [
+    {
+     "segment": "A5.11 Tactical",
+     "rev": 384337000.0,
+     "growth": -0.048793224634453014,
+     "share": 0.30171836520971845,
+     "share_prior": 0.30287370667458235,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Altor",
+     "rev": 194931000.0,
+     "growth": -0.1857042600653338,
+     "share": 0.1530278444404146,
+     "share_prior": 0.17944156976330167,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "BOA",
+     "rev": 164146000.0,
+     "growth": 0.1626141216967567,
+     "share": 0.12886051245577304,
+     "share_prior": 0.105832491917536,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Rimports",
+     "rev": 144403000.0,
+     "growth": -0.3325367698039252,
+     "share": 0.11336154752568442,
+     "share_prior": 0.16217099517938086,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Arnold",
+     "rev": 131059000.0,
+     "growth": 0.19008226940050488,
+     "share": 0.10288602769449855,
+     "share_prior": 0.08254944863840559,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "The Honey Pot",
+     "rev": 126320000.0,
+     "growth": 0.21794130124570943,
+     "share": 0.09916574228682545,
+     "share_prior": 0.07774457090043109,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Primaloft",
+     "rev": 67977000.0,
+     "growth": 0.10005825808330915,
+     "share": 0.05336438935585445,
+     "share_prior": 0.046320220739531404,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Velocity Outdoor",
+     "rev": 60654000.0,
+     "growth": 0.055696731298081836,
+     "share": 0.04761557103123108,
+     "share_prior": 0.04306699618683104,
+     "margin": null,
+     "margin_prior": null
+    }
+   ]
+  },
+  "0001628280-26-072325": {
+   "acc": "0001628280-26-072325",
+   "cik": "0001360214",
+   "issuer": "HARROW, INC.",
+   "ticker": "HROW",
+   "cap": 1345188454.4,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-09",
+   "link": "https://www.sec.gov/Archives/edgar/data/1360214/000162828026072325/0001628280-26-072325-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Branded +40% now 80% of revenue (from 66%); Compounding -29%; total +17%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.16893090480375084,
+   "rows": [
+    {
+     "segment": "Branded",
+     "rev": 170271000.0,
+     "growth": 0.3998405077444178,
+     "share": 0.7950607253421491,
+     "share_prior": 0.6639121013476265,
+     "margin": 0.755131525626795,
+     "margin_prior": 0.7829096649018382
+    },
+    {
+     "segment": "Compounding",
+     "rev": 43890000.0,
+     "growth": -0.28721071863580994,
+     "share": 0.20493927465785086,
+     "share_prior": 0.3360878986523735,
+     "margin": 0.5407609933925723,
+     "margin_prior": 0.6254973609419407
+    }
+   ]
+  },
+  "0001402829-26-000059": {
+   "acc": "0001402829-26-000059",
+   "cik": "0001402829",
+   "issuer": "Orion Group Holdings Inc",
+   "ticker": "ORN",
+   "cap": 290713637.5,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-10-28",
+   "link": "https://www.sec.gov/Archives/edgar/data/1402829/000140282926000059/0001402829-26-000059-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Commercial Concrete +37% now 42% of revenue (from 35%); Heavy Civil Marine Construction -1%; total +12%; Commercial Concrete margin 7% -> 11%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.121630855667755,
+   "rows": [
+    {
+     "segment": "Heavy Civil Marine Construction",
+     "rev": 402165000.0,
+     "growth": -0.00800179571741133,
+     "share": 0.5792122201082769,
+     "share_prior": 0.6549026956385483,
+     "margin": 0.12490147078935263,
+     "margin_prior": 0.15922932150001604
+    },
+    {
+     "segment": "Commercial Concrete",
+     "rev": 292166000.0,
+     "growth": 0.36763907352968705,
+     "share": 0.4207877798917231,
+     "share_prior": 0.34509730436145175,
+     "margin": 0.10855130302636172,
+     "margin_prior": 0.0655859718763458
+    }
+   ]
+  },
+  "0001493152-26-051182": {
+   "acc": "0001493152-26-051182",
+   "cik": "0001436229",
+   "issuer": "BTCS Inc.",
+   "ticker": "BTCS",
+   "cap": 36049795.8072,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-12",
+   "link": "https://www.sec.gov/Archives/edgar/data/1436229/000149315226051182/0001493152-26-051182-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Imperium +728% (possible acquisition) now 69% of revenue (from 8%); Blockchain Infrastructure -69%; total -8%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": -0.07621905308831034,
+   "rows": [
+    {
+     "segment": "Imperium",
+     "rev": 6019472.0,
+     "growth": 7.281667430242845,
+     "share": 0.6929688688086809,
+     "share_prior": 0.07729740939254721,
+     "margin": 0.9935210264288961,
+     "margin_prior": 0.9904848777521418
+    },
+    {
+     "segment": "Blockchain Infrastructure",
+     "rev": 2667025.0,
+     "growth": -0.6926100435931808,
+     "share": 0.30703113119131914,
+     "share_prior": 0.9227025906074527,
+     "margin": 0.010666941629718506,
+     "margin_prior": 0.04736215902595986
+    }
+   ]
+  },
+  "0001462418-26-000054": {
+   "acc": "0001462418-26-000054",
+   "cik": "0001462418",
+   "issuer": "ALTISOURCE PORTFOLIO SOLUTIONS S.A.",
+   "ticker": "ASPS",
+   "cap": 62994188.019999996,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-10-29",
+   "link": "https://www.sec.gov/Archives/edgar/data/1462418/000146241826000054/0001462418-26-000054-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Origination Solutions +64% now 28% of revenue (from 20%); Servicer And Real Estate Solutions +5%; total +17%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.16738834687293513,
+   "rows": [
+    {
+     "segment": "Servicer And Real Estate Solutions",
+     "rev": 107572000.0,
+     "growth": 0.04849069660906258,
+     "share": 0.7163491313004855,
+     "share_prior": 0.7975823065262176,
+     "margin": 0.3409716283047633,
+     "margin_prior": 0.3593964735810989
+    },
+    {
+     "segment": "Origination Solutions",
+     "rev": 42595000.0,
+     "growth": 0.635878331669099,
+     "share": 0.28365086869951456,
+     "share_prior": 0.2024176934737824,
+     "margin": 0.1499941307665219,
+     "margin_prior": 0.2144942007834703
+    }
+   ]
+  },
+  "0001437749-26-034772": {
+   "acc": "0001437749-26-034772",
+   "cik": "0001487952",
+   "issuer": "Vishay Precision Group, Inc.",
+   "ticker": "VPG",
+   "cap": 706915220.1,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-04",
+   "link": "https://www.sec.gov/Archives/edgar/data/1487952/000143774926034772/0001437749-26-034772-index.htm",
+   "note": "mix shift (9M to 2026-10-03): Sensors +23% now 41% of revenue (from 38%); Weighing Solutions +2%; total +12%",
+   "months": 9,
+   "period_end": "2026-10-03",
+   "total_growth": 0.11794113753695457,
+   "rows": [
+    {
+     "segment": "Sensors",
+     "rev": 105097000.0,
+     "growth": 0.2329106202268807,
+     "share": 0.41481455168357945,
+     "share_prior": 0.37613290385209375,
+     "margin": 0.13211604517731237,
+     "margin_prior": 0.14816465868165127
+    },
+    {
+     "segment": "Weighing Solutions",
+     "rev": 85169000.0,
+     "growth": 0.021162054577718026,
+     "share": 0.3361593628014004,
+     "share_prior": 0.36801835591051496,
+     "margin": 0.12578520353649802,
+     "margin_prior": 0.16942832478058606
+    },
+    {
+     "segment": "Measurement Systems",
+     "rev": 63093000.0,
+     "growth": 0.08812927927151071,
+     "share": 0.2490260855150202,
+     "share_prior": 0.25584874023739135,
+     "margin": 0.1710015374130252,
+     "margin_prior": 0.13976510356483798
+    }
+   ]
+  },
+  "0001490978-26-000076": {
+   "acc": "0001490978-26-000076",
+   "cik": "0001490978",
+   "issuer": "Schrodinger, Inc.",
+   "ticker": "SDGR",
+   "cap": 1914483747.0,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-04",
+   "link": "https://www.sec.gov/Archives/edgar/data/1490978/000149097826000076/0001490978-26-000076-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Drug Discovery +84% now 39% of revenue (from 23%); Software -15%; total +8%; Drug Discovery margin -19% -> 33%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.07906472004459353,
+   "rows": [
+    {
+     "segment": "Software",
+     "rev": 111266000.0,
+     "growth": -0.1455405550691916,
+     "share": 0.611462517929075,
+     "share_prior": 0.7721930334333527,
+     "margin": 0.6893929861772689,
+     "margin_prior": 0.7107773118923651
+    },
+    {
+     "segment": "Drug Discovery",
+     "rev": 70701000.0,
+     "growth": 0.8404050395668472,
+     "share": 0.3885374820709249,
+     "share_prior": 0.22780696656664728,
+     "margin": 0.3327534264013239,
+     "margin_prior": -0.18833298625572678
+    }
+   ]
+  },
+  "0001514705-26-000049": {
+   "acc": "0001514705-26-000049",
+   "cik": "0001514705",
+   "issuer": "SunCoke Energy, Inc.",
+   "ticker": "SXC",
+   "cap": 882698440.0,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-10-27",
+   "link": "https://www.sec.gov/Archives/edgar/data/1514705/000151470526000049/0001514705-26-000049-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Industrial Services +176% (possible acquisition) now 20% of revenue (from 8%); Domestic Coke -10%; total +4%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.04325623310303395,
+   "rows": [
+    {
+     "segment": "Domestic Coke",
+     "rev": 1108600000.0,
+     "growth": -0.09869918699186997,
+     "share": 0.7980132450331126,
+     "share_prior": 0.9237008110543706,
+     "margin": 0.11627277647483313,
+     "margin_prior": 0.10926829268292683
+    },
+    {
+     "segment": "Industrial Services",
+     "rev": 280600000.0,
+     "growth": 1.7618110236220472,
+     "share": 0.20198675496688742,
+     "share_prior": 0.07629918894562931,
+     "margin": 0.3303635067712046,
+     "margin_prior": 0.38976377952755903
+    }
+   ]
+  },
+  "0001493152-26-051385": {
+   "acc": "0001493152-26-051385",
+   "cik": "0001518461",
+   "issuer": "AmpliTech Group, Inc.",
+   "ticker": "AMPG",
+   "cap": 60111697.435,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-12",
+   "link": "https://www.sec.gov/Archives/edgar/data/1518461/000149315226051385/0001493152-26-051385-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Distribution +40% now 45% of revenue (from 31%); Manufacturing And Engineering -23%; total -3%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": -0.034574589004857326,
+   "rows": [
+    {
+     "segment": "Manufacturing And Engineering",
+     "rev": 10989180.0,
+     "growth": -0.23054958683241167,
+     "share": 0.549389996616425,
+     "share_prior": 0.6893167567440251,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Distribution",
+     "rev": 9013332.0,
+     "growth": 0.40023756400883514,
+     "share": 0.45061000338357504,
+     "share_prior": 0.31068324325597485,
+     "margin": null,
+     "margin_prior": null
+    }
+   ]
+  },
+  "0001525221-26-000106": {
+   "acc": "0001525221-26-000106",
+   "cik": "0001525221",
+   "issuer": "Bristow Group Inc.",
+   "ticker": "VTOL",
+   "cap": 1194431850.0,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-04",
+   "link": "https://www.sec.gov/Archives/edgar/data/1525221/000152522126000106/0001525221-26-000106-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Government Services +25% now 31% of revenue (from 27%); Offshore Energy Services +4%; total +10%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.09755899550650149,
+   "rows": [
+    {
+     "segment": "Offshore Energy Services",
+     "rev": 771967000.0,
+     "growth": 0.03895018478492007,
+     "share": 0.6879620214471526,
+     "share_prior": 0.7267710389430009,
+     "margin": 0.16970803156093459,
+     "margin_prior": 0.16606282956451052
+    },
+    {
+     "segment": "Government Services",
+     "rev": 350140000.0,
+     "growth": 0.25345457148994055,
+     "share": 0.31203797855284743,
+     "share_prior": 0.2732289610569992,
+     "margin": -0.007502713200434112,
+     "margin_prior": 0.02393140975155724
+    }
+   ]
+  },
+  "0001193125-26-447317": {
+   "acc": "0001193125-26-447317",
+   "cik": "0001531177",
+   "issuer": "Sight Sciences, Inc.",
+   "ticker": "SGHT",
+   "cap": 687511945.49,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-04",
+   "link": "https://www.sec.gov/Archives/edgar/data/1531177/000119312526447317/0001193125-26-447317-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Dry Eye +764% (possible acquisition) now 12% of revenue (from 2%); Surgical Glaucoma +7%; total +19%; Dry Eye margin 52% -> 80%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.19361858963108558,
+   "rows": [
+    {
+     "segment": "Surgical Glaucoma",
+     "rev": 60105000.0,
+     "growth": 0.0720974617840644,
+     "share": 0.8837670930745478,
+     "share_prior": 0.983941170276247,
+     "margin": 0.8896264869811163,
+     "margin_prior": 0.863332322565685
+    },
+    {
+     "segment": "Dry Eye",
+     "rev": 7905000.0,
+     "growth": 7.639344262295081,
+     "share": 0.11623290692545214,
+     "share_prior": 0.016058829723753026,
+     "margin": 0.7972169512966477,
+     "margin_prior": 0.521311475409836
+    }
+   ]
+  },
+  "0001590976-26-000078": {
+   "acc": "0001590976-26-000078",
+   "cik": "0001590976",
+   "issuer": "MALIBU BOATS, INC.",
+   "ticker": "MBUU",
+   "cap": 396210790.08,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-05",
+   "link": "https://www.sec.gov/Archives/edgar/data/1590976/000159097626000078/0001590976-26-000078-index.htm",
+   "note": "mix shift (3M to 2026-09-30): Cobalt +19% now 30% of revenue (from 27%); Malibu -9%; total +4%",
+   "months": 3,
+   "period_end": "2026-09-30",
+   "total_growth": 0.036455043572481305,
+   "rows": [
+    {
+     "segment": "Malibu",
+     "rev": 71459000.0,
+     "growth": -0.09139573028850434,
+     "share": 0.3540518847358199,
+     "share_prior": 0.4038709412374893,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Saltwater Fishing",
+     "rev": 68854000.0,
+     "growth": 0.0705245809882149,
+     "share": 0.3411451107852075,
+     "share_prior": 0.3302881381173196,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Cobalt",
+     "rev": 61519000.0,
+     "growth": 0.1883596043888116,
+     "share": 0.30480300447897263,
+     "share_prior": 0.2658409206451911,
+     "margin": null,
+     "margin_prior": null
+    }
+   ]
+  },
+  "0001597672-26-000039": {
+   "acc": "0001597672-26-000039",
+   "cik": "0001597672",
+   "issuer": "RAYONIER ADVANCED MATERIALS INC.",
+   "ticker": "RYAM",
+   "cap": 351749881.6,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-04",
+   "link": "https://www.sec.gov/Archives/edgar/data/1597672/000159767226000039/0001597672-26-000039-index.htm",
+   "note": "mix shift (9M to 2026-09-26): Cellulose Commodities +46% now 15% of revenue (from 10%); High Purity Cellulose +3%; total +3%",
+   "months": 9,
+   "period_end": "2026-09-26",
+   "total_growth": 0.0319519731373854,
+   "rows": [
+    {
+     "segment": "High Purity Cellulose",
+     "rev": 877246000.0,
+     "growth": 0.032262999100994616,
+     "share": 0.41416646994948303,
+     "share_prior": 0.41404167953703697,
+     "margin": 0.032557572220335,
+     "margin_prior": 0.09128553071915729
+    },
+    {
+     "segment": "Cellulose Specialties",
+     "rev": 527888000.0,
+     "growth": -0.10678244861217334,
+     "share": 0.24922713752891743,
+     "share_prior": 0.2879370607224882,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Cellulose Commodities",
+     "rev": 312268000.0,
+     "growth": 0.4588008857412478,
+     "share": 0.14742835560171852,
+     "share_prior": 0.10429043740420303,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Paperboard And High Yield Pulp",
+     "rev": 200349000.0,
+     "growth": 0.0077005100141838145,
+     "share": 0.09458901845994051,
+     "share_prior": 0.09686541116813592,
+     "margin": -1.3017484489565707,
+     "margin_prior": -0.14887485036566106
+    },
+    {
+     "segment": "Paperboard",
+     "rev": 138060000.0,
+     "growth": 0.024115600590465025,
+     "share": 0.06518105849582173,
+     "share_prior": 0.06567981377020811,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "High Yield Pulp",
+     "rev": 62289000.0,
+     "growth": -0.02687122123451391,
+     "share": 0.029407959964118786,
+     "share_prior": 0.031185597397927815,
+     "margin": null,
+     "margin_prior": null
+    }
+   ]
+  },
+  "0001680247-26-000126": {
+   "acc": "0001680247-26-000126",
+   "cik": "0001680247",
+   "issuer": "ProPetro Holding Corp.",
+   "ticker": "PUMP",
+   "cap": 869865345.96,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-10-29",
+   "link": "https://www.sec.gov/Archives/edgar/data/1680247/000168024726000126/0001680247-26-000126-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Wireline Operating +17%, Power Generation +21439% (possible acquisition) now 23% of revenue (from 16%); Hydraulic Fracturing -14%; total -5%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": -0.047983841748749034,
+   "rows": [
+    {
+     "segment": "Hydraulic Fracturing",
+     "rev": 621734000.0,
+     "growth": -0.14282602401665445,
+     "share": 0.6665287298160151,
+     "share_prior": 0.7402769315244093,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Wireline Operating",
+     "rev": 179994000.0,
+     "growth": 0.1717672792609808,
+     "share": 0.19296221888219692,
+     "share_prior": 0.1567744325679801,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Cementing Operating",
+     "rev": 97249000.0,
+     "growth": -0.03439476532324526,
+     "share": 0.10425560198714828,
+     "share_prior": 0.10278840059644277,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Power Generation",
+     "rev": 33817000.0,
+     "growth": 214.39490445859872,
+     "share": 0.036253449314639676,
+     "share_prior": 0.00016023531116778883,
+     "margin": null,
+     "margin_prior": null
+    }
+   ]
+  },
+  "0001628280-26-071730": {
+   "acc": "0001628280-26-071730",
+   "cik": "0001726173",
+   "issuer": "Biglari Holdings Inc.",
+   "ticker": "BH-A",
+   "cap": 1247792187.89,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-06",
+   "link": "https://www.sec.gov/Archives/edgar/data/1726173/000162828026071730/0001628280-26-071730-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Oil And Gas +32%, Brand Licensing +98% now 13% of revenue (from 10%); Restaurant +5%; total +8%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.07678948651283712,
+   "rows": [
+    {
+     "segment": "Restaurant",
+     "rev": 217693000.0,
+     "growth": 0.04609300291685292,
+     "share": 0.6844077654641201,
+     "share_prior": 0.7044909814754631,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Insurance",
+     "rev": 57512000.0,
+     "growth": 0.0028072745026241908,
+     "share": 0.1808127014069009,
+     "share_prior": 0.19415217744556387,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Oil And Gas",
+     "rev": 32716000.0,
+     "growth": 0.3191935483870967,
+     "share": 0.10285624459640022,
+     "share_prior": 0.08395623442747265,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Brand Licensing",
+     "rev": 10154000.0,
+     "growth": 0.9754863813229573,
+     "share": 0.031923288532578795,
+     "share_prior": 0.01740060665150038,
+     "margin": null,
+     "margin_prior": null
+    }
+   ]
+  },
+  "0001562762-26-000132": {
+   "acc": "0001562762-26-000132",
+   "cik": "0001770561",
+   "issuer": "Coronado Global Resources Inc.",
+   "ticker": "CODQL",
+   "cap": 1936304058.1499999,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-09",
+   "link": "https://www.sec.gov/Archives/edgar/data/1770561/000156276226000132/0001562762-26-000132-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Australia +20% now 65% of revenue (from 60%); United States -4%; total +10%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.1040404386909024,
+   "rows": [
+    {
+     "segment": "Australia",
+     "rev": 1001281000.0,
+     "growth": 0.20138486439919423,
+     "share": 0.6481483759085933,
+     "share_prior": 0.5956309576388561,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "United States",
+     "rev": 543552000.0,
+     "growth": -0.03934678295909444,
+     "share": 0.35185162409140663,
+     "share_prior": 0.40436904236114385,
+     "margin": null,
+     "margin_prior": null
+    }
+   ]
+  },
+  "0001784254-26-000053": {
+   "acc": "0001784254-26-000053",
+   "cik": "0001784254",
+   "issuer": "Mediaco Holding Inc.",
+   "ticker": "MDIA",
+   "cap": 65451469.382,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-16",
+   "link": "https://www.sec.gov/Archives/edgar/data/1784254/000178425426000053/0001784254-26-000053-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Video +18% now 66% of revenue (from 55%); Audio -24%; total -1%; Video margin -22% -> -5%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": -0.007583999661994412,
+   "rows": [
+    {
+     "segment": "Video",
+     "rev": 61716000.0,
+     "growth": 0.18241210843950562,
+     "share": 0.6568676494066308,
+     "share_prior": 0.5513187498019498,
+     "margin": -0.04664916715276427,
+     "margin_prior": -0.21873742695660503
+    },
+    {
+     "segment": "Audio",
+     "rev": 32239000.0,
+     "growth": -0.24104242195960257,
+     "share": 0.34313235059336916,
+     "share_prior": 0.4486812501980501,
+     "margin": -0.3518409379943547,
+     "margin_prior": -0.06247940110174679
+    }
+   ]
+  },
+  "0001628280-26-071130": {
+   "acc": "0001628280-26-071130",
+   "cik": "0001803914",
+   "issuer": "Playboy, Inc.",
+   "ticker": "PLBY",
+   "cap": 147780276.84,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-05",
+   "link": "https://www.sec.gov/Archives/edgar/data/1803914/000162828026071130/0001628280-26-071130-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Direct To Consumer +15% now 62% of revenue (from 59%); Licensing +1%; total +9%; Direct To Consumer margin 59% -> 62%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.09388682856801056,
+   "rows": [
+    {
+     "segment": "Direct To Consumer",
+     "rev": 56702000.0,
+     "growth": 0.15219865073559302,
+     "share": 0.6201141757256283,
+     "share_prior": 0.5887307094150018,
+     "margin": 0.6153045747945399,
+     "margin_prior": 0.5901406161098919
+    },
+    {
+     "segment": "Licensing",
+     "rev": 34736000.0,
+     "growth": 0.01041363662807604,
+     "share": 0.37988582427437173,
+     "share_prior": 0.4112692905849982,
+     "margin": 0.9301877015200368,
+     "margin_prior": 0.8945837454185817
+    }
+   ]
+  },
+  "0001104659-26-122663": {
+   "acc": "0001104659-26-122663",
+   "cik": "0001824403",
+   "issuer": "Reservoir Media, Inc.",
+   "ticker": "RSVR",
+   "cap": 726124597.0,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-04",
+   "link": "https://www.sec.gov/Archives/edgar/data/1824403/000110465926122663/0001104659-26-122663-index.htm",
+   "note": "mix shift (6M to 2026-09-30): Recorded Music +26% now 33% of revenue (from 30%); Music Publishing +7%; total +13%",
+   "months": 6,
+   "period_end": "2026-09-30",
+   "total_growth": 0.1259199749383173,
+   "rows": [
+    {
+     "segment": "Music Publishing",
+     "rev": 59760832.0,
+     "growth": 0.07082137665144472,
+     "share": 0.6698731652725368,
+     "share_prior": 0.704341166417532,
+     "margin": 0.33680640523880256,
+     "margin_prior": 0.33830874289112445
+    },
+    {
+     "segment": "Recorded Music",
+     "rev": 29451328.0,
+     "growth": 0.25718008482616206,
+     "share": 0.3301268347274632,
+     "share_prior": 0.2956588335824681,
+     "margin": 0.48894532022460924,
+     "margin_prior": 0.48876048444114506
+    }
+   ]
+  },
+  "0001857154-26-000055": {
+   "acc": "0001857154-26-000055",
+   "cik": "0001857154",
+   "issuer": "Krispy Kreme, Inc.",
+   "ticker": "DNUT",
+   "cap": 560405000.0,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-05",
+   "link": "https://www.sec.gov/Archives/edgar/data/1857154/000185715426000055/0001857154-26-000055-index.htm",
+   "note": "mix shift (9M to 2026-09-27): Market Development +93% now 10% of revenue (from 5%); US -19%; total -9%",
+   "months": 9,
+   "period_end": "2026-09-27",
+   "total_growth": -0.09153912102554396,
+   "rows": [
+    {
+     "segment": "US",
+     "rev": 555106000.0,
+     "growth": -0.18705094972394298,
+     "share": 0.5406242969574021,
+     "share_prior": 0.6041412113613903,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "International",
+     "rev": 366076000.0,
+     "growth": -0.0676239789927845,
+     "share": 0.35652574487211075,
+     "share_prior": 0.3473809753426015,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Market Development",
+     "rev": 105605000.0,
+     "growth": 0.9273799094758359,
+     "share": 0.10284995817048716,
+     "share_prior": 0.048477813296008226,
+     "margin": null,
+     "margin_prior": null
+    }
+   ]
+  },
+  "0001193125-26-449768": {
+   "acc": "0001193125-26-449768",
+   "cik": "0001881487",
+   "issuer": "ProFrac Holding Corp.",
+   "ticker": "ACDC",
+   "cap": 693887723.22,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-05",
+   "link": "https://www.sec.gov/Archives/edgar/data/1881487/000119312526449768/0001193125-26-449768-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Proppant Production +55%, Flotek +67% now 31% of revenue (from 21%); Stimulation Services -3%; total +9%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.09429812798369364,
+   "rows": [
+    {
+     "segment": "Stimulation Services",
+     "rev": 1257800000.0,
+     "growth": -0.03201477605048486,
+     "share": 0.616538404980148,
+     "share_prior": 0.696990827656493,
+     "margin": 0.08618222292892351,
+     "margin_prior": 0.1349084192704325
+    },
+    {
+     "segment": "Proppant Production",
+     "rev": 341900000.0,
+     "growth": 0.5456600361663653,
+     "share": 0.1675898240282339,
+     "share_prior": 0.11865043179745749,
+     "margin": 0.044457443696987425,
+     "margin_prior": 0.18580470162748644
+    },
+    {
+     "segment": "Flotek",
+     "rev": 290800000.0,
+     "growth": 0.6712643678160919,
+     "share": 0.1425420322533209,
+     "share_prior": 0.09333261814085715,
+     "margin": 0.17950481430536452,
+     "margin_prior": 0.16149425287356323
+    },
+    {
+     "segment": "Manufacturing",
+     "rev": 149600000.0,
+     "growth": -0.11844431349440188,
+     "share": 0.07332973873829714,
+     "share_prior": 0.0910261224051923,
+     "margin": 0.12366310160427807,
+     "margin_prior": 0.08780200353565115
+    }
+   ]
+  },
+  "0001193125-26-451264": {
+   "acc": "0001193125-26-451264",
+   "cik": "0001884516",
+   "issuer": "Drilling Tools International Corp",
+   "ticker": "DTI",
+   "cap": 65624936.64,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-06",
+   "link": "https://www.sec.gov/Archives/edgar/data/1884516/000119312526451264/0001193125-26-451264-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Eastern Hemisphere +26% now 18% of revenue (from 13%); Western Hemisphere -11%; total -6%; Eastern Hemisphere margin 0% -> 9%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": -0.06152074084244896,
+   "rows": [
+    {
+     "segment": "Western Hemisphere",
+     "rev": 101121000.0,
+     "growth": -0.11089129804014664,
+     "share": 0.8219281632785767,
+     "share_prior": 0.8675683097624606,
+     "margin": 0.3100444022507689,
+     "margin_prior": 0.3285238233406311
+    },
+    {
+     "segment": "Eastern Hemisphere",
+     "rev": 21908000.0,
+     "growth": 0.2619088762168078,
+     "share": 0.1780718367214234,
+     "share_prior": 0.13243169023753948,
+     "margin": 0.0880500273872558,
+     "margin_prior": 0.0026496169575485284
+    }
+   ]
+  },
+  "0001104659-26-125174": {
+   "acc": "0001104659-26-125174",
+   "cik": "0001903382",
+   "issuer": "Bluerock Homes Trust, Inc.",
+   "ticker": "BHM",
+   "cap": 31220146.4,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-10",
+   "link": "https://www.sec.gov/Archives/edgar/data/1903382/000110465926125174/0001104659-26-125174-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Residential Communities +47% now 66% of revenue (from 53%); Scattered Single Family Homes -16%; total +18%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.17504621447579582,
+   "rows": [
+    {
+     "segment": "Residential Communities",
+     "rev": 38390000.0,
+     "growth": 0.4705431701524554,
+     "share": 0.6636816264435378,
+     "share_prior": 0.5303187275275764,
+     "margin": 0.5596769992185465,
+     "margin_prior": 0.5474986593120356
+    },
+    {
+     "segment": "Scattered Single Family Homes",
+     "rev": 19454000.0,
+     "growth": -0.15860040655680985,
+     "share": 0.3363183735564622,
+     "share_prior": 0.4696812724724237,
+     "margin": 0.3706692711010589,
+     "margin_prior": 0.4487695168894079
+    }
+   ]
+  },
+  "0001193125-26-445547": {
+   "acc": "0001193125-26-445547",
+   "cik": "0001984060",
+   "issuer": "Atlas Energy Solutions Inc.",
+   "ticker": "AESI",
+   "cap": 782861256.25,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-03",
+   "link": "https://www.sec.gov/Archives/edgar/data/1984060/000119312526445547/0001193125-26-445547-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Power +105% (possible acquisition) now 10% of revenue (from 5%); Sand Logistics -8%; total -2%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": -0.022864945382323754,
+   "rows": [
+    {
+     "segment": "Sand Logistics",
+     "rev": 743794000.0,
+     "growth": -0.07651297026764947,
+     "share": 0.8998897813654286,
+     "share_prior": 0.9521669740388707,
+     "margin": 0.0015084821872722823,
+     "margin_prior": 0.1376910651474574
+    },
+    {
+     "segment": "Power",
+     "rev": 82745000.0,
+     "growth": 1.0450557326808534,
+     "share": 0.10011021863457138,
+     "share_prior": 0.04783302596112924,
+     "margin": 0.43846758112272644,
+     "margin_prior": 0.4827364622723116
+    }
+   ]
+  },
+  "0001437749-26-037250": {
+   "acc": "0001437749-26-037250",
+   "cik": "0001998768",
+   "issuer": "Proficient Auto Logistics, Inc",
+   "ticker": "PAL",
+   "cap": 90926974.44000001,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-16",
+   "link": "https://www.sec.gov/Archives/edgar/data/1998768/000143774926037250/0001437749-26-037250-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Company Drivers +25% now 41% of revenue (from 36%); Subhaulers -1%; total +8%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.083100421925834,
+   "rows": [
+    {
+     "segment": "Subhaulers",
+     "rev": 207573581.0,
+     "growth": -0.0077869764136864195,
+     "share": 0.5895988685850565,
+     "share_prior": 0.6436065322175416,
+     "margin": 0.08325414494824368,
+     "margin_prior": 0.055621578995679676
+    },
+    {
+     "segment": "Company Drivers",
+     "rev": 144485407.0,
+     "growth": 0.24723284453038863,
+     "share": 0.41040113141494344,
+     "share_prior": 0.35639346778245834,
+     "margin": -0.06368783665467337,
+     "margin_prior": 0.05958305896474881
+    }
+   ]
+  },
+  "0002024218-26-000096": {
+   "acc": "0002024218-26-000096",
+   "cik": "0002024218",
+   "issuer": "Summit Midstream Corp",
+   "ticker": "SMC",
+   "cap": 469932958.2,
+   "form": "10-Q",
+   "updated": "2026-12-04T01:23:50.424191+00:00",
+   "filed": "2026-11-09",
+   "link": "https://www.sec.gov/Archives/edgar/data/2024218/000202421826000096/0002024218-26-000096-index.htm",
+   "note": "mix shift (9M to 2026-09-30): Rockies +28% now 65% of revenue (from 58%); Mid Con Barnett Shale -1%; total +14%",
+   "months": 9,
+   "period_end": "2026-09-30",
+   "total_growth": 0.13664461632646252,
+   "rows": [
+    {
+     "segment": "Rockies",
+     "rev": 310807000.0,
+     "growth": 0.2781522315755709,
+     "share": 0.6513685137060944,
+     "share_prior": 0.5792537821851991,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Mid Con Barnett Shale",
+     "rev": 118624000.0,
+     "growth": -0.010303773600647381,
+     "share": 0.24860424176376897,
+     "share_prior": 0.2855165711046053,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Piceance Basin",
+     "rev": 44889000.0,
+     "growth": -0.1693067841148821,
+     "share": 0.09407536256182412,
+     "share_prior": 0.1287241214205914,
+     "margin": null,
+     "margin_prior": null
+    },
+    {
+     "segment": "Permian Basin",
+     "rev": 2840000.0,
+     "growth": 0.03991212010252654,
+     "share": 0.005951881968312516,
+     "share_prior": 0.006505525289604261,
+     "margin": null,
+     "margin_prior": null
     }
    ]
   }
@@ -230699,6 +234605,83 @@
   "0001589526-26-000070": "2026-12-04T00:43:26.432171+00:00",
   "0001437749-26-038672": "2026-12-04T00:43:26.432171+00:00",
   "0001628280-26-076514": "2026-12-04T00:43:26.432171+00:00",
-  "0001628280-26-076330": "2026-12-04T00:43:26.432171+00:00"
+  "0001628280-26-076330": "2026-12-04T00:43:26.432171+00:00",
+  "0000003545-26-000054": "2026-12-04T01:23:50.424191+00:00",
+  "0001140361-26-039933": "2026-12-04T01:23:50.424191+00:00",
+  "0000014707-26-000144": "2026-12-04T01:23:50.424191+00:00",
+  "0000027996-26-000135": "2026-12-04T01:23:50.424191+00:00",
+  "0000028823-26-000040": "2026-12-04T01:23:50.424191+00:00",
+  "0001193125-26-445403": "2026-12-04T01:23:50.424191+00:00",
+  "0001628280-26-069796": "2026-12-04T01:23:50.424191+00:00",
+  "0000065270-26-000045": "2026-12-04T01:23:50.424191+00:00",
+  "0001104659-26-126202": "2026-12-04T01:23:50.424191+00:00",
+  "0000352825-26-000058": "2026-12-04T01:23:50.424191+00:00",
+  "0001437749-26-036929": "2026-12-04T01:23:50.424191+00:00",
+  "0001437749-26-036845": "2026-12-04T01:23:50.424191+00:00",
+  "0001437749-26-036872": "2026-12-04T01:23:50.424191+00:00",
+  "0000768899-26-000040": "2026-12-04T01:23:50.424191+00:00",
+  "0000790816-26-000045": "2026-12-04T01:23:50.424191+00:00",
+  "0001628280-26-068450": "2026-12-04T01:23:50.424191+00:00",
+  "0000792987-26-000055": "2026-12-04T01:23:50.424191+00:00",
+  "0001437749-26-034679": "2026-12-04T01:23:50.424191+00:00",
+  "0000866273-26-000088": "2026-12-04T01:23:50.424191+00:00",
+  "0001437749-26-037232": "2026-12-04T01:23:50.424191+00:00",
+  "0001437749-26-036029": "2026-12-04T01:23:50.424191+00:00",
+  "0001493152-26-050165": "2026-12-04T01:23:50.424191+00:00",
+  "0000909494-26-000013": "2026-12-04T01:23:50.424191+00:00",
+  "0001628280-26-072131": "2026-12-04T01:23:50.424191+00:00",
+  "0001628280-26-060057": "2026-12-04T01:23:50.424191+00:00",
+  "0000918541-26-000120": "2026-12-04T01:23:50.424191+00:00",
+  "0001437749-26-035431": "2026-12-04T01:23:50.424191+00:00",
+  "0000934549-26-000044": "2026-12-04T01:23:50.424191+00:00",
+  "0001437749-26-033927": "2026-12-04T01:23:50.424191+00:00",
+  "0001562762-26-000125": "2026-12-04T01:23:50.424191+00:00",
+  "0001047340-26-000050": "2026-12-04T01:23:50.424191+00:00",
+  "0001193125-26-447492": "2026-12-04T01:23:50.424191+00:00",
+  "0001213900-26-120700": "2026-12-04T01:23:50.424191+00:00",
+  "0001104659-26-129789": "2026-12-04T01:23:50.424191+00:00",
+  "0001437749-26-036491": "2026-12-04T01:23:50.424191+00:00",
+  "0001121484-26-000038": "2026-12-04T01:23:50.424191+00:00",
+  "0001176334-26-000035": "2026-12-04T01:23:50.424191+00:00",
+  "0001185348-26-000036": "2026-12-04T01:23:50.424191+00:00",
+  "0001493152-26-053237": "2026-12-04T01:23:50.424191+00:00",
+  "0001104659-26-122380": "2026-12-04T01:23:50.424191+00:00",
+  "0001262976-26-000044": "2026-12-04T01:23:50.424191+00:00",
+  "0001273441-26-000039": "2026-12-04T01:23:50.424191+00:00",
+  "0001654954-26-009564": "2026-12-04T01:23:50.424191+00:00",
+  "0001193125-26-453640": "2026-12-04T01:23:50.424191+00:00",
+  "0001493152-26-038778": "2026-12-04T01:23:50.424191+00:00",
+  "0001345126-26-000071": "2026-12-04T01:23:50.424191+00:00",
+  "0001628280-26-072325": "2026-12-04T01:23:50.424191+00:00",
+  "0001402829-26-000059": "2026-12-04T01:23:50.424191+00:00",
+  "0001104659-26-131163": "2026-12-04T01:23:50.424191+00:00",
+  "0001493152-26-051182": "2026-12-04T01:23:50.424191+00:00",
+  "0001462418-26-000054": "2026-12-04T01:23:50.424191+00:00",
+  "0001437749-26-034772": "2026-12-04T01:23:50.424191+00:00",
+  "0001490978-26-000076": "2026-12-04T01:23:50.424191+00:00",
+  "0001514705-26-000049": "2026-12-04T01:23:50.424191+00:00",
+  "0001493152-26-051385": "2026-12-04T01:23:50.424191+00:00",
+  "0001525221-26-000106": "2026-12-04T01:23:50.424191+00:00",
+  "0001663577-26-000346": "2026-12-04T01:23:50.424191+00:00",
+  "0001193125-26-447317": "2026-12-04T01:23:50.424191+00:00",
+  "0001590976-26-000078": "2026-12-04T01:23:50.424191+00:00",
+  "0001597672-26-000039": "2026-12-04T01:23:50.424191+00:00",
+  "0001493152-26-050235": "2026-12-04T01:23:50.424191+00:00",
+  "0001193125-26-425389": "2026-12-04T01:23:50.424191+00:00",
+  "0001680247-26-000126": "2026-12-04T01:23:50.424191+00:00",
+  "0001628280-26-071730": "2026-12-04T01:23:50.424191+00:00",
+  "0001493152-26-047787": "2026-12-04T01:23:50.424191+00:00",
+  "0001562762-26-000132": "2026-12-04T01:23:50.424191+00:00",
+  "0001784254-26-000053": "2026-12-04T01:23:50.424191+00:00",
+  "0001628280-26-071130": "2026-12-04T01:23:50.424191+00:00",
+  "0001104659-26-122663": "2026-12-04T01:23:50.424191+00:00",
+  "0001857154-26-000055": "2026-12-04T01:23:50.424191+00:00",
+  "0001193125-26-449768": "2026-12-04T01:23:50.424191+00:00",
+  "0001193125-26-451264": "2026-12-04T01:23:50.424191+00:00",
+  "0001104659-26-128584": "2026-12-04T01:23:50.424191+00:00",
+  "0001104659-26-125174": "2026-12-04T01:23:50.424191+00:00",
+  "0001193125-26-445547": "2026-12-04T01:23:50.424191+00:00",
+  "0001437749-26-037250": "2026-12-04T01:23:50.424191+00:00",
+  "0002024218-26-000096": "2026-12-04T01:23:50.424191+00:00"
  }
 }
