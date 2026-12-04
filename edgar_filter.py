@@ -1775,6 +1775,12 @@ def main():
     insiders = state.get("insiders", {})  # cik -> insider-buying feed record
     mixes = state.get("mixes", {})      # acc -> mix-shift feed record
     mixseen = state.get("mixseen", {})  # 10-Q / 10-K acc -> date read
+    backfill = ROOT / "data" / "mix_backfill.json"  # written by mix_backfill.py
+    if backfill.exists():
+        for acc, rec in json.loads(backfill.read_text()).get("mixes", {}).items():
+            if acc not in mixes and acc not in mixseen:
+                mixes[acc] = rec
+                mixseen[acc] = rec["updated"]
 
     print("Loading ticker map...")
     tickers = load_tickers()

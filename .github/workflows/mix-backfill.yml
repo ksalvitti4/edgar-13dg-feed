@@ -1,0 +1,40 @@
+name: Backfill mix shifts
+
+# One-time (or occasional) run: reads the latest 10-Q / 10-K segment note of every
+# small company and adds the mix shifts to mixshift.xml. Start it from the Actions tab.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Read segment notes
+        run: python mix_backfill.py
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          MAX_MARKET_CAP: ${{ vars.MAX_MARKET_CAP }}
+          BACKFILL_MINUTES: "300"
+
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/mix_backfill.json
+          git diff --staged --quiet || (
+            git commit -m "Mix-shift backfill" &&
+            for i in 1 2 3; do git fetch origin main && git rebase origin/main && git push && break; sleep 10; done
+          )
