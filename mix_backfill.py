@@ -111,7 +111,7 @@ def main():
             if not res or not res["signal"]:
                 continue
             cap, _ = F.get_cap(cik, tickers[cik], {}, now)
-            if cap is not None and cap > F.MAX_CAP:
+            if cap is not None and (cap > F.MAX_CAP or cap < F.MIX_MIN_CAP):
                 continue
             mixes[acc] = {"acc": acc, "cik": cik, "issuer": name, "ticker": tickers[cik],
                           "cap": cap if cap is not None else floats[cik], "form": form,

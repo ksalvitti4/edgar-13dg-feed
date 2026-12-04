@@ -87,6 +87,7 @@ HISTORY_8K_SCANS = 12       # max older 8-Ks to read per issuer for stacking
 DOC_BUDGET = int(os.environ.get("DOC_BUDGET") or 900)  # filing-document reads per run
 MIX_BUDGET = int(os.environ.get("MIX_BUDGET") or 150)  # 10-Q / 10-K segment reads per run
 MIX_KEEP_DAYS = 120         # mix-shift ideas stay in their feed this long
+MIX_MIN_CAP = float(os.environ.get("MIX_MIN_CAP") or 20e6)  # skip shells and micro-shells below this
 MIX_FORMS = {"10-Q": 5, "10-K": 3}  # periodic reports read for segment mix shifts
 
 # Insider buying (Form 4). Purchases are open-market buys (code P) by an
@@ -1543,6 +1544,19 @@ def mix_body(m):
             f"profit reaches the consolidated line.</p>")
 
 
+def mix_keep(rec):
+    """Current rules for an item already found: size floor + segment_mix's revenue band.
+
+    Applied on every run, so items found under older rules drop out when the rules tighten."""
+    tg = rec.get("total_growth")
+    if rec.get("cap") is not None and rec["cap"] < MIX_MIN_CAP:
+        return False
+    if segment_mix is not None and tg is not None and not (
+            segment_mix.TOTAL_GROWTH_MIN <= tg <= segment_mix.TOTAL_GROWTH_MAX):
+        return False
+    return True
+
+
 def process_mixshift(tickers, caps, mixes, mixseen, now):
     """Read the segment note of new small-cap 10-Qs and 10-Ks; post the mix shifts."""
     get_text = lambda u: sec_get(u).decode("utf-8", "replace")
@@ -1561,7 +1575,7 @@ def process_mixshift(tickers, caps, mixes, mixseen, now):
             if reads >= MIX_BUDGET:
                 break                               # not marked seen: picked up next run
             cap, _ = get_cap(cik, tickers[cik], caps, now)
-            if cap is None or cap > MAX_CAP or is_fund_or_spac(cik, f["issuer"]):
+            if cap is None or cap > MAX_CAP or cap < MIX_MIN_CAP or is_fund_or_spac(cik, f["issuer"]):
                 mixseen[acc] = now.isoformat()
                 continue
             reads += 1
@@ -1781,6 +1795,7 @@ def main():
             if acc not in mixes and acc not in mixseen:
                 mixes[acc] = rec
                 mixseen[acc] = rec["updated"]
+    mixes = {acc: rec for acc, rec in mixes.items() if mix_keep(rec)}
 
     print("Loading ticker map...")
     tickers = load_tickers()

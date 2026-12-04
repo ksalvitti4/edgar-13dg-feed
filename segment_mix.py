@@ -23,7 +23,8 @@ period a year earlier:
     * the segments growing 15%+ (one or several) together are now 10%+ of segment revenue,
       and their combined share rose 3+ points,
     * a segment that was 25%+ of revenue grew 10% or less (the slower core business), and
-    * total segment revenue grew 20% or less, so the shift is muted in the consolidated line.
+    * total segment revenue grew 20% or less, so the shift is muted in the consolidated line,
+      but fell no more than 10% (a segment gaining share in a collapsing company isn't the setup).
 A growing segment that more than doubled is marked "possible acquisition" in the note.
 Calibrated on IDT: its fiscal 2025 10-K fires (Fintech +28% and NRS +25% went from 19% to 23%
 of revenue while Traditional Communications fell 4%, total +2%); fiscal 2026 does not.
@@ -59,6 +60,7 @@ SHARE_GAIN_MIN = 0.03    # ... and gained at least this many points of share tog
 COW_SHARE_MIN = 0.25     # the cash cow was at least this share a year ago
 COW_GROWTH_MAX = 0.10    # ... and grew no more than this
 TOTAL_GROWTH_MAX = 0.20  # total segment revenue grew no more than this (the shift is muted)
+TOTAL_GROWTH_MIN = -0.10 # ... and fell no more than this (rules out collapsing companies)
 ACQ_GROWTH = 1.0         # a grower up more than this (doubled) may be an acquisition
 MARGIN_UP_MIN = 0.02     # margin up this many points = "and its margin is rising"
 
@@ -187,7 +189,7 @@ def analyze(facts):
     g_share = sum(r["share"] for r in growers)
     g_gain = g_share - sum(r["share_prior"] for r in growers)
     signal = bool(growers and cows and g_share >= SHARE_MIN and g_gain >= SHARE_GAIN_MIN
-                  and total_growth <= TOTAL_GROWTH_MAX)
+                  and TOTAL_GROWTH_MIN <= total_growth <= TOTAL_GROWTH_MAX)
     months = round((_pd(cur[1]) - _pd(cur[0])).days / 30.4)
     note = None
     if signal:

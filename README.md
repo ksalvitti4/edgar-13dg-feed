@@ -165,10 +165,12 @@ The page at `https://YOUR-USERNAME.github.io/edgar-13dg-feed/` shows the same fi
 - It's posted when, versus the same period a year earlier:
   - the segments growing 15%+ together are now 10%+ of revenue and gained 3+ points of share,
   - a segment that was 25%+ of revenue grew 10% or less (the slower core business), and
-  - total segment revenue grew 20% or less, so the shift is muted in the consolidated numbers.
+  - total segment revenue grew 20% or less, so the shift is muted in the consolidated numbers, and fell no more than 10%, so collapsing companies are left out.
+- Companies under $20M market cap are skipped (`MIX_MIN_CAP`).
+- These rules are re-applied to everything already in the feed on every run, so tightening them clears older items too.
 - The item shows each segment's revenue, growth, share of revenue and, where the filing tags segment profit, its margin a year ago and now. A segment that more than doubled is marked "possible acquisition".
 - Companies with a single segment are skipped. Items stay in the feed for 120 days.
-- The same rules run in the quarterly Investment Universe refresh, so change them in `segment_mix.py` (`GROW_MIN`, `COW_GROWTH_MAX`, `TOTAL_GROWTH_MAX` and the rest) and both follow.
+- The same rules run in the quarterly Investment Universe refresh, so change them in `segment_mix.py` (`GROW_MIN`, `COW_GROWTH_MAX`, `TOTAL_GROWTH_MAX`, `TOTAL_GROWTH_MIN` and the rest) and both follow.
 
 ### Catalyst stacking flag
 
