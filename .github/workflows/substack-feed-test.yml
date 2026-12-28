@@ -1,0 +1,30 @@
+name: Substack feed test
+
+# Checks which Substack feeds are live, stale, paid or blocked. Runs from the
+# Actions tab, or when a pull request changes the source list or the script.
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - substack_sources.csv
+      - substack_feed_test.py
+      - .github/workflows/substack-feed-test.yml
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python substack_feed_test.py substack_sources.csv report
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: substack-feed-report
+          path: report/
