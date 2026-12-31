@@ -140,269 +140,6 @@
    "pct": 7.2,
    "event_date": "11/06/2026"
   },
-  "0000945621-26-001427": {
-   "acc": "0000945621-26-001427",
-   "form": "SCHEDULE 13D",
-   "link": "https://www.sec.gov/Archives/edgar/data/1701478/000094562126001427/0000945621-26-001427-index.htm",
-   "updated": "2026-11-16T17:15:45-05:00",
-   "filers": [
-    "Young Pharmaceuticals, Inc."
-   ],
-   "filer_ciks": [
-    "0002165235"
-   ],
-   "issuer": "Azitra, Inc.",
-   "issuer_cik": "0001701478",
-   "ticker": "AZTR",
-   "group": "13D",
-   "cap": 3799892.5889486074,
-   "cap_src": "yahoo",
-   "pct": 5.22,
-   "event_date": "11/06/2026"
-  },
-  "0001213900-26-120759": {
-   "acc": "0001213900-26-120759",
-   "form": "SCHEDULE 13D/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2028293/000121390026120759/0001213900-26-120759-index.htm",
-   "updated": "2026-11-16T16:50:19-05:00",
-   "filers": [
-    "You Harry L."
-   ],
-   "filer_ciks": [
-    "0001432602"
-   ],
-   "issuer": "Rain Enhancement Technologies Holdco, Inc.",
-   "issuer_cik": "0002028293",
-   "ticker": "RAIN",
-   "group": "13D",
-   "cap": 8243162.959685504,
-   "cap_src": "yahoo",
-   "pct": 34.28,
-   "event_date": "11/12/2026",
-   "intent": [
-    "sale"
-   ]
-  },
-  "0001193125-26-463722": {
-   "acc": "0001193125-26-463722",
-   "form": "SCHEDULE 13D/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1858848/000119312526463722/0001193125-26-463722-index.htm",
-   "updated": "2026-11-16T16:49:16-05:00",
-   "filers": [
-    "Column Group Opportunity III, LP"
-   ],
-   "filer_ciks": [
-    "0001931825"
-   ],
-   "issuer": "Tenaya Therapeutics, Inc.",
-   "issuer_cik": "0001858848",
-   "ticker": "TNYA",
-   "group": "13D",
-   "cap": 76128030.20367622,
-   "cap_src": "yahoo",
-   "pct": 21.6,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463721": {
-   "acc": "0001193125-26-463721",
-   "form": "SCHEDULE 13D/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1365767/000119312526463721/0001193125-26-463721-index.htm",
-   "updated": "2026-11-16T16:48:55-05:00",
-   "filers": [
-    "QVT Financial LP"
-   ],
-   "filer_ciks": [
-    "0001290162"
-   ],
-   "issuer": "Allot Ltd.",
-   "issuer_cik": "0001365767",
-   "ticker": "ALLT",
-   "group": "13D",
-   "cap": 385550203.543437,
-   "cap_src": "yahoo",
-   "pct": 13.1,
-   "event_date": "11/12/2026"
-  },
-  "0001193125-26-463689": {
-   "acc": "0001193125-26-463689",
-   "form": "SCHEDULE 13D/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1816708/000119312526463689/0001193125-26-463689-index.htm",
-   "updated": "2026-11-16T16:40:42-05:00",
-   "filers": [
-    "Eclipse Continuity GP I, LLC"
-   ],
-   "filer_ciks": [
-    "0001675124"
-   ],
-   "issuer": "Owlet, Inc.",
-   "issuer_cik": "0001816708",
-   "ticker": "OWLT",
-   "group": "13D",
-   "cap": 97308182.18056297,
-   "cap_src": "yahoo",
-   "pct": 31.0,
-   "event_date": "09/30/2026"
-  },
-  "0001398344-26-020193": {
-   "acc": "0001398344-26-020193",
-   "form": "SCHEDULE 13D/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/880406/000139834426020193/0001398344-26-020193-index.htm",
-   "updated": "2026-11-16T16:30:01-05:00",
-   "filers": [
-    "Herzfeld Erik Mervin"
-   ],
-   "filer_ciks": [
-    "0001413260"
-   ],
-   "issuer": "Herzfeld Credit Income Fund, Inc",
-   "issuer_cik": "0000880406",
-   "ticker": "HERZ",
-   "group": "13D",
-   "cap": 26830282.175540924,
-   "cap_src": "yahoo",
-   "pct": 34.8,
-   "event_date": "11/12/2026"
-  },
-  "0001398344-26-020194": {
-   "acc": "0001398344-26-020194",
-   "form": "SCHEDULE 13D/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/880406/000139834426020194/0001398344-26-020194-index.htm",
-   "updated": "2026-11-16T16:30:01-05:00",
-   "filers": [
-    "HERZFELD THOMAS J"
-   ],
-   "filer_ciks": [
-    "0001310710"
-   ],
-   "issuer": "Herzfeld Credit Income Fund, Inc",
-   "issuer_cik": "0000880406",
-   "ticker": "HERZ",
-   "group": "13D",
-   "cap": 26830282.175540924,
-   "cap_src": "yahoo",
-   "pct": 34.72,
-   "event_date": "11/12/2026"
-  },
-  "0001019056-26-000168": {
-   "acc": "0001019056-26-000168",
-   "form": "SCHEDULE 13D/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1695295/000101905626000168/0001019056-26-000168-index.htm",
-   "updated": "2026-11-16T16:06:23-05:00",
-   "filers": [
-    "Yetter Richard Christopher"
-   ],
-   "filer_ciks": [
-    "0002059900"
-   ],
-   "issuer": "HYDROFARM HOLDINGS GROUP, INC.",
-   "issuer_cik": "0001695295",
-   "ticker": "HYFM",
-   "group": "13D",
-   "cap": 10215459.999222636,
-   "cap_src": "yahoo",
-   "pct": 4.4,
-   "event_date": "10/27/2026"
-  },
-  "0001193125-26-463454": {
-   "acc": "0001193125-26-463454",
-   "form": "SCHEDULE 13D/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/879635/000119312526463454/0001193125-26-463454-index.htm",
-   "updated": "2026-11-16T16:05:36-05:00",
-   "filers": [
-    "NORCROSS PHILIP A"
-   ],
-   "filer_ciks": [
-    "0001548007"
-   ],
-   "issuer": "MID PENN BANCORP INC",
-   "issuer_cik": "0000879635",
-   "ticker": "MPB",
-   "group": "13D",
-   "cap": 886499387.6788788,
-   "cap_src": "yahoo",
-   "pct": 10.1,
-   "event_date": "11/11/2026"
-  },
-  "0001699737-26-000024": {
-   "acc": "0001699737-26-000024",
-   "form": "SCHEDULE 13D/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1641489/000169973726000024/0001699737-26-000024-index.htm",
-   "updated": "2026-11-16T16:05:35-05:00",
-   "filers": [
-    "Samsara BioCapital, L.P."
-   ],
-   "filer_ciks": [
-    "0001699737"
-   ],
-   "issuer": "vTv Therapeutics Inc.",
-   "issuer_cik": "0001641489",
-   "ticker": "VTVT",
-   "group": "13D",
-   "cap": 70962817.99235344,
-   "cap_src": "yahoo",
-   "pct": 9.9,
-   "event_date": "11/12/2026"
-  },
-  "0001834600-26-000037": {
-   "acc": "0001834600-26-000037",
-   "form": "SCHEDULE 13D/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1849396/000183460026000037/0001834600-26-000037-index.htm",
-   "updated": "2026-11-16T13:31:17-05:00",
-   "filers": [
-    "Mithaq Capital SPC"
-   ],
-   "filer_ciks": [
-    "0001834600"
-   ],
-   "issuer": "Nexxen International Ltd.",
-   "issuer_cik": "0001849396",
-   "ticker": "NEXN",
-   "group": "13D",
-   "cap": 583752167.75,
-   "cap_src": "yahoo",
-   "pct": 27.8,
-   "event_date": "11/13/2026"
-  },
-  "0001622627-26-000033": {
-   "acc": "0001622627-26-000033",
-   "form": "SCHEDULE 13D/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1933567/000162262726000033/0001622627-26-000033-index.htm",
-   "updated": "2026-11-16T12:50:29-05:00",
-   "filers": [
-    "Rosalind Advisors, Inc."
-   ],
-   "filer_ciks": [
-    "0001622627"
-   ],
-   "issuer": "Neuraxis, INC",
-   "issuer_cik": "0001933567",
-   "ticker": "NRXS",
-   "group": "13D",
-   "cap": 68127405.90713978,
-   "cap_src": "yahoo",
-   "pct": 9.9,
-   "event_date": "09/30/2026"
-  },
-  "0001636587-26-000101": {
-   "acc": "0001636587-26-000101",
-   "form": "SCHEDULE 13D/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/893847/000163658726000101/0001636587-26-000101-index.htm",
-   "updated": "2026-11-16T09:52:57-05:00",
-   "filers": [
-    "Ategra Capital Management, LLC"
-   ],
-   "filer_ciks": [
-    "0001741369"
-   ],
-   "issuer": "HAWTHORN BANCSHARES, INC.",
-   "issuer_cik": "0000893847",
-   "ticker": "HWBK",
-   "group": "13D",
-   "cap": 283979555.56755066,
-   "cap_src": "yahoo",
-   "pct": 4.6,
-   "event_date": "10/30/2026"
-  },
   "0001104659-26-128741": {
    "acc": "0001104659-26-128741",
    "form": "SCHEDULE 13G",
@@ -2181,2534 +1918,6 @@
    "cap": 10245390.607996464,
    "cap_src": "yahoo",
    "pct": 9.99,
-   "event_date": "09/30/2026"
-  },
-  "0000950142-26-003074": {
-   "acc": "0000950142-26-003074",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1529113/000095014226003074/0000950142-26-003074-index.htm",
-   "updated": "2026-11-16T17:56:20-05:00",
-   "filers": [
-    "Grossman Bruce"
-   ],
-   "filer_ciks": [
-    "0001638139"
-   ],
-   "issuer": "XTI Aerospace, Inc.",
-   "issuer_cik": "0001529113",
-   "ticker": "XTIA",
-   "group": "13G",
-   "cap": 37319608.01346052,
-   "cap_src": "yahoo",
-   "pct": 9.2,
-   "event_date": "09/30/2026"
-  },
-  "0001738048-26-000100": {
-   "acc": "0001738048-26-000100",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1501697/000173804826000100/0001738048-26-000100-index.htm",
-   "updated": "2026-11-16T17:51:51-05:00",
-   "filers": [
-    "Venrock Healthcare Capital Partners III, L.P."
-   ],
-   "filer_ciks": [
-    "0001738048"
-   ],
-   "issuer": "X4 Pharmaceuticals, Inc",
-   "issuer_cik": "0001501697",
-   "ticker": "XFOR",
-   "group": "13G",
-   "cap": 318594276.79403114,
-   "cap_src": "yahoo",
-   "pct": 7.6,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128608": {
-   "acc": "0001104659-26-128608",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2068385/000110465926128608/0001104659-26-128608-index.htm",
-   "updated": "2026-11-16T17:50:53-05:00",
-   "filers": [
-    "INTEGRATED CORE STRATEGIES (US) LLC"
-   ],
-   "filer_ciks": [
-    "0001319244"
-   ],
-   "issuer": "SharonAI Holdings Inc.",
-   "issuer_cik": "0002068385",
-   "ticker": "SHAZ",
-   "group": "13G",
-   "cap": 720724525.6025028,
-   "cap_src": "yahoo",
-   "pct": 6.4,
-   "event_date": "09/30/2026"
-  },
-  "0001050442-26-000043": {
-   "acc": "0001050442-26-000043",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1958086/000105044226000043/0001050442-26-000043-index.htm",
-   "updated": "2026-11-16T17:50:27-05:00",
-   "filers": [
-    "DISCIPLINED GROWTH INVESTORS INC /MN"
-   ],
-   "filer_ciks": [
-    "0001050442"
-   ],
-   "issuer": "Core Laboratories Inc. /DE/",
-   "issuer_cik": "0001958086",
-   "ticker": "CLB",
-   "group": "13G",
-   "cap": 387206056.60991764,
-   "cap_src": "yahoo",
-   "pct": 4.8,
-   "event_date": "09/30/2026"
-  },
-  "0001738048-26-000098": {
-   "acc": "0001738048-26-000098",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1817229/000173804826000098/0001738048-26-000098-index.htm",
-   "updated": "2026-11-16T17:50:19-05:00",
-   "filers": [
-    "Venrock Healthcare Capital Partners III, L.P."
-   ],
-   "filer_ciks": [
-    "0001738048"
-   ],
-   "issuer": "Vor Biopharma Inc.",
-   "issuer_cik": "0001817229",
-   "ticker": "VOR",
-   "group": "13G",
-   "cap": 1182611122.0,
-   "cap_src": "yahoo",
-   "pct": 9.9,
-   "event_date": "09/30/2026"
-  },
-  "0001326389-26-000127": {
-   "acc": "0001326389-26-000127",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1890361/000132638926000127/0001326389-26-000127-index.htm",
-   "updated": "2026-11-16T17:48:58-05:00",
-   "filers": [
-    "Polar Asset Management Partners Inc."
-   ],
-   "filer_ciks": [
-    "0001326389"
-   ],
-   "issuer": "ASPAC III Acquisition Corp.",
-   "issuer_cik": "0001890361",
-   "ticker": "ASPC",
-   "group": "13G",
-   "cap": 23812026.620361328,
-   "cap_src": "yahoo",
-   "pct": 1.5,
-   "event_date": "09/30/2026"
-  },
-  "0001708828-26-000278": {
-   "acc": "0001708828-26-000278",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1936255/000170882826000278/0001708828-26-000278-index.htm",
-   "updated": "2026-11-16T17:48:14-05:00",
-   "filers": [
-    "CLEAR STREET LLC"
-   ],
-   "filer_ciks": [
-    "0001708828"
-   ],
-   "issuer": "Four Leaf Acquisition Corp",
-   "issuer_cik": "0001936255",
-   "ticker": null,
-   "group": "13G",
-   "cap": 24724519.65,
-   "cap_src": "float",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0002045681-26-000003": {
-   "acc": "0002045681-26-000003",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1819704/000204568126000003/0002045681-26-000003-index.htm",
-   "updated": "2026-11-16T17:47:42-05:00",
-   "filers": [
-    "Triple One Investment Partnership"
-   ],
-   "filer_ciks": [
-    "0002045681"
-   ],
-   "issuer": "Medirom Healthcare Technologies Inc.",
-   "issuer_cik": "0001819704",
-   "ticker": "MRM",
-   "group": "13G",
-   "cap": 2212546.2894198596,
-   "cap_src": "yahoo",
-   "pct": 0.8,
-   "event_date": "08/25/2026"
-  },
-  "0001708828-26-000277": {
-   "acc": "0001708828-26-000277",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1867443/000170882826000277/0001708828-26-000277-index.htm",
-   "updated": "2026-11-16T17:47:15-05:00",
-   "filers": [
-    "CLEAR STREET LLC"
-   ],
-   "filer_ciks": [
-    "0001708828"
-   ],
-   "issuer": "Canna-Global Acquisition Corp",
-   "issuer_cik": "0001867443",
-   "ticker": null,
-   "group": "13G",
-   "cap": 0.0,
-   "cap_src": "float",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0001738048-26-000096": {
-   "acc": "0001738048-26-000096",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1703647/000173804826000096/0001738048-26-000096-index.htm",
-   "updated": "2026-11-16T17:46:21-05:00",
-   "filers": [
-    "Venrock Healthcare Capital Partners III, L.P."
-   ],
-   "filer_ciks": [
-    "0001738048"
-   ],
-   "issuer": "Korro Bio, Inc.",
-   "issuer_cik": "0001703647",
-   "ticker": "KRRO",
-   "group": "13G",
-   "cap": 200257177.23436737,
-   "cap_src": "yahoo",
-   "pct": 9.9,
-   "event_date": "09/30/2026"
-  },
-  "0001708828-26-000276": {
-   "acc": "0001708828-26-000276",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2043630/000170882826000276/0001708828-26-000276-index.htm",
-   "updated": "2026-11-16T17:46:20-05:00",
-   "filers": [
-    "CLEAR STREET LLC"
-   ],
-   "filer_ciks": [
-    "0001708828"
-   ],
-   "issuer": "StoneBridge Acquisition II Corp",
-   "issuer_cik": "0002043630",
-   "ticker": "APAC",
-   "group": "13G",
-   "cap": 82999802.64808941,
-   "cap_src": "yahoo",
-   "pct": 3.49,
-   "event_date": "09/30/2026"
-  },
-  "0000947871-26-001031": {
-   "acc": "0000947871-26-001031",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1419041/000094787126001031/0000947871-26-001031-index.htm",
-   "updated": "2026-11-16T17:46:14-05:00",
-   "filers": [
-    "ORBIMED ADVISORS LLC"
-   ],
-   "filer_ciks": [
-    "0001055951"
-   ],
-   "issuer": "Forte Biosciences, Inc.",
-   "issuer_cik": "0001419041",
-   "ticker": null,
-   "group": "13G",
-   "cap": 157000000.0,
-   "cap_src": "float",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0000919574-26-008154": {
-   "acc": "0000919574-26-008154",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1178253/000091957426008154/0000919574-26-008154-index.htm",
-   "updated": "2026-11-16T17:45:34-05:00",
-   "filers": [
-    "Avidity Partners Management LP"
-   ],
-   "filer_ciks": [
-    "0001791827"
-   ],
-   "issuer": "SCYNEXIS INC",
-   "issuer_cik": "0001178253",
-   "ticker": "SCYX",
-   "group": "13G",
-   "cap": 28963681.904286146,
-   "cap_src": "yahoo",
-   "pct": 9.9,
-   "event_date": "09/30/2026"
-  },
-  "0001708828-26-000275": {
-   "acc": "0001708828-26-000275",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2078265/000170882826000275/0001708828-26-000275-index.htm",
-   "updated": "2026-11-16T17:45:21-05:00",
-   "filers": [
-    "CLEAR STREET LLC"
-   ],
-   "filer_ciks": [
-    "0001708828"
-   ],
-   "issuer": "Corgi ETF Trust I",
-   "issuer_cik": "0002078265",
-   "ticker": null,
-   "group": "13G",
-   "cap": null,
-   "cap_src": null,
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0001738048-26-000094": {
-   "acc": "0001738048-26-000094",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1798749/000173804826000094/0001738048-26-000094-index.htm",
-   "updated": "2026-11-16T17:44:46-05:00",
-   "filers": [
-    "Venrock Healthcare Capital Partners III, L.P."
-   ],
-   "filer_ciks": [
-    "0001738048"
-   ],
-   "issuer": "Jade Biosciences, Inc.",
-   "issuer_cik": "0001798749",
-   "ticker": "JBIO",
-   "group": "13G",
-   "cap": 1027097775.7895222,
-   "cap_src": "yahoo",
-   "pct": 5.9,
-   "event_date": "09/30/2026"
-  },
-  "0001860171-26-000009": {
-   "acc": "0001860171-26-000009",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2028707/000186017126000009/0001860171-26-000009-index.htm",
-   "updated": "2026-11-16T17:42:53-05:00",
-   "filers": [
-    "SnowPoint Ventures, LP"
-   ],
-   "filer_ciks": [
-    "0001860171"
-   ],
-   "issuer": "Merlin, Inc.",
-   "issuer_cik": "0002028707",
-   "ticker": "MRLN",
-   "group": "13G",
-   "cap": 97297982.27907121,
-   "cap_src": "yahoo",
-   "pct": 7.8,
-   "event_date": "09/30/2026"
-  },
-  "0001831942-26-000056": {
-   "acc": "0001831942-26-000056",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2145659/000183194226000056/0001831942-26-000056-index.htm",
-   "updated": "2026-11-16T17:42:39-05:00",
-   "filers": [
-    "Commodore Capital LP"
-   ],
-   "filer_ciks": [
-    "0001831942"
-   ],
-   "issuer": "JATT III Acquisition Corp",
-   "issuer_cik": "0002145659",
-   "ticker": "JTTT",
-   "group": "13G",
-   "cap": 90627565.94467163,
-   "cap_src": "yahoo",
-   "pct": 4.5,
-   "event_date": "09/30/2026"
-  },
-  "0001708828-26-000274": {
-   "acc": "0001708828-26-000274",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1889823/000170882826000274/0001708828-26-000274-index.htm",
-   "updated": "2026-11-16T17:42:23-05:00",
-   "filers": [
-    "CLEAR STREET LLC"
-   ],
-   "filer_ciks": [
-    "0001708828"
-   ],
-   "issuer": "DEFSEC Technologies Inc.",
-   "issuer_cik": "0001889823",
-   "ticker": "DFSC",
-   "group": "13G",
-   "cap": 1924373.8702640533,
-   "cap_src": "yahoo",
-   "pct": 1.7,
-   "event_date": "09/30/2026"
-  },
-  "0001738048-26-000092": {
-   "acc": "0001738048-26-000092",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1833141/000173804826000092/0001738048-26-000092-index.htm",
-   "updated": "2026-11-16T17:41:45-05:00",
-   "filers": [
-    "Venrock Healthcare Capital Partners III, L.P."
-   ],
-   "filer_ciks": [
-    "0001738048"
-   ],
-   "issuer": "Helus Pharma Inc.",
-   "issuer_cik": "0001833141",
-   "ticker": "HELP",
-   "group": "13G",
-   "cap": 668222147.3086395,
-   "cap_src": "yahoo",
-   "pct": 3.5,
-   "event_date": "09/30/2026"
-  },
-  "0001326389-26-000126": {
-   "acc": "0001326389-26-000126",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2016072/000132638926000126/0001326389-26-000126-index.htm",
-   "updated": "2026-11-16T17:41:04-05:00",
-   "filers": [
-    "Polar Asset Management Partners Inc."
-   ],
-   "filer_ciks": [
-    "0001326389"
-   ],
-   "issuer": "Velos Acquisition I Corp.",
-   "issuer_cik": "0002016072",
-   "ticker": "VLOS",
-   "group": "13G",
-   "cap": 251602104.66725826,
-   "cap_src": "yahoo",
-   "pct": 10.7,
-   "event_date": "09/30/2026"
-  },
-  "0001708828-26-000273": {
-   "acc": "0001708828-26-000273",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1877557/000170882826000273/0001708828-26-000273-index.htm",
-   "updated": "2026-11-16T17:41:00-05:00",
-   "filers": [
-    "CLEAR STREET LLC"
-   ],
-   "filer_ciks": [
-    "0001708828"
-   ],
-   "issuer": "Integrated Wellness Acquisition Corp",
-   "issuer_cik": "0001877557",
-   "ticker": null,
-   "group": "13G",
-   "cap": 13727870.0,
-   "cap_src": "float",
-   "pct": 13.72,
-   "event_date": "09/30/2026"
-  },
-  "0001738048-26-000090": {
-   "acc": "0001738048-26-000090",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1253689/000173804826000090/0001738048-26-000090-index.htm",
-   "updated": "2026-11-16T17:39:30-05:00",
-   "filers": [
-    "Venrock Healthcare Capital Partners III, L.P."
-   ],
-   "filer_ciks": [
-    "0001738048"
-   ],
-   "issuer": "CRESCENT BIOPHARMA, INC.",
-   "issuer_cik": "0001253689",
-   "ticker": "CBIO",
-   "group": "13G",
-   "cap": 533799947.09999996,
-   "cap_src": "yahoo",
-   "pct": 5.9,
-   "event_date": "09/30/2026"
-  },
-  "0001708828-26-000272": {
-   "acc": "0001708828-26-000272",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2013807/000170882826000272/0001708828-26-000272-index.htm",
-   "updated": "2026-11-16T17:39:08-05:00",
-   "filers": [
-    "CLEAR STREET LLC"
-   ],
-   "filer_ciks": [
-    "0001708828"
-   ],
-   "issuer": "Foxx Development Holdings Inc.",
-   "issuer_cik": "0002013807",
-   "ticker": "FOXX",
-   "group": "13G",
-   "cap": 9621166.013106823,
-   "cap_src": "yahoo",
-   "pct": 9.42,
-   "event_date": "09/30/2026"
-  },
-  "0001738048-26-000088": {
-   "acc": "0001738048-26-000088",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/949858/000173804826000088/0001738048-26-000088-index.htm",
-   "updated": "2026-11-16T17:37:30-05:00",
-   "filers": [
-    "Venrock Healthcare Capital Partners III, L.P."
-   ],
-   "filer_ciks": [
-    "0001738048"
-   ],
-   "issuer": "ACHIEVE LIFE SCIENCES, INC.",
-   "issuer_cik": "0000949858",
-   "ticker": "QUIT",
-   "group": "13G",
-   "cap": 624801083.5004282,
-   "cap_src": "yahoo",
-   "pct": 5.2,
-   "event_date": "09/30/2026"
-  },
-  "0001213900-26-120884": {
-   "acc": "0001213900-26-120884",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1515964/000121390026120884/0001213900-26-120884-index.htm",
-   "updated": "2026-11-16T17:35:53-05:00",
-   "filers": [
-    "Sprott Eric"
-   ],
-   "filer_ciks": [
-    "0001491714"
-   ],
-   "issuer": "Goldgroup Mining Inc.",
-   "issuer_cik": "0001515964",
-   "ticker": "GORO",
-   "group": "13G",
-   "cap": 549337571.25,
-   "cap_src": "yahoo",
-   "pct": 9.45,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128597": {
-   "acc": "0001104659-26-128597",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1671927/000110465926128597/0001104659-26-128597-index.htm",
-   "updated": "2026-11-16T17:35:28-05:00",
-   "filers": [
-    "Bellevue Group AG"
-   ],
-   "filer_ciks": [
-    "0001674546"
-   ],
-   "issuer": "Immunocore Holdings plc",
-   "issuer_cik": "0001671927",
-   "ticker": "IMCR",
-   "group": "13G",
-   "cap": 1492558095.5072632,
-   "cap_src": "yahoo",
-   "pct": 4.4,
-   "event_date": "09/30/2026"
-  },
-  "0001983408-26-000021": {
-   "acc": "0001983408-26-000021",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1355848/000198340826000021/0001983408-26-000021-index.htm",
-   "updated": "2026-11-16T17:35:18-05:00",
-   "filers": [
-    "Clear Street Derivatives LLC"
-   ],
-   "filer_ciks": [
-    "0001983408"
-   ],
-   "issuer": "Kartoon Studios, Inc.",
-   "issuer_cik": "0001355848",
-   "ticker": "TOON",
-   "group": "13G",
-   "cap": 30106786.656863242,
-   "cap_src": "yahoo",
-   "pct": 5.71,
-   "event_date": "09/30/2026"
-  },
-  "0001881567-26-000020": {
-   "acc": "0001881567-26-000020",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/2041047/000188156726000020/0001881567-26-000020-index.htm",
-   "updated": "2026-11-16T17:33:49-05:00",
-   "filers": [
-    "Clear Street Group Inc."
-   ],
-   "filer_ciks": [
-    "0001881567"
-   ],
-   "issuer": "COLLECTIVE ACQUISITION CORP.",
-   "issuer_cik": "0002041047",
-   "ticker": "CCAQ",
-   "group": "13G",
-   "cap": 78116713.41124153,
-   "cap_src": "yahoo",
-   "pct": 5.05,
-   "event_date": "09/30/2026"
-  },
-  "0000929638-26-004365": {
-   "acc": "0000929638-26-004365",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1401914/000092963826004365/0000929638-26-004365-index.htm",
-   "updated": "2026-11-16T17:32:44-05:00",
-   "filers": [
-    "Lind Global Fund III LP"
-   ],
-   "filer_ciks": [
-    "0002071860"
-   ],
-   "issuer": "Dare Bioscience, Inc.",
-   "issuer_cik": "0001401914",
-   "ticker": "DARE",
-   "group": "13G",
-   "cap": 11486744.303178906,
-   "cap_src": "yahoo",
-   "pct": 4.99,
-   "event_date": "09/30/2026"
-  },
-  "0000929638-26-004363": {
-   "acc": "0000929638-26-004363",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1506492/000092963826004363/0000929638-26-004363-index.htm",
-   "updated": "2026-11-16T17:31:16-05:00",
-   "filers": [
-    "Lind Global Fund III LP"
-   ],
-   "filer_ciks": [
-    "0002071860"
-   ],
-   "issuer": "Nuwellis, Inc.",
-   "issuer_cik": "0001506492",
-   "ticker": "NUWE",
-   "group": "13G",
-   "cap": 2038417.56,
-   "cap_src": "yahoo",
-   "pct": 5.29,
-   "event_date": "09/30/2026"
-  },
-  "0001881567-26-000019": {
-   "acc": "0001881567-26-000019",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/2094712/000188156726000019/0001881567-26-000019-index.htm",
-   "updated": "2026-11-16T17:31:11-05:00",
-   "filers": [
-    "Clear Street Group Inc."
-   ],
-   "filer_ciks": [
-    "0001881567"
-   ],
-   "issuer": "ARC Group Securities Acquisition I",
-   "issuer_cik": "0002094712",
-   "ticker": "FJDI",
-   "group": "13G",
-   "cap": 160564155.5738449,
-   "cap_src": "yahoo",
-   "pct": 5.16,
-   "event_date": "09/30/2026"
-  },
-  "0001831942-26-000055": {
-   "acc": "0001831942-26-000055",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2137777/000183194226000055/0001831942-26-000055-index.htm",
-   "updated": "2026-11-16T17:30:54-05:00",
-   "filers": [
-    "Commodore Capital LP"
-   ],
-   "filer_ciks": [
-    "0001831942"
-   ],
-   "issuer": "Research Alliance Corp IV",
-   "issuer_cik": "0002137777",
-   "ticker": "RACD",
-   "group": "13G",
-   "cap": 94260757.31626797,
-   "cap_src": "yahoo",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128591": {
-   "acc": "0001104659-26-128591",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1798749/000110465926128591/0001104659-26-128591-index.htm",
-   "updated": "2026-11-16T17:30:43-05:00",
-   "filers": [
-    "Bellevue Group AG"
-   ],
-   "filer_ciks": [
-    "0001674546"
-   ],
-   "issuer": "Jade Biosciences, Inc.",
-   "issuer_cik": "0001798749",
-   "ticker": "JBIO",
-   "group": "13G",
-   "cap": 1027097775.7895222,
-   "cap_src": "yahoo",
-   "pct": 6.8,
-   "event_date": "09/30/2026"
-  },
-  "0001346824-26-000297": {
-   "acc": "0001346824-26-000297",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1766140/000134682426000297/0001346824-26-000297-index.htm",
-   "updated": "2026-11-16T17:30:38-05:00",
-   "filers": [
-    "RA CAPITAL MANAGEMENT, L.P."
-   ],
-   "filer_ciks": [
-    "0001346824"
-   ],
-   "issuer": "Unicycive Therapeutics, Inc.",
-   "issuer_cik": "0001766140",
-   "ticker": "UNCY",
-   "group": "13G",
-   "cap": 103064452.22824216,
-   "cap_src": "yahoo",
-   "pct": 9.9,
-   "event_date": "09/30/2026"
-  },
-  "0000929638-26-004361": {
-   "acc": "0000929638-26-004361",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1951067/000092963826004361/0000929638-26-004361-index.htm",
-   "updated": "2026-11-16T17:29:53-05:00",
-   "filers": [
-    "Lind Global Fund III LP"
-   ],
-   "filer_ciks": [
-    "0002071860"
-   ],
-   "issuer": "C3is Inc.",
-   "issuer_cik": "0001951067",
-   "ticker": "CISS",
-   "group": "13G",
-   "cap": 1474199.9959945679,
-   "cap_src": "yahoo",
-   "pct": 2.58,
-   "event_date": "09/30/2026"
-  },
-  "0000905148-26-004978": {
-   "acc": "0000905148-26-004978",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1566044/000090514826004978/0000905148-26-004978-index.htm",
-   "updated": "2026-11-16T17:29:38-05:00",
-   "filers": [
-    "venBio Global Strategic Fund V, L.P."
-   ],
-   "filer_ciks": [
-    "0002029777"
-   ],
-   "issuer": "Yarrow Bioscience, Inc.",
-   "issuer_cik": "0001566044",
-   "ticker": "YARW",
-   "group": "13G",
-   "cap": 174689374.22566795,
-   "cap_src": "yahoo",
-   "pct": 9.99,
-   "event_date": "09/30/2026"
-  },
-  "0000935836-26-000624": {
-   "acc": "0000935836-26-000624",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1453593/000093583626000624/0000935836-26-000624-index.htm",
-   "updated": "2026-11-16T17:29:38-05:00",
-   "filers": [
-    "LYTTON LAURENCE W"
-   ],
-   "filer_ciks": [
-    "0001105806"
-   ],
-   "issuer": "Xtant Medical Holdings, Inc.",
-   "issuer_cik": "0001453593",
-   "ticker": "XTNT",
-   "group": "13G",
-   "cap": 29460470.680200458,
-   "cap_src": "yahoo",
-   "pct": 6.5,
-   "event_date": "09/30/2026"
-  },
-  "0001881567-26-000018": {
-   "acc": "0001881567-26-000018",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1355848/000188156726000018/0001881567-26-000018-index.htm",
-   "updated": "2026-11-16T17:28:44-05:00",
-   "filers": [
-    "Clear Street Group Inc."
-   ],
-   "filer_ciks": [
-    "0001881567"
-   ],
-   "issuer": "Kartoon Studios, Inc.",
-   "issuer_cik": "0001355848",
-   "ticker": "TOON",
-   "group": "13G",
-   "cap": 30106786.656863242,
-   "cap_src": "yahoo",
-   "pct": 5.71,
-   "event_date": "09/30/2026"
-  },
-  "0001213900-26-120873": {
-   "acc": "0001213900-26-120873",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/2125567/000121390026120873/0001213900-26-120873-index.htm",
-   "updated": "2026-11-16T17:28:28-05:00",
-   "filers": [
-    "Samos Energy Acquisition Sponsor, LP"
-   ],
-   "filer_ciks": [
-    "0002125541"
-   ],
-   "issuer": "Samos Energy Acquisition Corp",
-   "issuer_cik": "0002125567",
-   "ticker": "SAMO",
-   "group": "13G",
-   "cap": 281462500.0,
-   "cap_src": "yahoo",
-   "pct": 20.0,
-   "event_date": "09/30/2026"
-  },
-  "0001346824-26-000295": {
-   "acc": "0001346824-26-000295",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1806310/000134682426000295/0001346824-26-000295-index.htm",
-   "updated": "2026-11-16T17:27:17-05:00",
-   "filers": [
-    "RA CAPITAL MANAGEMENT, L.P."
-   ],
-   "filer_ciks": [
-    "0001346824"
-   ],
-   "issuer": "Taysha Gene Therapies, Inc.",
-   "issuer_cik": "0001806310",
-   "ticker": "TSHA",
-   "group": "13G",
-   "cap": 1386421771.26369,
-   "cap_src": "yahoo",
-   "pct": 9.9,
-   "event_date": "09/30/2026"
-  },
-  "0000935836-26-000622": {
-   "acc": "0000935836-26-000622",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1269026/000093583626000622/0000935836-26-000622-index.htm",
-   "updated": "2026-11-16T17:26:27-05:00",
-   "filers": [
-    "LYTTON LAURENCE W"
-   ],
-   "filer_ciks": [
-    "0001105806"
-   ],
-   "issuer": "Sintx Technologies, Inc.",
-   "issuer_cik": "0001269026",
-   "ticker": "SINT",
-   "group": "13G",
-   "cap": 10128043.192283511,
-   "cap_src": "yahoo",
-   "pct": 7.4,
-   "event_date": "09/30/2026"
-  },
-  "0000905148-26-004977": {
-   "acc": "0000905148-26-004977",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/2058707/000090514826004977/0000905148-26-004977-index.htm",
-   "updated": "2026-11-16T17:26:16-05:00",
-   "filers": [
-    "venBio Global Strategic Fund IV, L.P."
-   ],
-   "filer_ciks": [
-    "0001862109"
-   ],
-   "issuer": "Attovia Therapeutics, Inc.",
-   "issuer_cik": "0002058707",
-   "ticker": "ATTO",
-   "group": "13G",
-   "cap": 673345634.3544617,
-   "cap_src": "yahoo",
-   "pct": 9.2,
-   "event_date": "09/30/2026"
-  },
-  "0001881567-26-000017": {
-   "acc": "0001881567-26-000017",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/2000410/000188156726000017/0001881567-26-000017-index.htm",
-   "updated": "2026-11-16T17:25:29-05:00",
-   "filers": [
-    "Clear Street Group Inc."
-   ],
-   "filer_ciks": [
-    "0001881567"
-   ],
-   "issuer": "Eureka Acquisition Corp",
-   "issuer_cik": "0002000410",
-   "ticker": "EURK",
-   "group": "13G",
-   "cap": 25070441.964009285,
-   "cap_src": "yahoo",
-   "pct": 7.79,
-   "event_date": "09/30/2026"
-  },
-  "0000935836-26-000620": {
-   "acc": "0000935836-26-000620",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1507957/000093583626000620/0000935836-26-000620-index.htm",
-   "updated": "2026-11-16T17:24:33-05:00",
-   "filers": [
-    "LYTTON LAURENCE W"
-   ],
-   "filer_ciks": [
-    "0001105806"
-   ],
-   "issuer": "Ideal Power Inc.",
-   "issuer_cik": "0001507957",
-   "ticker": "IPWR",
-   "group": "13G",
-   "cap": 37799705.71633458,
-   "cap_src": "yahoo",
-   "pct": 2.0,
-   "event_date": "09/30/2026"
-  },
-  "0001881567-26-000016": {
-   "acc": "0001881567-26-000016",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/2013807/000188156726000016/0001881567-26-000016-index.htm",
-   "updated": "2026-11-16T17:23:58-05:00",
-   "filers": [
-    "Clear Street Group Inc."
-   ],
-   "filer_ciks": [
-    "0001881567"
-   ],
-   "issuer": "Foxx Development Holdings Inc.",
-   "issuer_cik": "0002013807",
-   "ticker": "FOXX",
-   "group": "13G",
-   "cap": 9621166.013106823,
-   "cap_src": "yahoo",
-   "pct": 9.42,
-   "event_date": "09/30/2026"
-  },
-  "0001346824-26-000293": {
-   "acc": "0001346824-26-000293",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1661998/000134682426000293/0001346824-26-000293-index.htm",
-   "updated": "2026-11-16T17:23:25-05:00",
-   "filers": [
-    "RA CAPITAL MANAGEMENT, L.P."
-   ],
-   "filer_ciks": [
-    "0001346824"
-   ],
-   "issuer": "Q32 Bio Inc.",
-   "issuer_cik": "0001661998",
-   "ticker": "QTTB",
-   "group": "13G",
-   "cap": 248068980.6384945,
-   "cap_src": "yahoo",
-   "pct": 9.9,
-   "event_date": "09/30/2026"
-  },
-  "0000935836-26-000618": {
-   "acc": "0000935836-26-000618",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1178697/000093583626000618/0000935836-26-000618-index.htm",
-   "updated": "2026-11-16T17:23:08-05:00",
-   "filers": [
-    "LYTTON LAURENCE W"
-   ],
-   "filer_ciks": [
-    "0001105806"
-   ],
-   "issuer": "DNA X, Inc.",
-   "issuer_cik": "0001178697",
-   "ticker": "SONM",
-   "group": "13G",
-   "cap": 3130241.7842781544,
-   "cap_src": "yahoo",
-   "pct": 4.1,
-   "event_date": "09/30/2026"
-  },
-  "0001050442-26-000042": {
-   "acc": "0001050442-26-000042",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1617553/000105044226000042/0001050442-26-000042-index.htm",
-   "updated": "2026-11-16T17:22:01-05:00",
-   "filers": [
-    "DISCIPLINED GROWTH INVESTORS INC /MN"
-   ],
-   "filer_ciks": [
-    "0001050442"
-   ],
-   "issuer": "ZIPRECRUITER, INC.",
-   "issuer_cik": "0001617553",
-   "ticker": "ZIP",
-   "group": "13G",
-   "cap": 498999922.7040386,
-   "cap_src": "yahoo",
-   "pct": 5.9,
-   "event_date": "09/30/2026"
-  },
-  "0001881567-26-000015": {
-   "acc": "0001881567-26-000015",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/2109823/000188156726000015/0001881567-26-000015-index.htm",
-   "updated": "2026-11-16T17:21:57-05:00",
-   "filers": [
-    "Clear Street Group Inc."
-   ],
-   "filer_ciks": [
-    "0001881567"
-   ],
-   "issuer": "Leader's Advantage Acquisition Corp.",
-   "issuer_cik": "0002109823",
-   "ticker": "LEDR",
-   "group": "13G",
-   "cap": 186400352.8904915,
-   "cap_src": "yahoo",
-   "pct": 12.02,
-   "event_date": "09/30/2026"
-  },
-  "0000935836-26-000616": {
-   "acc": "0000935836-26-000616",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1009759/000093583626000616/0000935836-26-000616-index.htm",
-   "updated": "2026-11-16T17:21:47-05:00",
-   "filers": [
-    "LYTTON LAURENCE W"
-   ],
-   "filer_ciks": [
-    "0001105806"
-   ],
-   "issuer": "Capstone Energy Plus, Inc.",
-   "issuer_cik": "0001009759",
-   "ticker": "CEPL",
-   "group": "13G",
-   "cap": 86644588.44022274,
-   "cap_src": "yahoo",
-   "pct": 3.5,
-   "event_date": "09/30/2026"
-  },
-  "0000935836-26-000614": {
-   "acc": "0000935836-26-000614",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1200375/000093583626000614/0000935836-26-000614-index.htm",
-   "updated": "2026-11-16T17:20:27-05:00",
-   "filers": [
-    "LYTTON LAURENCE W"
-   ],
-   "filer_ciks": [
-    "0001105806"
-   ],
-   "issuer": "CODEXIS, INC.",
-   "issuer_cik": "0001200375",
-   "ticker": "CDXS",
-   "group": "13G",
-   "cap": 104917473.44649999,
-   "cap_src": "yahoo",
-   "pct": 4.8,
-   "event_date": "09/30/2026"
-  },
-  "0002100986-26-000007": {
-   "acc": "0002100986-26-000007",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1889123/000210098626000007/0002100986-26-000007-index.htm",
-   "updated": "2026-11-16T17:19:30-05:00",
-   "filers": [
-    "SZOP Opportunities Management LLC"
-   ],
-   "filer_ciks": [
-    "0002100986"
-   ],
-   "issuer": "Fold Holdings, Inc.",
-   "issuer_cik": "0001889123",
-   "ticker": "FLD",
-   "group": "13G",
-   "cap": 16188362.638872087,
-   "cap_src": "yahoo",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0001881567-26-000014": {
-   "acc": "0001881567-26-000014",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1877557/000188156726000014/0001881567-26-000014-index.htm",
-   "updated": "2026-11-16T17:19:18-05:00",
-   "filers": [
-    "Clear Street Group Inc."
-   ],
-   "filer_ciks": [
-    "0001881567"
-   ],
-   "issuer": "Integrated Wellness Acquisition Corp",
-   "issuer_cik": "0001877557",
-   "ticker": null,
-   "group": "13G",
-   "cap": 13727870.0,
-   "cap_src": "float",
-   "pct": 13.72,
-   "event_date": "09/30/2026"
-  },
-  "0001346824-26-000291": {
-   "acc": "0001346824-26-000291",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1357459/000134682426000291/0001346824-26-000291-index.htm",
-   "updated": "2026-11-16T17:19:15-05:00",
-   "filers": [
-    "RA CAPITAL MANAGEMENT, L.P."
-   ],
-   "filer_ciks": [
-    "0001346824"
-   ],
-   "issuer": "PALISADE BIO, INC.",
-   "issuer_cik": "0001357459",
-   "ticker": "PALI",
-   "group": "13G",
-   "cap": 184862149.46509838,
-   "cap_src": "yahoo",
-   "pct": 9.9,
-   "event_date": "09/30/2026"
-  },
-  "0001326389-26-000121": {
-   "acc": "0001326389-26-000121",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1877557/000132638926000121/0001326389-26-000121-index.htm",
-   "updated": "2026-11-16T17:18:52-05:00",
-   "filers": [
-    "Polar Asset Management Partners Inc."
-   ],
-   "filer_ciks": [
-    "0001326389"
-   ],
-   "issuer": "Integrated Wellness Acquisition Corp",
-   "issuer_cik": "0001877557",
-   "ticker": null,
-   "group": "13G",
-   "cap": 13727870.0,
-   "cap_src": "float",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0001326389-26-000120": {
-   "acc": "0001326389-26-000120",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2032950/000132638926000120/0001326389-26-000120-index.htm",
-   "updated": "2026-11-16T17:18:32-05:00",
-   "filers": [
-    "Polar Asset Management Partners Inc."
-   ],
-   "filer_ciks": [
-    "0001326389"
-   ],
-   "issuer": "Horizon Space Acquisition II Corp.",
-   "issuer_cik": "0002032950",
-   "ticker": null,
-   "group": "13G",
-   "cap": 0.0,
-   "cap_src": "float",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0001881567-26-000013": {
-   "acc": "0001881567-26-000013",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1851959/000188156726000013/0001881567-26-000013-index.htm",
-   "updated": "2026-11-16T17:17:44-05:00",
-   "filers": [
-    "Clear Street Group Inc."
-   ],
-   "filer_ciks": [
-    "0001881567"
-   ],
-   "issuer": "Concord Acquisition Corp II",
-   "issuer_cik": "0001851959",
-   "ticker": "CNDA",
-   "group": "13G",
-   "cap": 24538458.0,
-   "cap_src": "yahoo",
-   "pct": 22.91,
-   "event_date": "09/30/2026"
-  },
-  "0001008700-26-000003": {
-   "acc": "0001008700-26-000003",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1771706/000100870026000003/0001008700-26-000003-index.htm",
-   "updated": "2026-11-16T17:17:36-05:00",
-   "filers": [
-    "CLARK JAMES H"
-   ],
-   "filer_ciks": [
-    "0001008700"
-   ],
-   "issuer": "Vireo Growth Inc.",
-   "issuer_cik": "0001771706",
-   "ticker": "VREOF",
-   "group": "13G",
-   "cap": 367742929.3197489,
-   "cap_src": "yahoo",
-   "pct": 5.0,
-   "event_date": "04/02/2026"
-  },
-  "0001346824-26-000289": {
-   "acc": "0001346824-26-000289",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1636651/000134682426000289/0001346824-26-000289-index.htm",
-   "updated": "2026-11-16T17:17:34-05:00",
-   "filers": [
-    "RA CAPITAL MANAGEMENT, L.P."
-   ],
-   "filer_ciks": [
-    "0001346824"
-   ],
-   "issuer": "Ovid Therapeutics Inc.",
-   "issuer_cik": "0001636651",
-   "ticker": "OVID",
-   "group": "13G",
-   "cap": 452956611.5988779,
-   "cap_src": "yahoo",
-   "pct": 7.8,
-   "event_date": "09/30/2026"
-  },
-  "0001050442-26-000040": {
-   "acc": "0001050442-26-000040",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1576942/000105044226000040/0001050442-26-000040-index.htm",
-   "updated": "2026-11-16T17:13:41-05:00",
-   "filers": [
-    "DISCIPLINED GROWTH INVESTORS INC /MN"
-   ],
-   "filer_ciks": [
-    "0001050442"
-   ],
-   "issuer": "Stitch Fix, Inc.",
-   "issuer_cik": "0001576942",
-   "ticker": "SFIX",
-   "group": "13G",
-   "cap": 356606819.58,
-   "cap_src": "yahoo",
-   "pct": 17.6,
-   "event_date": "09/30/2026"
-  },
-  "0001326389-26-000119": {
-   "acc": "0001326389-26-000119",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2016221/000132638926000119/0001326389-26-000119-index.htm",
-   "updated": "2026-11-16T17:13:36-05:00",
-   "filers": [
-    "Polar Asset Management Partners Inc."
-   ],
-   "filer_ciks": [
-    "0001326389"
-   ],
-   "issuer": "Melar Acquisition Corp. I/Cayman",
-   "issuer_cik": "0002016221",
-   "ticker": "MACI",
-   "group": "13G",
-   "cap": 95646365.26960373,
-   "cap_src": "yahoo",
-   "pct": 7.9,
-   "event_date": "09/30/2026"
-  },
-  "0001326389-26-000118": {
-   "acc": "0001326389-26-000118",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/2083125/000132638926000118/0001326389-26-000118-index.htm",
-   "updated": "2026-11-16T17:13:09-05:00",
-   "filers": [
-    "Polar Asset Management Partners Inc."
-   ],
-   "filer_ciks": [
-    "0001326389"
-   ],
-   "issuer": "PRESIDIO PRODUCTION Co",
-   "issuer_cik": "0002083125",
-   "ticker": "FTW",
-   "group": "13G",
-   "cap": 307202449.68875885,
-   "cap_src": "yahoo",
-   "pct": 9.0,
-   "event_date": "09/30/2026"
-  },
-  "0001346824-26-000285": {
-   "acc": "0001346824-26-000285",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1503802/000134682426000285/0001346824-26-000285-index.htm",
-   "updated": "2026-11-16T17:13:07-05:00",
-   "filers": [
-    "RA CAPITAL MANAGEMENT, L.P."
-   ],
-   "filer_ciks": [
-    "0001346824"
-   ],
-   "issuer": "Karyopharm Therapeutics Inc.",
-   "issuer_cik": "0001503802",
-   "ticker": "KPTIQ",
-   "group": "13G",
-   "cap": 37000000.0,
-   "cap_src": "float",
-   "pct": 9.9,
-   "event_date": "09/30/2026"
-  },
-  "0001699737-26-000026": {
-   "acc": "0001699737-26-000026",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1404644/000169973726000026/0001699737-26-000026-index.htm",
-   "updated": "2026-11-16T17:12:52-05:00",
-   "filers": [
-    "Samsara BioCapital, L.P."
-   ],
-   "filer_ciks": [
-    "0001699737"
-   ],
-   "issuer": "Neurogene Inc.",
-   "issuer_cik": "0001404644",
-   "ticker": "NGNE",
-   "group": "13G",
-   "cap": 482331070.70646286,
-   "cap_src": "yahoo",
-   "pct": 9.7,
-   "event_date": "09/30/2026"
-  },
-  "0000935836-26-000612": {
-   "acc": "0000935836-26-000612",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1840233/000093583626000612/0000935836-26-000612-index.htm",
-   "updated": "2026-11-16T17:12:19-05:00",
-   "filers": [
-    "Logos Global Management LP"
-   ],
-   "filer_ciks": [
-    "0001792126"
-   ],
-   "issuer": "Xilio Therapeutics, Inc.",
-   "issuer_cik": "0001840233",
-   "ticker": "XLO",
-   "group": "13G",
-   "cap": 54392660.05265236,
-   "cap_src": "yahoo",
-   "pct": 9.99,
-   "event_date": "06/05/2025"
-  },
-  "0001813784-26-000008": {
-   "acc": "0001813784-26-000008",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1497645/000181378426000008/0001813784-26-000008-index.htm",
-   "updated": "2026-11-16T17:11:56-05:00",
-   "filers": [
-    "H/2 CREDIT MANAGER LP"
-   ],
-   "filer_ciks": [
-    "0001813784"
-   ],
-   "issuer": "Summit Hotel Properties, Inc.",
-   "issuer_cik": "0001497645",
-   "ticker": "INN",
-   "group": "13G",
-   "cap": 790558054.4515152,
-   "cap_src": "yahoo",
-   "pct": 5.7,
-   "event_date": "09/30/2026"
-  },
-  "0001999371-26-025545": {
-   "acc": "0001999371-26-025545",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/2113060/000199937126025545/0001999371-26-025545-index.htm",
-   "updated": "2026-11-16T17:11:33-05:00",
-   "filers": [
-    "Finnish Industry Investment Ltd"
-   ],
-   "filer_ciks": [
-    "0002165305"
-   ],
-   "issuer": "IQM Quantum Computers Oyj",
-   "issuer_cik": "0002113060",
-   "ticker": "IQMX",
-   "group": "13G",
-   "cap": 1216565734.017414,
-   "cap_src": "yahoo",
-   "pct": 12.6,
-   "event_date": "09/30/2026"
-  },
-  "0001346824-26-000283": {
-   "acc": "0001346824-26-000283",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1798749/000134682426000283/0001346824-26-000283-index.htm",
-   "updated": "2026-11-16T17:11:21-05:00",
-   "filers": [
-    "RA CAPITAL MANAGEMENT, L.P."
-   ],
-   "filer_ciks": [
-    "0001346824"
-   ],
-   "issuer": "Jade Biosciences, Inc.",
-   "issuer_cik": "0001798749",
-   "ticker": "JBIO",
-   "group": "13G",
-   "cap": 1027097775.7895222,
-   "cap_src": "yahoo",
-   "pct": 2.9,
-   "event_date": "09/30/2026"
-  },
-  "0001831942-26-000053": {
-   "acc": "0001831942-26-000053",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1691082/000183194226000053/0001831942-26-000053-index.htm",
-   "updated": "2026-11-16T17:10:01-05:00",
-   "filers": [
-    "Commodore Capital LP"
-   ],
-   "filer_ciks": [
-    "0001831942"
-   ],
-   "issuer": "LB PHARMACEUTICALS INC",
-   "issuer_cik": "0001691082",
-   "ticker": "LBRX",
-   "group": "13G",
-   "cap": 1391287143.920288,
-   "cap_src": "yahoo",
-   "pct": 5.8,
-   "event_date": "09/30/2026"
-  },
-  "0001507683-26-000034": {
-   "acc": "0001507683-26-000034",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/783412/000150768326000034/0001507683-26-000034-index.htm",
-   "updated": "2026-11-16T17:10:01-05:00",
-   "filers": [
-    "RWWM, Inc."
-   ],
-   "filer_ciks": [
-    "0001507683"
-   ],
-   "issuer": "DAILY JOURNAL CORP",
-   "issuer_cik": "0000783412",
-   "ticker": "DJCO",
-   "group": "13G",
-   "cap": 878651126.4414062,
-   "cap_src": "yahoo",
-   "pct": 25.2,
-   "event_date": "09/30/2026"
-  },
-  "0001346824-26-000281": {
-   "acc": "0001346824-26-000281",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1855129/000134682426000281/0001346824-26-000281-index.htm",
-   "updated": "2026-11-16T17:09:15-05:00",
-   "filers": [
-    "RA CAPITAL MANAGEMENT, L.P."
-   ],
-   "filer_ciks": [
-    "0001346824"
-   ],
-   "issuer": "GH Research PLC",
-   "issuer_cik": "0001855129",
-   "ticker": "GHRS",
-   "group": "13G",
-   "cap": 1287042881.25,
-   "cap_src": "yahoo",
-   "pct": 5.3,
-   "event_date": "09/30/2026"
-  },
-  "0001507683-26-000032": {
-   "acc": "0001507683-26-000032",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/106640/000150768326000032/0001507683-26-000032-index.htm",
-   "updated": "2026-11-16T17:09:01-05:00",
-   "filers": [
-    "RWWM, Inc."
-   ],
-   "filer_ciks": [
-    "0001507683"
-   ],
-   "issuer": "WHIRLPOOL CORP /DE/",
-   "issuer_cik": "0000106640",
-   "ticker": "WHR",
-   "group": "13G",
-   "cap": 1914910336.2615566,
-   "cap_src": "yahoo",
-   "pct": 8.0,
-   "event_date": "09/30/2026"
-  },
-  "0001326389-26-000116": {
-   "acc": "0001326389-26-000116",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/2102155/000132638926000116/0001326389-26-000116-index.htm",
-   "updated": "2026-11-16T17:08:26-05:00",
-   "filers": [
-    "Polar Asset Management Partners Inc."
-   ],
-   "filer_ciks": [
-    "0001326389"
-   ],
-   "issuer": "Quantum Leap Acquisition Corp",
-   "issuer_cik": "0002102155",
-   "ticker": "QLEP",
-   "group": "13G",
-   "cap": 302493159.57450867,
-   "cap_src": "yahoo",
-   "pct": 8.5,
-   "event_date": "09/30/2026"
-  },
-  "0001947975-26-000027": {
-   "acc": "0001947975-26-000027",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2034400/000194797526000027/0001947975-26-000027-index.htm",
-   "updated": "2026-11-16T17:07:59-05:00",
-   "filers": [
-    "ATW Partners Opportunities Management, LLC"
-   ],
-   "filer_ciks": [
-    "0001947975"
-   ],
-   "issuer": "Black Titan Corp",
-   "issuer_cik": "0002034400",
-   "ticker": "BTTC",
-   "group": "13G",
-   "cap": 4304128.101151109,
-   "cap_src": "yahoo",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463818": {
-   "acc": "0001193125-26-463818",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1566044/000119312526463818/0001193125-26-463818-index.htm",
-   "updated": "2026-11-16T17:07:16-05:00",
-   "filers": [
-    "PERCEPTIVE ADVISORS LLC"
-   ],
-   "filer_ciks": [
-    "0001224962"
-   ],
-   "issuer": "Yarrow Bioscience, Inc.",
-   "issuer_cik": "0001566044",
-   "ticker": "YARW",
-   "group": "13G",
-   "cap": 174689374.22566795,
-   "cap_src": "yahoo",
-   "pct": 9.99,
-   "event_date": "09/30/2026"
-  },
-  "0001050442-26-000039": {
-   "acc": "0001050442-26-000039",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1443669/000105044226000039/0001050442-26-000039-index.htm",
-   "updated": "2026-11-16T17:07:04-05:00",
-   "filers": [
-    "DISCIPLINED GROWTH INVESTORS INC /MN"
-   ],
-   "filer_ciks": [
-    "0001050442"
-   ],
-   "issuer": "Proto Labs Inc",
-   "issuer_cik": "0001443669",
-   "ticker": "PRLB",
-   "group": "13G",
-   "cap": 1555252692.6755905,
-   "cap_src": "yahoo",
-   "pct": 9.8,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463816": {
-   "acc": "0001193125-26-463816",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1382101/000119312526463816/0001193125-26-463816-index.htm",
-   "updated": "2026-11-16T17:07:03-05:00",
-   "filers": [
-    "PERCEPTIVE ADVISORS LLC"
-   ],
-   "filer_ciks": [
-    "0001224962"
-   ],
-   "issuer": "SUTRO BIOPHARMA, INC.",
-   "issuer_cik": "0001382101",
-   "ticker": "STRO",
-   "group": "13G",
-   "cap": 154725145.45365143,
-   "cap_src": "yahoo",
-   "pct": 5.8,
-   "event_date": "09/30/2026"
-  },
-  "0001326389-26-000115": {
-   "acc": "0001326389-26-000115",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/2102771/000132638926000115/0001326389-26-000115-index.htm",
-   "updated": "2026-11-16T17:06:55-05:00",
-   "filers": [
-    "Polar Asset Management Partners Inc."
-   ],
-   "filer_ciks": [
-    "0001326389"
-   ],
-   "issuer": "Keystone Acquisition Corp.",
-   "issuer_cik": "0002102771",
-   "ticker": "KEYY",
-   "group": "13G",
-   "cap": 381416656.038497,
-   "cap_src": "yahoo",
-   "pct": 7.5,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463815": {
-   "acc": "0001193125-26-463815",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2137777/000119312526463815/0001193125-26-463815-index.htm",
-   "updated": "2026-11-16T17:06:50-05:00",
-   "filers": [
-    "PERCEPTIVE ADVISORS LLC"
-   ],
-   "filer_ciks": [
-    "0001224962"
-   ],
-   "issuer": "Research Alliance Corp IV",
-   "issuer_cik": "0002137777",
-   "ticker": "RACD",
-   "group": "13G",
-   "cap": 94260757.31626797,
-   "cap_src": "yahoo",
-   "pct": 9.0,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463814": {
-   "acc": "0001193125-26-463814",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526463814/0001193125-26-463814-index.htm",
-   "updated": "2026-11-16T17:06:29-05:00",
-   "filers": [
-    "PERCEPTIVE ADVISORS LLC"
-   ],
-   "filer_ciks": [
-    "0001224962"
-   ],
-   "issuer": "Research Alliance Corp III",
-   "issuer_cik": "0002118032",
-   "ticker": "RACC",
-   "group": "13G",
-   "cap": 92077112.43875599,
-   "cap_src": "yahoo",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463813": {
-   "acc": "0001193125-26-463813",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1814114/000119312526463813/0001193125-26-463813-index.htm",
-   "updated": "2026-11-16T17:06:21-05:00",
-   "filers": [
-    "PERCEPTIVE ADVISORS LLC"
-   ],
-   "filer_ciks": [
-    "0001224962"
-   ],
-   "issuer": "Orchestra BioMed Holdings, Inc.",
-   "issuer_cik": "0001814114",
-   "ticker": "OBIO",
-   "group": "13G",
-   "cap": 560379284.8329325,
-   "cap_src": "yahoo",
-   "pct": 8.15,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463812": {
-   "acc": "0001193125-26-463812",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1549595/000119312526463812/0001193125-26-463812-index.htm",
-   "updated": "2026-11-16T17:06:07-05:00",
-   "filers": [
-    "PERCEPTIVE ADVISORS LLC"
-   ],
-   "filer_ciks": [
-    "0001224962"
-   ],
-   "issuer": "Nurix Therapeutics, Inc.",
-   "issuer_cik": "0001549595",
-   "ticker": "NRIX",
-   "group": "13G",
-   "cap": 1609249710.209404,
-   "cap_src": "yahoo",
-   "pct": 4.9,
-   "event_date": "09/30/2026"
-  },
-  "0001326389-26-000114": {
-   "acc": "0001326389-26-000114",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/2111838/000132638926000114/0001326389-26-000114-index.htm",
-   "updated": "2026-11-16T17:05:56-05:00",
-   "filers": [
-    "Polar Asset Management Partners Inc."
-   ],
-   "filer_ciks": [
-    "0001326389"
-   ],
-   "issuer": "Haymaker Acquisition Corp V",
-   "issuer_cik": "0002111838",
-   "ticker": "HYAC",
-   "group": "13G",
-   "cap": 307812511.92092896,
-   "cap_src": "yahoo",
-   "pct": 7.7,
-   "event_date": "09/30/2026"
-  },
-  "0001346824-26-000279": {
-   "acc": "0001346824-26-000279",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1746466/000134682426000279/0001346824-26-000279-index.htm",
-   "updated": "2026-11-16T17:05:56-05:00",
-   "filers": [
-    "RA CAPITAL MANAGEMENT, L.P."
-   ],
-   "filer_ciks": [
-    "0001346824"
-   ],
-   "issuer": "Equillium, Inc.",
-   "issuer_cik": "0001746466",
-   "ticker": "EQ",
-   "group": "13G",
-   "cap": 106576866.24102521,
-   "cap_src": "yahoo",
-   "pct": 9.9,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463811": {
-   "acc": "0001193125-26-463811",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1832038/000119312526463811/0001193125-26-463811-index.htm",
-   "updated": "2026-11-16T17:05:54-05:00",
-   "filers": [
-    "PERCEPTIVE ADVISORS LLC"
-   ],
-   "filer_ciks": [
-    "0001224962"
-   ],
-   "issuer": "Invivyd, Inc.",
-   "issuer_cik": "0001832038",
-   "ticker": "IVVD",
-   "group": "13G",
-   "cap": 158580201.69365,
-   "cap_src": "yahoo",
-   "pct": 4.7,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463810": {
-   "acc": "0001193125-26-463810",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1228627/000119312526463810/0001193125-26-463810-index.htm",
-   "updated": "2026-11-16T17:05:38-05:00",
-   "filers": [
-    "PERCEPTIVE ADVISORS LLC"
-   ],
-   "filer_ciks": [
-    "0001224962"
-   ],
-   "issuer": "Opus Genetics, Inc.",
-   "issuer_cik": "0001228627",
-   "ticker": "IRD",
-   "group": "13G",
-   "cap": 390483513.7529297,
-   "cap_src": "yahoo",
-   "pct": 9.99,
-   "event_date": "09/30/2026"
-  },
-  "0001326389-26-000113": {
-   "acc": "0001326389-26-000113",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/2094712/000132638926000113/0001326389-26-000113-index.htm",
-   "updated": "2026-11-16T17:05:30-05:00",
-   "filers": [
-    "Polar Asset Management Partners Inc."
-   ],
-   "filer_ciks": [
-    "0001326389"
-   ],
-   "issuer": "ARC Group Securities Acquisition I",
-   "issuer_cik": "0002094712",
-   "ticker": "FJDI",
-   "group": "13G",
-   "cap": 160564155.5738449,
-   "cap_src": "yahoo",
-   "pct": 9.4,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463807": {
-   "acc": "0001193125-26-463807",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2017526/000119312526463807/0001193125-26-463807-index.htm",
-   "updated": "2026-11-16T17:05:14-05:00",
-   "filers": [
-    "PERCEPTIVE ADVISORS LLC"
-   ],
-   "filer_ciks": [
-    "0001224962"
-   ],
-   "issuer": "Freenome, Inc.",
-   "issuer_cik": "0002017526",
-   "ticker": "FRNM",
-   "group": "13G",
-   "cap": 1125044663.0536957,
-   "cap_src": "yahoo",
-   "pct": 11.3,
-   "event_date": "09/30/2026"
-  },
-  "0001326389-26-000112": {
-   "acc": "0001326389-26-000112",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2015947/000132638926000112/0001326389-26-000112-index.htm",
-   "updated": "2026-11-16T17:04:56-05:00",
-   "filers": [
-    "Polar Asset Management Partners Inc."
-   ],
-   "filer_ciks": [
-    "0001326389"
-   ],
-   "issuer": "SilverBox Corp IV",
-   "issuer_cik": "0002015947",
-   "ticker": "SBXDF",
-   "group": "13G",
-   "cap": 67306060.32000001,
-   "cap_src": "yahoo",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128525": {
-   "acc": "0001104659-26-128525",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1671502/000110465926128525/0001104659-26-128525-index.htm",
-   "updated": "2026-11-16T17:04:56-05:00",
-   "filers": [
-    "INTEGRATED CORE STRATEGIES (US) LLC"
-   ],
-   "filer_ciks": [
-    "0001319244"
-   ],
-   "issuer": "Quoin Pharmaceuticals Ltd.",
-   "issuer_cik": "0001671502",
-   "ticker": "QNRX",
-   "group": "13G",
-   "cap": 17102816.445103645,
-   "cap_src": "yahoo",
-   "pct": 4.99,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463806": {
-   "acc": "0001193125-26-463806",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1980845/000119312526463806/0001193125-26-463806-index.htm",
-   "updated": "2026-11-16T17:04:44-05:00",
-   "filers": [
-    "PERCEPTIVE ADVISORS LLC"
-   ],
-   "filer_ciks": [
-    "0001224962"
-   ],
-   "issuer": "enGene Therapeutics Inc.",
-   "issuer_cik": "0001980845",
-   "ticker": "ENGN",
-   "group": "13G",
-   "cap": 149446385.9582348,
-   "cap_src": "yahoo",
-   "pct": 8.9,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463804": {
-   "acc": "0001193125-26-463804",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1540159/000119312526463804/0001193125-26-463804-index.htm",
-   "updated": "2026-11-16T17:04:34-05:00",
-   "filers": [
-    "PERCEPTIVE ADVISORS LLC"
-   ],
-   "filer_ciks": [
-    "0001224962"
-   ],
-   "issuer": "Edesa Biotech, Inc.",
-   "issuer_cik": "0001540159",
-   "ticker": "EDSA",
-   "group": "13G",
-   "cap": 28103983.449151993,
-   "cap_src": "yahoo",
-   "pct": 4.2,
-   "event_date": "09/30/2026"
-  },
-  "0001947975-26-000025": {
-   "acc": "0001947975-26-000025",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/2034400/000194797526000025/0001947975-26-000025-index.htm",
-   "updated": "2026-11-16T17:04:20-05:00",
-   "filers": [
-    "ATW Partners Opportunities Management, LLC"
-   ],
-   "filer_ciks": [
-    "0001947975"
-   ],
-   "issuer": "Black Titan Corp",
-   "issuer_cik": "0002034400",
-   "ticker": "BTTC",
-   "group": "13G",
-   "cap": 4304128.101151109,
-   "cap_src": "yahoo",
-   "pct": 9.9,
-   "event_date": "05/14/2026"
-  },
-  "0001193125-26-463801": {
-   "acc": "0001193125-26-463801",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2006986/000119312526463801/0001193125-26-463801-index.htm",
-   "updated": "2026-11-16T17:04:14-05:00",
-   "filers": [
-    "PERCEPTIVE ADVISORS LLC"
-   ],
-   "filer_ciks": [
-    "0001224962"
-   ],
-   "issuer": "Adagio Medical Holdings, Inc.",
-   "issuer_cik": "0002006986",
-   "ticker": "ADGM",
-   "group": "13G",
-   "cap": 1472576.8530840874,
-   "cap_src": "yahoo",
-   "pct": 44.4,
-   "event_date": "09/30/2026"
-  },
-  "0001346824-26-000277": {
-   "acc": "0001346824-26-000277",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1662579/000134682426000277/0001346824-26-000277-index.htm",
-   "updated": "2026-11-16T17:04:11-05:00",
-   "filers": [
-    "RA CAPITAL MANAGEMENT, L.P."
-   ],
-   "filer_ciks": [
-    "0001346824"
-   ],
-   "issuer": "C4 Therapeutics, Inc.",
-   "issuer_cik": "0001662579",
-   "ticker": "CCCC",
-   "group": "13G",
-   "cap": 347991355.72341156,
-   "cap_src": "yahoo",
-   "pct": 9.9,
-   "event_date": "09/30/2026"
-  },
-  "0001326389-26-000110": {
-   "acc": "0001326389-26-000110",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2115404/000132638926000110/0001326389-26-000110-index.htm",
-   "updated": "2026-11-16T17:03:43-05:00",
-   "filers": [
-    "Polar Asset Management Partners Inc."
-   ],
-   "filer_ciks": [
-    "0001326389"
-   ],
-   "issuer": "Collective Acquisition Corp. II",
-   "issuer_cik": "0002115404",
-   "ticker": "CAII",
-   "group": "13G",
-   "cap": 340248522.48999995,
-   "cap_src": "yahoo",
-   "pct": 4.5,
-   "event_date": "09/30/2026"
-  },
-  "0001076809-26-000172": {
-   "acc": "0001076809-26-000172",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2040381/000107680926000172/0001076809-26-000172-index.htm",
-   "updated": "2026-11-16T17:03:31-05:00",
-   "filers": [
-    "GLAZER CAPITAL, LLC"
-   ],
-   "filer_ciks": [
-    "0001076809"
-   ],
-   "issuer": "Pioneer Acquisition I Corp",
-   "issuer_cik": "0002040381",
-   "ticker": "PACH",
-   "group": "13G",
-   "cap": 329532502.412796,
-   "cap_src": "yahoo",
-   "pct": 6.8,
-   "event_date": "09/30/2026"
-  },
-  "0001326389-26-000109": {
-   "acc": "0001326389-26-000109",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1016281/000132638926000109/0001326389-26-000109-index.htm",
-   "updated": "2026-11-16T17:02:57-05:00",
-   "filers": [
-    "Polar Asset Management Partners Inc."
-   ],
-   "filer_ciks": [
-    "0001326389"
-   ],
-   "issuer": "CARRIAGE SERVICES INC",
-   "issuer_cik": "0001016281",
-   "ticker": "CSV",
-   "group": "13G",
-   "cap": 452645436.0,
-   "cap_src": "yahoo",
-   "pct": 5.0,
-   "event_date": "09/30/2026"
-  },
-  "0001326389-26-000108": {
-   "acc": "0001326389-26-000108",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1847590/000132638926000108/0001326389-26-000108-index.htm",
-   "updated": "2026-11-16T17:02:15-05:00",
-   "filers": [
-    "Polar Asset Management Partners Inc."
-   ],
-   "filer_ciks": [
-    "0001326389"
-   ],
-   "issuer": "Bowman Consulting Group Ltd.",
-   "issuer_cik": "0001847590",
-   "ticker": "BWMN",
-   "group": "13G",
-   "cap": 754033466.0,
-   "cap_src": "yahoo",
-   "pct": 5.6,
-   "event_date": "09/30/2026"
-  },
-  "0001346824-26-000275": {
-   "acc": "0001346824-26-000275",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/882796/000134682426000275/0001346824-26-000275-index.htm",
-   "updated": "2026-11-16T17:02:13-05:00",
-   "filers": [
-    "RA CAPITAL MANAGEMENT, L.P."
-   ],
-   "filer_ciks": [
-    "0001346824"
-   ],
-   "issuer": "BIOCRYST PHARMACEUTICALS INC",
-   "issuer_cik": "0000882796",
-   "ticker": "BCRX",
-   "group": "13G",
-   "cap": 1916879504.974059,
-   "cap_src": "yahoo",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128513": {
-   "acc": "0001104659-26-128513",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1851491/000110465926128513/0001104659-26-128513-index.htm",
-   "updated": "2026-11-16T17:01:57-05:00",
-   "filers": [
-    "Z1967 Ltd"
-   ],
-   "filer_ciks": [
-    "0002162672"
-   ],
-   "issuer": "AMASS BRANDS",
-   "issuer_cik": "0001851491",
-   "ticker": "AMSS",
-   "group": "13G",
-   "cap": 2553117.8061656654,
-   "cap_src": "yahoo",
-   "pct": 5.2,
-   "event_date": "09/30/2026"
-  },
-  "0001050442-26-000038": {
-   "acc": "0001050442-26-000038",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1625791/000105044226000038/0001050442-26-000038-index.htm",
-   "updated": "2026-11-16T17:01:50-05:00",
-   "filers": [
-    "DISCIPLINED GROWTH INVESTORS INC /MN"
-   ],
-   "filer_ciks": [
-    "0001050442"
-   ],
-   "issuer": "Kornit Digital Ltd.",
-   "issuer_cik": "0001625791",
-   "ticker": "KRNT",
-   "group": "13G",
-   "cap": 738595344.0566235,
-   "cap_src": "yahoo",
-   "pct": 7.0,
-   "event_date": "09/30/2026"
-  },
-  "0001326389-26-000107": {
-   "acc": "0001326389-26-000107",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1956741/000132638926000107/0001326389-26-000107-index.htm",
-   "updated": "2026-11-16T17:01:32-05:00",
-   "filers": [
-    "Polar Asset Management Partners Inc."
-   ],
-   "filer_ciks": [
-    "0001326389"
-   ],
-   "issuer": "Zone Frontier Inc.",
-   "issuer_cik": "0001956741",
-   "ticker": "ZONE",
-   "group": "13G",
-   "cap": 29743752.5,
-   "cap_src": "yahoo",
-   "pct": 9.6,
-   "event_date": "09/30/2026"
-  },
-  "0001213900-26-120795": {
-   "acc": "0001213900-26-120795",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1852207/000121390026120795/0001213900-26-120795-index.htm",
-   "updated": "2026-11-16T17:00:41-05:00",
-   "filers": [
-    "CANTOR FITZGERALD SECURITIES"
-   ],
-   "filer_ciks": [
-    "0001219066"
-   ],
-   "issuer": "Bold Eagle Acquisition Corp.",
-   "issuer_cik": "0001852207",
-   "ticker": "BEAG",
-   "group": "13G",
-   "cap": 168881743.527174,
-   "cap_src": "yahoo",
-   "pct": 5.5,
-   "event_date": "09/30/2026"
-  },
-  "0001493152-26-052515": {
-   "acc": "0001493152-26-052515",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2048271/000149315226052515/0001493152-26-052515-index.htm",
-   "updated": "2026-11-16T17:00:30-05:00",
-   "filers": [
-    "Foley John Robert"
-   ],
-   "filer_ciks": [
-    "0002138764"
-   ],
-   "issuer": "WeShop Holdings Ltd",
-   "issuer_cik": "0002048271",
-   "ticker": "WSHP",
-   "group": "13G",
-   "cap": 27418090.214310408,
-   "cap_src": "yahoo",
-   "pct": 15.43,
-   "event_date": "09/30/2026"
-  },
-  "0001493152-26-052510": {
-   "acc": "0001493152-26-052510",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2048271/000149315226052510/0001493152-26-052510-index.htm",
-   "updated": "2026-11-16T17:00:30-05:00",
-   "filers": [
-    "Max Capital Ltd"
-   ],
-   "filer_ciks": [
-    "0002138507"
-   ],
-   "issuer": "WeShop Holdings Ltd",
-   "issuer_cik": "0002048271",
-   "ticker": "WSHP",
-   "group": "13G",
-   "cap": 27418090.214310408,
-   "cap_src": "yahoo",
-   "pct": 6.6,
-   "event_date": "09/30/2026"
-  },
-  "0001493152-26-052514": {
-   "acc": "0001493152-26-052514",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2048271/000149315226052514/0001493152-26-052514-index.htm",
-   "updated": "2026-11-16T17:00:30-05:00",
-   "filers": [
-    "Community Social Investment Ltd"
-   ],
-   "filer_ciks": [
-    "0002137040"
-   ],
-   "issuer": "WeShop Holdings Ltd",
-   "issuer_cik": "0002048271",
-   "ticker": "WSHP",
-   "group": "13G",
-   "cap": 27418090.214310408,
-   "cap_src": "yahoo",
-   "pct": 19.03,
-   "event_date": "09/30/2026"
-  },
-  "0001493152-26-052511": {
-   "acc": "0001493152-26-052511",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2048271/000149315226052511/0001493152-26-052511-index.htm",
-   "updated": "2026-11-16T17:00:30-05:00",
-   "filers": [
-    "Sidney PTC Ltd"
-   ],
-   "filer_ciks": [
-    "0002134642"
-   ],
-   "issuer": "WeShop Holdings Ltd",
-   "issuer_cik": "0002048271",
-   "ticker": "WSHP",
-   "group": "13G",
-   "cap": 27418090.214310408,
-   "cap_src": "yahoo",
-   "pct": 20.85,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463783": {
-   "acc": "0001193125-26-463783",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2131853/000119312526463783/0001193125-26-463783-index.htm",
-   "updated": "2026-11-16T17:00:02-05:00",
-   "filers": [
-    "Harraden Circle Investments, LLC"
-   ],
-   "filer_ciks": [
-    "0001910592"
-   ],
-   "issuer": "FutureCorp Space Acquisition 1",
-   "issuer_cik": "0002131853",
-   "ticker": "FTRA",
-   "group": "13G",
-   "cap": null,
-   "cap_src": null,
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463776": {
-   "acc": "0001193125-26-463776",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2125551/000119312526463776/0001193125-26-463776-index.htm",
-   "updated": "2026-11-16T17:00:02-05:00",
-   "filers": [
-    "Harraden Circle Investments, LLC"
-   ],
-   "filer_ciks": [
-    "0001910592"
-   ],
-   "issuer": "Alpex Acquisition Corp",
-   "issuer_cik": "0002125551",
-   "ticker": "ALPX",
-   "group": "13G",
-   "cap": 147925000.0,
-   "cap_src": "yahoo",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463784": {
-   "acc": "0001193125-26-463784",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2111762/000119312526463784/0001193125-26-463784-index.htm",
-   "updated": "2026-11-16T17:00:02-05:00",
-   "filers": [
-    "Harraden Circle Investments, LLC"
-   ],
-   "filer_ciks": [
-    "0001910592"
-   ],
-   "issuer": "GSR V Acquisition Corp.",
-   "issuer_cik": "0002111762",
-   "ticker": "GSRV",
-   "group": "13G",
-   "cap": 302080539.28375244,
-   "cap_src": "yahoo",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463779": {
-   "acc": "0001193125-26-463779",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2102041/000119312526463779/0001193125-26-463779-index.htm",
-   "updated": "2026-11-16T17:00:02-05:00",
-   "filers": [
-    "Harraden Circle Investments, LLC"
-   ],
-   "filer_ciks": [
-    "0001910592"
-   ],
-   "issuer": "Inflection Point Acquisition Corp. VI",
-   "issuer_cik": "0002102041",
-   "ticker": "IPFX",
-   "group": "13G",
-   "cap": 343405340.23459625,
-   "cap_src": "yahoo",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463767": {
-   "acc": "0001193125-26-463767",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2098669/000119312526463767/0001193125-26-463767-index.htm",
-   "updated": "2026-11-16T17:00:02-05:00",
-   "filers": [],
-   "filer_ciks": [],
-   "issuer": "United Acquisition Corp. I",
-   "issuer_cik": "0002098669",
-   "ticker": "UAC",
-   "group": "13G",
-   "cap": 138536800.0,
-   "cap_src": "yahoo",
-   "pct": 1.53,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463785": {
-   "acc": "0001193125-26-463785",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2089536/000119312526463785/0001193125-26-463785-index.htm",
-   "updated": "2026-11-16T17:00:02-05:00",
-   "filers": [
-    "Harraden Circle Investments, LLC"
-   ],
-   "filer_ciks": [
-    "0001910592"
-   ],
-   "issuer": "Cantor Equity Partners VI, Inc.",
-   "issuer_cik": "0002089536",
-   "ticker": "CEPS",
-   "group": "13G",
-   "cap": 148364244.9617386,
-   "cap_src": "yahoo",
-   "pct": 7.52,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463777": {
-   "acc": "0001193125-26-463777",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2082844/000119312526463777/0001193125-26-463777-index.htm",
-   "updated": "2026-11-16T17:00:02-05:00",
-   "filers": [
-    "Harraden Circle Investments, LLC"
-   ],
-   "filer_ciks": [
-    "0001910592"
-   ],
-   "issuer": "Safeguard Acquisition Corp.",
-   "issuer_cik": "0002082844",
-   "ticker": "SAC",
-   "group": "13G",
-   "cap": 318371670.05,
-   "cap_src": "yahoo",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463769": {
-   "acc": "0001193125-26-463769",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2082526/000119312526463769/0001193125-26-463769-index.htm",
-   "updated": "2026-11-16T17:00:02-05:00",
-   "filers": [
-    "Harraden Circle Investments, LLC"
-   ],
-   "filer_ciks": [
-    "0001910592"
-   ],
-   "issuer": "Aeon Acquisition I Corp.",
-   "issuer_cik": "0002082526",
-   "ticker": "AESP",
-   "group": "13G",
-   "cap": 215171739.37511444,
-   "cap_src": "yahoo",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463782": {
-   "acc": "0001193125-26-463782",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2074878/000119312526463782/0001193125-26-463782-index.htm",
-   "updated": "2026-11-16T17:00:02-05:00",
-   "filers": [
-    "Harraden Circle Investments, LLC"
-   ],
-   "filer_ciks": [
-    "0001910592"
-   ],
-   "issuer": "New America Acquisition I Corp.",
-   "issuer_cik": "0002074878",
-   "ticker": "NWAX",
-   "group": "13G",
-   "cap": 501485984.8022461,
-   "cap_src": "yahoo",
-   "pct": 0.28,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463788": {
-   "acc": "0001193125-26-463788",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2074697/000119312526463788/0001193125-26-463788-index.htm",
-   "updated": "2026-11-16T17:00:02-05:00",
-   "filers": [
-    "Harraden Circle Investments, LLC"
-   ],
-   "filer_ciks": [
-    "0001910592"
-   ],
-   "issuer": "FutureCrest Acquisition Corp.",
-   "issuer_cik": "0002074697",
-   "ticker": "FCRS",
-   "group": "13G",
-   "cap": 368359375.0,
-   "cap_src": "yahoo",
-   "pct": 3.39,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463772": {
-   "acc": "0001193125-26-463772",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2065779/000119312526463772/0001193125-26-463772-index.htm",
-   "updated": "2026-11-16T17:00:02-05:00",
-   "filers": [
-    "Harraden Circle Investments, LLC"
-   ],
-   "filer_ciks": [
-    "0001910592"
-   ],
-   "issuer": "D. Boral ARC Acquisition I Corp.",
-   "issuer_cik": "0002065779",
-   "ticker": null,
-   "group": "13G",
-   "cap": 0.0,
-   "cap_src": "float",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463778": {
-   "acc": "0001193125-26-463778",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2064683/000119312526463778/0001193125-26-463778-index.htm",
-   "updated": "2026-11-16T17:00:02-05:00",
-   "filers": [
-    "Harraden Circle Investments, LLC"
-   ],
-   "filer_ciks": [
-    "0001910592"
-   ],
-   "issuer": "Cohen Circle Acquisition Corp. II",
-   "issuer_cik": "0002064683",
-   "ticker": "CCII",
-   "group": "13G",
-   "cap": 360116800.5103369,
-   "cap_src": "yahoo",
-   "pct": 4.99,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463780": {
-   "acc": "0001193125-26-463780",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2061473/000119312526463780/0001193125-26-463780-index.htm",
-   "updated": "2026-11-16T17:00:02-05:00",
-   "filers": [
-    "Harraden Circle Investments, LLC"
-   ],
-   "filer_ciks": [
-    "0001910592"
-   ],
-   "issuer": "Perimeter Acquisition Corp. I",
-   "issuer_cik": "0002061473",
-   "ticker": "PMTR",
-   "group": "13G",
-   "cap": 323359487.94460297,
-   "cap_src": "yahoo",
-   "pct": 5.53,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463768": {
-   "acc": "0001193125-26-463768",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2059654/000119312526463768/0001193125-26-463768-index.htm",
-   "updated": "2026-11-16T17:00:02-05:00",
-   "filers": [],
-   "filer_ciks": [],
-   "issuer": "Blue Acquisition Corp/Cayman",
-   "issuer_cik": "0002059654",
-   "ticker": "BACC",
-   "group": "13G",
-   "cap": 292204598.01664066,
-   "cap_src": "yahoo",
-   "pct": 6.34,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463766": {
-   "acc": "0001193125-26-463766",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2035173/000119312526463766/0001193125-26-463766-index.htm",
-   "updated": "2026-11-16T17:00:02-05:00",
-   "filers": [],
-   "filer_ciks": [],
-   "issuer": "Renatus Tactical Acquisition Corp I",
-   "issuer_cik": "0002035173",
-   "ticker": "RTAC",
-   "group": "13G",
-   "cap": 326881903.9877472,
-   "cap_src": "yahoo",
-   "pct": 0.39,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463773": {
-   "acc": "0001193125-26-463773",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2034267/000119312526463773/0001193125-26-463773-index.htm",
-   "updated": "2026-11-16T17:00:02-05:00",
-   "filers": [
-    "Harraden Circle Investments, LLC"
-   ],
-   "filer_ciks": [
-    "0001910592"
-   ],
-   "issuer": "Cantor Equity Partners IV, Inc.",
-   "issuer_cik": "0002034267",
-   "ticker": "CEPF",
-   "group": "13G",
-   "cap": 590359495.639801,
-   "cap_src": "yahoo",
-   "pct": 6.72,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463770": {
-   "acc": "0001193125-26-463770",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2031561/000119312526463770/0001193125-26-463770-index.htm",
-   "updated": "2026-11-16T17:00:02-05:00",
-   "filers": [
-    "Harraden Circle Investments, LLC"
-   ],
-   "filer_ciks": [
-    "0001910592"
-   ],
-   "issuer": "Aldel Financial II Inc.",
-   "issuer_cik": "0002031561",
-   "ticker": "ALDFF",
-   "group": "13G",
-   "cap": 111044107.45,
-   "cap_src": "yahoo",
-   "pct": 8.44,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463771": {
-   "acc": "0001193125-26-463771",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2015955/000119312526463771/0001193125-26-463771-index.htm",
-   "updated": "2026-11-16T17:00:02-05:00",
-   "filers": [
-    "Harraden Circle Investments, LLC"
-   ],
-   "filer_ciks": [
-    "0001910592"
-   ],
-   "issuer": "Lionheart Holdings",
-   "issuer_cik": "0002015955",
-   "ticker": "CUB",
-   "group": "13G",
-   "cap": 287006263.0562296,
-   "cap_src": "yahoo",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-463775": {
-   "acc": "0001193125-26-463775",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1926314/000119312526463775/0001193125-26-463775-index.htm",
-   "updated": "2026-11-16T17:00:02-05:00",
-   "filers": [
-    "Harraden Circle Investments, LLC"
-   ],
-   "filer_ciks": [
-    "0001910592"
-   ],
-   "issuer": "Ocean Capital Acquisition Corp",
-   "issuer_cik": "0001926314",
-   "ticker": "OCAC",
-   "group": "13G",
-   "cap": 157002925.81010914,
-   "cap_src": "yahoo",
-   "pct": 0.0,
    "event_date": "09/30/2026"
   },
   "0001104659-26-128837": {
@@ -28861,6 +26070,126 @@
    "cap_src": "yahoo",
    "pct": 5.8,
    "event_date": "12/22/2026"
+  },
+  "0001104659-26-141913": {
+   "acc": "0001104659-26-141913",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/2097545/000110465926141913/0001104659-26-141913-index.htm",
+   "updated": "2026-12-31T12:23:56-05:00",
+   "filers": [
+    "BROWN BROTHERS HARRIMAN & CO"
+   ],
+   "filer_ciks": [
+    "0000014661"
+   ],
+   "issuer": "AMG BBH Asset-Backed Credit Fund, LLC",
+   "issuer_cik": "0002097545",
+   "ticker": null,
+   "group": "13D",
+   "cap": null,
+   "cap_src": null,
+   "pct": 74.45,
+   "event_date": "12/29/2026"
+  },
+  "0001213900-26-134254": {
+   "acc": "0001213900-26-134254",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1981662/000121390026134254/0001213900-26-134254-index.htm",
+   "updated": "2026-12-31T07:22:46-05:00",
+   "filers": [
+    "Siu Wing Fung Alfred"
+   ],
+   "filer_ciks": [
+    "0002009969"
+   ],
+   "issuer": "NewGen Global Ltd",
+   "issuer_cik": "0001981662",
+   "ticker": "NIVF",
+   "group": "13D",
+   "cap": 27561.841057658195,
+   "cap_src": "yahoo",
+   "pct": 16.74,
+   "event_date": "12/31/2026"
+  },
+  "0001104659-26-141812": {
+   "acc": "0001104659-26-141812",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1697818/000110465926141812/0001104659-26-141812-index.htm",
+   "updated": "2026-12-31T06:26:03-05:00",
+   "filers": [
+    "Wu Yuao"
+   ],
+   "filer_ciks": [
+    "0002120901"
+   ],
+   "issuer": "Amber International Holding Ltd",
+   "issuer_cik": "0001697818",
+   "ticker": "AMBR",
+   "group": "13D",
+   "cap": 45440822.33140916,
+   "cap_src": "yahoo",
+   "pct": 17.7,
+   "event_date": "12/29/2026"
+  },
+  "0001213900-26-134267": {
+   "acc": "0001213900-26-134267",
+   "form": "SCHEDULE 13G",
+   "link": "https://www.sec.gov/Archives/edgar/data/2014254/000121390026134267/0001213900-26-134267-index.htm",
+   "updated": "2026-12-31T08:30:20-05:00",
+   "filers": [
+    "FAR EAST MACHINERY CO., LTD."
+   ],
+   "filer_ciks": [
+    "0002126774"
+   ],
+   "issuer": "FST Corp.",
+   "issuer_cik": "0002014254",
+   "ticker": "KBSX",
+   "group": "13G",
+   "cap": 58239090.34779453,
+   "cap_src": "yahoo",
+   "pct": 25.02,
+   "event_date": "01/15/2025"
+  },
+  "0001213900-26-134266": {
+   "acc": "0001213900-26-134266",
+   "form": "SCHEDULE 13G",
+   "link": "https://www.sec.gov/Archives/edgar/data/2014254/000121390026134266/0001213900-26-134266-index.htm",
+   "updated": "2026-12-31T08:30:20-05:00",
+   "filers": [
+    "CHUANG DAVID"
+   ],
+   "filer_ciks": [
+    "0002125702"
+   ],
+   "issuer": "FST Corp.",
+   "issuer_cik": "0002014254",
+   "ticker": "KBSX",
+   "group": "13G",
+   "cap": 58239090.34779453,
+   "cap_src": "yahoo",
+   "pct": 6.84,
+   "event_date": "01/15/2025"
+  },
+  "0001178913-26-005952": {
+   "acc": "0001178913-26-005952",
+   "form": "SCHEDULE 13G/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1505065/000117891326005952/0001178913-26-005952-index.htm",
+   "updated": "2026-12-31T07:14:46-05:00",
+   "filers": [
+    "MEITAV INVESTMENT HOUSE LTD"
+   ],
+   "filer_ciks": [
+    "0001398346"
+   ],
+   "issuer": "Brainsway Ltd.",
+   "issuer_cik": "0001505065",
+   "ticker": "BWAY",
+   "group": "13G",
+   "cap": 389680201.4046707,
+   "cap_src": "yahoo",
+   "pct": 9.24,
+   "event_date": "12/30/2026"
   }
  },
  "seen": {
@@ -37517,7 +34846,70 @@
   "0001493152-26-058925": "2026-12-31T09:32:25.245424+00:00",
   "0001162893-26-000006": "2026-12-31T09:32:25.245424+00:00",
   "0001213900-26-134190": "2026-12-31T09:32:25.245424+00:00",
-  "0001162893-26-000005": "2026-12-31T09:32:25.245424+00:00"
+  "0001162893-26-000005": "2026-12-31T09:32:25.245424+00:00",
+  "0001104659-26-141913": "2026-12-31T17:56:36.698647+00:00",
+  "0001213900-26-134254": "2026-12-31T17:56:36.698647+00:00",
+  "0001104659-26-141812": "2026-12-31T17:56:36.698647+00:00",
+  "0001213900-26-134267": "2026-12-31T17:56:36.698647+00:00",
+  "0001213900-26-134266": "2026-12-31T17:56:36.698647+00:00",
+  "0001178913-26-005952": "2026-12-31T17:56:36.698647+00:00",
+  "0000887343-26-000197": "2026-12-31T17:56:36.698647+00:00",
+  "0001628280-26-081545": "2026-12-31T17:56:36.698647+00:00",
+  "0001213900-26-134379": "2026-12-31T17:56:36.698647+00:00",
+  "0001193125-26-515956": "2026-12-31T17:56:36.698647+00:00",
+  "0001342916-26-000077": "2026-12-31T17:56:36.698647+00:00",
+  "0001493152-26-058982": "2026-12-31T17:56:36.698647+00:00",
+  "0001213900-26-134360": "2026-12-31T17:56:36.698647+00:00",
+  "0001325878-26-000267": "2026-12-31T17:56:36.698647+00:00",
+  "0001756761-26-000172": "2026-12-31T17:56:36.698647+00:00",
+  "0001331451-26-000249": "2026-12-31T17:56:36.698647+00:00",
+  "0001104659-26-141884": "2026-12-31T17:56:36.698647+00:00",
+  "0001193125-26-515882": "2026-12-31T17:56:36.698647+00:00",
+  "0001326771-26-000217": "2026-12-31T17:56:36.698647+00:00",
+  "0001330399-26-000193": "2026-12-31T17:56:36.698647+00:00",
+  "0001331465-26-000239": "2026-12-31T17:56:36.698647+00:00",
+  "0001193125-26-515857": "2026-12-31T17:56:36.698647+00:00",
+  "0001628280-26-081534": "2026-12-31T17:56:36.698647+00:00",
+  "0001062993-26-006716": "2026-12-31T17:56:36.698647+00:00",
+  "0001493152-26-058977": "2026-12-31T17:56:36.698647+00:00",
+  "0001628280-26-081533": "2026-12-31T17:56:36.698647+00:00",
+  "0001104659-26-141866": "2026-12-31T17:56:36.698647+00:00",
+  "0001753926-26-002556": "2026-12-31T17:56:36.698647+00:00",
+  "0001649739-26-000166": "2026-12-31T17:56:36.698647+00:00",
+  "0001753926-26-002554": "2026-12-31T17:56:36.698647+00:00",
+  "0001493152-26-058972": "2026-12-31T17:56:36.698647+00:00",
+  "0001493152-26-058971": "2026-12-31T17:56:36.698647+00:00",
+  "0001493152-26-058969": "2026-12-31T17:56:36.698647+00:00",
+  "0001628280-26-081529": "2026-12-31T17:56:36.698647+00:00",
+  "0001849820-26-000191": "2026-12-31T17:56:36.698647+00:00",
+  "0001178913-26-005954": "2026-12-31T17:56:36.698647+00:00",
+  "0001601485-26-000074": "2026-12-31T17:56:36.698647+00:00",
+  "0001677703-26-000172": "2026-12-31T17:56:36.698647+00:00",
+  "0000889900-26-000076": "2026-12-31T17:56:36.698647+00:00",
+  "0001213900-26-134225": "2026-12-31T17:56:36.698647+00:00",
+  "0001213900-26-134224": "2026-12-31T17:56:36.698647+00:00",
+  "0001213900-26-134219": "2026-12-31T17:56:36.698647+00:00",
+  "0001213900-26-134216": "2026-12-31T17:56:36.698647+00:00",
+  "0001493152-26-058947": "2026-12-31T17:56:36.698647+00:00",
+  "0001213900-26-134212": "2026-12-31T17:56:36.698647+00:00",
+  "0001185185-26-006310": "2026-12-31T17:56:36.698647+00:00",
+  "0001193125-26-515755": "2026-12-31T17:56:36.698647+00:00",
+  "0001493152-26-058937": "2026-12-31T17:56:36.698647+00:00",
+  "0000072903-26-000195": "2026-12-31T17:56:36.698647+00:00",
+  "0001564708-26-000292": "2026-12-31T17:56:36.698647+00:00",
+  "0001213900-26-134192": "2026-12-31T17:56:36.698647+00:00",
+  "0001213900-26-134175": "2026-12-31T17:56:36.698647+00:00",
+  "0001104659-26-141746": "2026-12-31T17:56:36.698647+00:00",
+  "0001193125-26-515492": "2026-12-31T17:56:36.698647+00:00",
+  "0001213900-26-134300": "2026-12-31T17:56:36.698647+00:00",
+  "0001193125-26-515870": "2026-12-31T17:56:36.698647+00:00",
+  "0001193125-26-515869": "2026-12-31T17:56:36.698647+00:00",
+  "0001193125-26-515867": "2026-12-31T17:56:36.698647+00:00",
+  "0001193125-26-515866": "2026-12-31T17:56:36.698647+00:00",
+  "0001193125-26-515670": "2026-12-31T17:56:36.698647+00:00",
+  "0001999371-26-028906": "2026-12-31T17:56:36.698647+00:00",
+  "0001999371-26-028969": "2026-12-31T17:56:36.698647+00:00",
+  "0001628280-26-081528": "2026-12-31T17:56:36.698647+00:00"
  },
  "caps": {
   "0001677250": {
@@ -37723,7 +35115,7 @@
   "0002097545": {
    "cap": null,
    "src": null,
-   "checked": "2026-12-18T22:07:33.685668+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0001412095": {
    "cap": 207061487.7775557,
@@ -38306,9 +35698,9 @@
    "checked": "2026-09-29T02:02:34.496429+00:00"
   },
   "0002022416": {
-   "cap": 1200322.170267105,
+   "cap": 253158.87529850006,
    "src": "yahoo",
-   "checked": "2026-12-18T08:25:14.580914+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0000880406": {
    "cap": 26280876.615541458,
@@ -38586,9 +35978,9 @@
    "checked": "2026-12-31T01:06:19.025720+00:00"
   },
   "0001228454": {
-   "cap": 254317582.01706696,
+   "cap": 245092014.88801098,
    "src": "yahoo",
-   "checked": "2026-12-17T22:12:17.602538+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0001964789": {
    "cap": 6764116097.437225,
@@ -38831,9 +36223,9 @@
    "checked": "2026-12-14T14:23:26.418707+00:00"
   },
   "0001782223": {
-   "cap": 252372574.04999998,
+   "cap": 239813762.96303272,
    "src": "yahoo",
-   "checked": "2026-12-23T02:31:31.119295+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0001649096": {
    "cap": 42979126.946815014,
@@ -39386,9 +36778,9 @@
    "checked": "2026-10-06T06:28:49.272764+00:00"
   },
   "0001981662": {
-   "cap": 200054.46659999999,
+   "cap": 27561.841057658195,
    "src": "yahoo",
-   "checked": "2026-12-16T07:00:11.695054+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0001707753": {
    "cap": 8089466528.76,
@@ -39571,9 +36963,9 @@
    "checked": "2026-11-26T00:29:26.771812+00:00"
   },
   "0002064177": {
-   "cap": 76653705.0,
+   "cap": 102168016.53170586,
    "src": "yahoo",
-   "checked": "2026-12-23T11:35:27.925831+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0002076192": {
    "cap": 80905107.36972427,
@@ -40261,9 +37653,9 @@
    "checked": "2026-12-03T16:39:41.705051+00:00"
   },
   "0001992243": {
-   "cap": 226087133.37,
+   "cap": 181003475.83360672,
    "src": "yahoo",
-   "checked": "2026-12-19T01:23:07.715197+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0002028201": {
    "cap": 62950000.0,
@@ -41071,9 +38463,9 @@
    "checked": "2026-11-17T02:58:11.799670+00:00"
   },
   "0001649739": {
-   "cap": 166360568.55,
+   "cap": 177044764.07279968,
    "src": "yahoo",
-   "checked": "2026-10-29T23:58:35.660640+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0001715497": {
    "cap": 1501006346.5374289,
@@ -41356,9 +38748,9 @@
    "checked": "2026-12-07T23:51:54.229831+00:00"
   },
   "0001725430": {
-   "cap": 5439556.8725527525,
+   "cap": 6268757.6225527525,
    "src": "yahoo",
-   "checked": "2026-12-08T23:36:52.634236+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0001784535": {
    "cap": 2460422066.8969803,
@@ -42416,9 +39808,9 @@
    "checked": "2026-12-16T07:00:11.695054+00:00"
   },
   "0001628808": {
-   "cap": 277631474.72559357,
+   "cap": 238440762.8232193,
    "src": "yahoo",
-   "checked": "2026-11-30T23:27:10.201270+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0001471420": {
    "cap": 900502101.4997864,
@@ -44891,9 +42283,9 @@
    "checked": "2026-11-10T20:52:36.141992+00:00"
   },
   "0001792941": {
-   "cap": 4412906.544,
+   "cap": 4806135.84,
    "src": "yahoo",
-   "checked": "2026-12-08T23:36:52.634236+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0000773717": {
    "cap": 70647603.17999999,
@@ -46176,9 +43568,9 @@
    "checked": "2026-11-17T02:58:11.799670+00:00"
   },
   "0001786471": {
-   "cap": 68993742.20985174,
+   "cap": 45995828.13990116,
    "src": "yahoo",
-   "checked": "2026-11-27T22:44:55.088270+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0000107687": {
    "cap": 654669256.8623009,
@@ -47351,9 +44743,9 @@
    "checked": "2026-11-10T02:46:21.587924+00:00"
   },
   "0002020932": {
-   "cap": 247224833.56066942,
+   "cap": 271356353.52196693,
    "src": "yahoo",
-   "checked": "2026-12-14T14:23:26.418707+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0001729173": {
    "cap": 177084111.67842144,
@@ -47716,9 +45108,9 @@
    "checked": "2026-11-17T02:58:11.799670+00:00"
   },
   "0000887343": {
-   "cap": 8656809508.71865,
+   "cap": 6917606968.097305,
    "src": "yahoo",
-   "checked": "2026-11-13T23:38:52.671822+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0001397187": {
    "cap": 11133194092.445572,
@@ -49461,9 +46853,9 @@
    "checked": "2026-10-27T19:27:42.201336+00:00"
   },
   "0001566610": {
-   "cap": 105071440.15473068,
+   "cap": 95626132.44855106,
    "src": "yahoo",
-   "checked": "2026-12-22T15:56:10.642690+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0000929008": {
    "cap": 15402540210.10141,
@@ -50791,9 +48183,9 @@
    "checked": "2026-12-08T23:36:52.634236+00:00"
   },
   "0001697818": {
-   "cap": 81566945.57383043,
+   "cap": 45440822.33140916,
    "src": "yahoo",
-   "checked": "2026-12-07T23:51:54.229831+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0001082733": {
    "cap": 1142558.7003,
@@ -52441,9 +49833,9 @@
    "checked": "2026-12-17T01:26:37.809197+00:00"
   },
   "0000889900": {
-   "cap": 4805449557.886784,
+   "cap": 4175503915.4110355,
    "src": "yahoo",
-   "checked": "2026-10-29T13:12:38.788167+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0001828105": {
    "cap": 892892177.7729034,
@@ -53376,9 +50768,9 @@
    "checked": "2026-12-11T10:21:17.613019+00:00"
   },
   "0001972529": {
-   "cap": 6049681.705038071,
+   "cap": 4714775.065197229,
    "src": "yahoo",
-   "checked": "2026-10-30T13:05:02.184074+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0001746618": {
    "cap": 1641362358.6467743,
@@ -53886,14 +51278,14 @@
    "checked": "2026-12-02T13:57:03.305493+00:00"
   },
   "0001767837": {
-   "cap": 235702942.74171638,
+   "cap": 208765473.61988068,
    "src": "yahoo",
-   "checked": "2026-12-03T16:39:41.705051+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0001874097": {
-   "cap": 4260682.65776366,
+   "cap": 3971367.580673963,
    "src": "yahoo",
-   "checked": "2026-11-12T18:22:42.523563+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0001279620": {
    "cap": 589052.5609081574,
@@ -53941,9 +51333,9 @@
    "checked": "2026-12-07T23:51:54.229831+00:00"
   },
   "0000072903": {
-   "cap": 52383374093.04907,
+   "cap": 50339005543.24536,
    "src": "yahoo",
-   "checked": "2026-11-13T23:38:52.671822+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0000887936": {
    "cap": 5413226621.940001,
@@ -54671,9 +52063,9 @@
    "checked": "2026-11-02T23:37:27.039914+00:00"
   },
   "0000737875": {
-   "cap": 120125619.0,
+   "cap": 118734695.12124825,
    "src": "yahoo",
-   "checked": "2026-12-02T13:57:03.305493+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0001046050": {
    "cap": 337671519.0200958,
@@ -55421,9 +52813,9 @@
    "checked": "2026-12-10T03:15:26.992940+00:00"
   },
   "0001083743": {
-   "cap": 3698687.5157708824,
+   "cap": 3810702.3284193277,
    "src": "yahoo",
-   "checked": "2026-12-23T19:04:58.772433+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0001828937": {
    "cap": 97065074.21854019,
@@ -57996,9 +55388,9 @@
    "checked": "2026-12-30T02:45:17.763618+00:00"
   },
   "0001893899": {
-   "cap": 37572111.128,
+   "cap": 23863727.0116,
    "src": "yahoo",
-   "checked": "2026-11-23T20:18:22.258570+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0001606909": {
    "cap": 542777569.88,
@@ -58301,9 +55693,9 @@
    "checked": "2026-11-25T14:31:02.845309+00:00"
   },
   "0001601485": {
-   "cap": 37927661.15409577,
+   "cap": 21683333.580617607,
    "src": "yahoo",
-   "checked": "2026-11-05T23:41:14.211032+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0000101984": {
    "cap": 58977061.050000004,
@@ -63416,9 +60808,9 @@
    "checked": "2026-12-21T15:40:17.261214+00:00"
   },
   "0002014982": {
-   "cap": 88852095.79901218,
+   "cap": 91317920.02808094,
    "src": "yahoo",
-   "checked": "2026-11-20T21:51:48.661172+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0000885245": {
    "cap": 2106339714.7193604,
@@ -63786,9 +61178,9 @@
    "checked": "2026-11-30T23:27:10.201270+00:00"
   },
   "0001849820": {
-   "cap": 1943133.4607310295,
+   "cap": 2048197.1330666542,
    "src": "yahoo",
-   "checked": "2026-12-16T18:58:45.157379+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0001081938": {
    "cap": 1346510.8422046504,
@@ -64081,9 +61473,9 @@
    "checked": "2026-12-24T00:28:05.528272+00:00"
   },
   "0001768267": {
-   "cap": 412459757.86843586,
+   "cap": 350149053.3662009,
    "src": "yahoo",
-   "checked": "2026-12-21T15:40:17.261214+00:00"
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0001002047": {
    "cap": 35304353037.66182,
@@ -65839,318 +63231,39 @@
    "cap": 12230430.66,
    "src": "yahoo",
    "checked": "2026-12-31T01:06:19.025720+00:00"
+  },
+  "0001505065": {
+   "cap": 389680201.4046707,
+   "src": "yahoo",
+   "checked": "2026-12-31T17:56:36.698647+00:00"
+  },
+  "0001342916": {
+   "cap": 405575.6763976421,
+   "src": "yahoo",
+   "checked": "2026-12-31T17:56:36.698647+00:00"
+  },
+  "0002034037": {
+   "cap": 379037443.9868927,
+   "src": "yahoo",
+   "checked": "2026-12-31T17:56:36.698647+00:00"
+  },
+  "0002076739": {
+   "cap": 256198948.52999997,
+   "src": "yahoo",
+   "checked": "2026-12-31T17:56:36.698647+00:00"
+  },
+  "0001940243": {
+   "cap": 0.0,
+   "src": "float",
+   "checked": "2026-12-31T17:56:36.698647+00:00"
+  },
+  "0000096536": {
+   "cap": 182325881.71419144,
+   "src": "yahoo",
+   "checked": "2026-12-31T17:56:36.698647+00:00"
   }
  },
  "events": {
-  "0001493152-26-052458": {
-   "acc": "0001493152-26-052458",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/1702924/000149315226052458/0001493152-26-052458-index.htm",
-   "updated": "2026-11-16T16:40:17-05:00",
-   "issuer": "WRAP TECHNOLOGIES, INC.",
-   "issuer_cik": "0001702924",
-   "ticker": "WRAP",
-   "cap": 84520688.2106266,
-   "cap_src": "yahoo",
-   "items": [
-    "2.02",
-    "5.02",
-    "7.01",
-    "9.01"
-   ],
-   "filers": [],
-   "tags": [
-    "Officer change"
-   ],
-   "snips": {
-    "Officer change": "Appointment of Chief Operating Officer On November 10, 2026, the Company announced that, on November 9, 2026, its Board of Directors (the \u201cBoard\u201d) appointed Mr."
-   },
-   "groups": [
-    "LEAD"
-   ]
-  },
-  "0001213900-26-120720": {
-   "acc": "0001213900-26-120720",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/2075109/000121390026120720/0001213900-26-120720-index.htm",
-   "updated": "2026-11-16T16:34:58-05:00",
-   "issuer": "Matternet, Inc.",
-   "issuer_cik": "0002075109",
-   "ticker": "MTTN",
-   "cap": 160447147.37379432,
-   "cap_src": "yahoo",
-   "items": [
-    "5.02"
-   ],
-   "filers": [],
-   "tags": [
-    "CFO change"
-   ],
-   "snips": {
-    "CFO change": "On November 16, 2026, Matternet, Inc. announced the appointment of Benjamin Dobson as our Chief Financial Officer, effective as of November 16, 2026."
-   },
-   "groups": [
-    "LEAD"
-   ]
-  },
-  "0001193125-26-463626": {
-   "acc": "0001193125-26-463626",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/1226616/000119312526463626/0001193125-26-463626-index.htm",
-   "updated": "2026-11-16T16:30:15-05:00",
-   "issuer": "MEDICINOVA INC",
-   "issuer_cik": "0001226616",
-   "ticker": "MNOV",
-   "cap": 68651776.83007479,
-   "cap_src": "yahoo",
-   "items": [
-    "5.02"
-   ],
-   "filers": [],
-   "tags": [
-    "CFO change"
-   ],
-   "snips": {
-    "CFO change": "Resignation of Chief Financial Officer On November 10, 2026, Jason Kruger notified MediciNova, Inc."
-   },
-   "groups": [
-    "LEAD"
-   ]
-  },
-  "0001140361-26-044210": {
-   "acc": "0001140361-26-044210",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/1130713/000114036126044210/0001140361-26-044210-index.htm",
-   "updated": "2026-11-16T16:18:08-05:00",
-   "issuer": "NEIGHBORHOOD INTELLIGENCE, INC.",
-   "issuer_cik": "0001130713",
-   "ticker": "NXH",
-   "cap": 138621681.03079414,
-   "cap_src": "yahoo",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "filers": [],
-   "tags": [
-    "New buyback"
-   ],
-   "snips": {
-    "New buyback": "(\u201cthe Company\u201d) issued a press release announcing that its Board of Directors (the \u201cBoard\u201d) has approved a share repurchase program (the \u201cRepurchase Program\u201d) under which the Company may repurchase up to $25 million of its outstanding common stock, par value $0.0001 per share (the \u201cCommon Stock\u201d)."
-   },
-   "groups": [
-    "CAP"
-   ]
-  },
-  "0001437749-26-037175": {
-   "acc": "0001437749-26-037175",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/1621832/000143774926037175/0001437749-26-037175-index.htm",
-   "updated": "2026-11-16T16:16:03-05:00",
-   "issuer": "Aqua Metals, Inc.",
-   "issuer_cik": "0001621832",
-   "ticker": "AQMS",
-   "cap": 3759525.0180853605,
-   "cap_src": "yahoo",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "filers": [],
-   "tags": [
-    "Strategic review"
-   ],
-   "snips": {
-    "Strategic review": "In parallel, we are evaluating strategic alternatives intended to preserve shareholder value and position the Company for future opportunities."
-   },
-   "groups": [
-    "CAP"
-   ]
-  },
-  "0001758766-26-000092": {
-   "acc": "0001758766-26-000092",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/1758766/000175876626000092/0001758766-26-000092-index.htm",
-   "updated": "2026-11-16T16:13:40-05:00",
-   "issuer": "STEM, INC.",
-   "issuer_cik": "0001758766",
-   "ticker": "STEM",
-   "cap": 18964685.955423355,
-   "cap_src": "yahoo",
-   "items": [
-    "2.02",
-    "7.01",
-    "9.01"
-   ],
-   "filers": [],
-   "tags": [
-    "Strategic review"
-   ],
-   "snips": {
-    "Strategic review": "As announced on October 26, our Board has initiated a review of strategic alternatives to maximize shareholder value."
-   },
-   "groups": [
-    "CAP"
-   ]
-  },
-  "0002048951-26-000039": {
-   "acc": "0002048951-26-000039",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/2048951/000204895126000039/0002048951-26-000039-index.htm",
-   "updated": "2026-11-16T16:07:32-05:00",
-   "issuer": "Teamshares Inc",
-   "issuer_cik": "0002048951",
-   "ticker": "TMS",
-   "cap": 332969382.0,
-   "cap_src": "yahoo",
-   "items": [
-    "2.02",
-    "5.02",
-    "7.01",
-    "9.01"
-   ],
-   "filers": [],
-   "tags": [
-    "Dividend initiation"
-   ],
-   "snips": {
-    "Dividend initiation": "No stated maturity; holders may request redemption beginning September 2033, which may initiate higher dividend rate and additional operating restrictions."
-   },
-   "groups": [
-    "CAP"
-   ]
-  },
-  "0001213900-26-120624": {
-   "acc": "0001213900-26-120624",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/1844392/000121390026120624/0001213900-26-120624-index.htm",
-   "updated": "2026-11-16T16:06:19-05:00",
-   "issuer": "Marpai, Inc.",
-   "issuer_cik": "0001844392",
-   "ticker": "MRAI",
-   "cap": 43503387.96362901,
-   "cap_src": "yahoo",
-   "items": [
-    "5.02"
-   ],
-   "filers": [],
-   "tags": [
-    "Board change"
-   ],
-   "snips": {
-    "Board change": "(the \u201cCompany\u201d) of his decision to resign from the Board, effective immediately, for personal reasons. 1 SIGNATURES "
-   },
-   "groups": [
-    "LEAD"
-   ]
-  },
-  "0001664710-26-000072": {
-   "acc": "0001664710-26-000072",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/1664710/000166471026000072/0001664710-26-000072-index.htm",
-   "updated": "2026-11-16T16:04:41-05:00",
-   "issuer": "Keros Therapeutics, Inc.",
-   "issuer_cik": "0001664710",
-   "ticker": "KROS",
-   "cap": 196832465.9797268,
-   "cap_src": "yahoo",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "filers": [],
-   "tags": [
-    "New buyback"
-   ],
-   "snips": {
-    "New buyback": "Share Repurchase Program On November 16, 2026, Keros Therapeutics, Inc., a Delaware corporation (the \u201cCompany\u201d), issued a press release announcing that the board of directors of the Company has approved a new stock repurchase program for up to $5 million of the Company\u2019s common stock (the \u201cStock Repurchase\u201d) following receipt of a $20 million development milestone payment under the license agreeme"
-   },
-   "groups": [
-    "CAP"
-   ]
-  },
-  "0001516912-26-000070": {
-   "acc": "0001516912-26-000070",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/1516912/000151691226000070/0001516912-26-000070-index.htm",
-   "updated": "2026-11-16T16:02:15-05:00",
-   "issuer": "Origin Bancorp, Inc.",
-   "issuer_cik": "0001516912",
-   "ticker": "OBK",
-   "cap": 1638084863.74086,
-   "cap_src": "yahoo",
-   "items": [
-    "5.02",
-    "7.01",
-    "9.01"
-   ],
-   "filers": [],
-   "tags": [
-    "Officer change"
-   ],
-   "snips": {
-    "Officer change": "On November 13, 2026, Derek McGee was appointed as Chief Operating Officer of Origin Bancorp, Inc."
-   },
-   "groups": [
-    "LEAD"
-   ]
-  },
-  "0001193125-26-463384": {
-   "acc": "0001193125-26-463384",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/920427/000119312526463384/0001193125-26-463384-index.htm",
-   "updated": "2026-11-16T16:00:14-05:00",
-   "issuer": "UNITY BANCORP INC /NJ/",
-   "issuer_cik": "0000920427",
-   "ticker": "UNTY",
-   "cap": 588043756.9831696,
-   "cap_src": "yahoo",
-   "items": [
-    "5.02",
-    "7.01"
-   ],
-   "filers": [],
-   "tags": [
-    "Officer change"
-   ],
-   "snips": {
-    "Officer change": "On November 12, 2026, effective immediately, James Donovan announced his retirement as the First Senior Vice President and Chief Lending Officer of Unity Bank (the \"Bank\"), a wholly owned subsidiary of Unity Bancorp, Inc."
-   },
-   "groups": [
-    "LEAD"
-   ]
-  },
-  "0001493152-26-052291": {
-   "acc": "0001493152-26-052291",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/1849221/000149315226052291/0001493152-26-052291-index.htm",
-   "updated": "2026-11-16T15:32:22-05:00",
-   "issuer": "Perfect Moment Ltd.",
-   "issuer_cik": "0001849221",
-   "ticker": "PMNT",
-   "cap": 3936987.2707378864,
-   "cap_src": "yahoo",
-   "items": [
-    "1.01",
-    "5.02",
-    "7.01",
-    "9.01"
-   ],
-   "filers": [],
-   "tags": [
-    "Board change",
-    "CEO change",
-    "CFO change"
-   ],
-   "snips": {
-    "Board change": "Resignation of Jane Gottschalk as President and Creative Director and as a director of the Company: On November 15, 2026, Jane Gottschalk notified the Company of her resignation as a director of the Company and from her positions as the Company\u2019s President and Creative Director, effective as of November 15, 2026.",
-    "CEO change": "Prior to being appointed as the Company\u2019s Chief Executive Officer Ms.",
-    "CFO change": "Appointment of Virginie Troudet as Chief Financial Officer of the Company: On November 16, 2026, the Board appointed Virginie Troudet as Chief Financial Officer and principal financial and accounting officer of the Company, e"
-   },
-   "groups": [
-    "LEAD"
-   ]
-  },
   "0001213900-26-121118": {
    "acc": "0001213900-26-121118",
    "form": "8-K",
@@ -81782,6 +78895,81 @@
    "groups": [
     "CAP"
    ]
+  },
+  "0001213900-26-134225": {
+   "acc": "0001213900-26-134225",
+   "form": "8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1972529/000121390026134225/0001213900-26-134225-index.htm",
+   "updated": "2026-12-31T06:14:01-05:00",
+   "issuer": "Armlogi Holding Corp.",
+   "issuer_cik": "0001972529",
+   "ticker": "BTOC",
+   "cap": 4714775.065197229,
+   "cap_src": "yahoo",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "filers": [],
+   "tags": [
+    "Board change"
+   ],
+   "snips": {
+    "Board change": "On December 29, 2026, the Nominating and Corporate Governance Committee recommended, and on December 29, 2026, the Board approved, the appointments of Xinhua Wei and Shiwen Feng to fill the vacancies resulting from the resignations described above and appointed Xinhua Wei and Shiwen Feng to serve on each of the Board\u2019s Audit Committee, Compensation Committee, and Nominating and Corporate Governanc"
+   },
+   "groups": [
+    "LEAD"
+   ]
+  },
+  "0001213900-26-134216": {
+   "acc": "0001213900-26-134216",
+   "form": "8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1992243/000121390026134216/0001213900-26-134216-index.htm",
+   "updated": "2026-12-31T06:07:35-05:00",
+   "issuer": "T1 Energy Inc.",
+   "issuer_cik": "0001992243",
+   "ticker": "TE",
+   "cap": 181003475.83360672,
+   "cap_src": "yahoo",
+   "items": [
+    "5.02"
+   ],
+   "filers": [],
+   "tags": [
+    "Board change",
+    "Officer change"
+   ],
+   "snips": {
+    "Board change": "Resignation of Director On December 29, 2026, Todd Kantor resigned as a member of the board of directors (the \u201cBoard\u201d) of T1 Energy Inc., a Delaware corporation (the \u201cCompany\u201d), and from each committee of the Board on which he served, effective as of such date.",
+    "Officer change": "Appointment of Chief Operating Officer On December 30, 2026, the Board appointed David Seigler, the Company\u2019s Senior Vice President, Special Projects & Operations, as Chief Operating Officer of the Company, effective as of such date."
+   },
+   "groups": [
+    "LEAD"
+   ]
+  },
+  "0001104659-26-141746": {
+   "acc": "0001104659-26-141746",
+   "form": "8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1628808/000110465926141746/0001104659-26-141746-index.htm",
+   "updated": "2026-12-30T17:55:13-05:00",
+   "issuer": "Profound Medical Corp.",
+   "issuer_cik": "0001628808",
+   "ticker": "PROF",
+   "cap": 238440762.8232193,
+   "cap_src": "yahoo",
+   "items": [
+    "5.02"
+   ],
+   "filers": [],
+   "tags": [
+    "CFO change"
+   ],
+   "snips": {
+    "CFO change": "(the \u201cCompany\u201d) announced that Matthew Sobczyk had been appointed to serve as the Chief Financial Officer of the Company, effective as of the same date (the \u201cEffective Date\u201d)."
+   },
+   "groups": [
+    "LEAD"
+   ]
   }
  },
  "signals": {
@@ -96813,6 +94001,12 @@
     "d": "2026-08-17",
     "acc": "0001171843-26-005575",
     "link": "https://www.sec.gov/Archives/edgar/data/1628808/000117184326005575/0001171843-26-005575-index.htm"
+   },
+   {
+    "t": "CFO change",
+    "d": "2026-12-30",
+    "acc": "0001104659-26-141746",
+    "link": "https://www.sec.gov/Archives/edgar/data/1628808/000110465926141746/0001104659-26-141746-index.htm"
    }
   ],
   "0001270436": [
@@ -98991,6 +96185,12 @@
     "d": "2026-12-29",
     "acc": "0001753926-26-002511",
     "link": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002511/0001753926-26-002511-index.htm"
+   },
+   {
+    "t": "Strategic review",
+    "d": "2026-12-31",
+    "acc": "0001753926-26-002554",
+    "link": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002554/0001753926-26-002554-index.htm"
    }
   ],
   "0000788965": [
@@ -99207,6 +96407,18 @@
     "d": "2026-11-18",
     "acc": "0001213900-26-121846",
     "link": "https://www.sec.gov/Archives/edgar/data/1992243/000121390026121846/0001213900-26-121846-index.htm"
+   },
+   {
+    "t": "Board change",
+    "d": "2026-12-31",
+    "acc": "0001213900-26-134216",
+    "link": "https://www.sec.gov/Archives/edgar/data/1992243/000121390026134216/0001213900-26-134216-index.htm"
+   },
+   {
+    "t": "Officer change",
+    "d": "2026-12-31",
+    "acc": "0001213900-26-134216",
+    "link": "https://www.sec.gov/Archives/edgar/data/1992243/000121390026134216/0001213900-26-134216-index.htm"
    }
   ],
   "0001709164": [
@@ -99379,6 +96591,12 @@
     "d": "2026-12-30",
     "acc": "0001753926-26-002532",
     "link": "https://www.sec.gov/Archives/edgar/data/1266806/000175392626002532/0001753926-26-002532-index.htm"
+   },
+   {
+    "t": "Strategic review",
+    "d": "2026-12-31",
+    "acc": "0001753926-26-002556",
+    "link": "https://www.sec.gov/Archives/edgar/data/1266806/000175392626002556/0001753926-26-002556-index.htm"
    }
   ],
   "0001370053": [
@@ -101231,6 +98449,12 @@
     "d": "2026-12-04",
     "acc": "0001104659-26-134800",
     "link": "https://www.sec.gov/Archives/edgar/data/1677703/000110465926134800/0001104659-26-134800-index.htm"
+   },
+   {
+    "t": "Divestiture closed",
+    "d": "2026-12-31",
+    "acc": "0001677703-26-000172",
+    "link": "https://www.sec.gov/Archives/edgar/data/1677703/000167770326000172/0001677703-26-000172-index.htm"
    }
   ],
   "0001997637": [
@@ -107607,6 +104831,14 @@
     "d": "2026-12-29",
     "acc": "0001437749-26-040899",
     "link": "https://www.sec.gov/Archives/edgar/data/926423/000143774926040899/0001437749-26-040899-index.htm"
+   }
+  ],
+  "0001972529": [
+   {
+    "t": "Board change",
+    "d": "2026-12-31",
+    "acc": "0001213900-26-134225",
+    "link": "https://www.sec.gov/Archives/edgar/data/1972529/000121390026134225/0001213900-26-134225-index.htm"
    }
   ]
  },
@@ -172973,6 +170205,152 @@
     "New buyback": "On April 30, 2026, the Company issued a press release announcing that its Board of Directors authorized the repurchase of up to $20 million in shares (the \u201cShares\u201d) of the Company\u2019s common stock, par value $0.001, which are listed for trading on Cboe Canada."
    },
    "d": "2026-12-30"
+  },
+  "0001628280-26-081545": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001213900-26-134379": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001193125-26-515956": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001342916-26-000077": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001213900-26-134360": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001062993-26-006716": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001104659-26-141866": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001753926-26-002556": {
+   "tags": [
+    "Strategic review"
+   ],
+   "snips": {
+    "Strategic review": "ClearOne\u2019s continuing operations are now limited to ( i ) fulfilling warranty and technical support obligations for legacy products, (ii) maintaining public company compliance and governance, (iii) collecting accounts receivable and recovering prepaid assets and (iv) evaluating and pursuing strategic alternatives, including completing its pending merger with Cortigent ."
+   },
+   "d": "2026-12-31"
+  },
+  "0001649739-26-000166": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001753926-26-002554": {
+   "tags": [
+    "Strategic review"
+   ],
+   "snips": {
+    "Strategic review": "ClearOne\u2019s continuing operations are now limited to (i) fulfilling warranty and technical support obligations for legacy products, (ii) maintaining public company compliance and governance, (iii) collecting accounts receivable and recovering prepaid assets and (iv) evaluating and pursuing strategic alternatives, including completing its pending merger with Cortigent."
+   },
+   "d": "2026-12-31"
+  },
+  "0001493152-26-058972": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001493152-26-058971": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001493152-26-058969": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001628280-26-081529": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001849820-26-000191": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001178913-26-005954": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001601485-26-000074": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001677703-26-000172": {
+   "tags": [
+    "Divestiture closed"
+   ],
+   "snips": {
+    "Divestiture closed": "Date: December 31, 2026 CONDUENT INCORPORATED By: /s/ GEORGE ABATE George Abate Vice President, Chief Accounting Officer  EX-99.1 3 ex991tollingpressrelease.htm EX-99.1 Document EXHIBIT 99.1 News from Conduent Conduent Completes $70 Million Tolling Sale, Advancing Deleveraging and Portfolio Transformation Transaction marks Conduent\u2019s exit from Transportation segment and sharpens focus on core Comm"
+   },
+   "d": "2026-12-31"
+  },
+  "0001213900-26-134225": {
+   "tags": [
+    "Board change"
+   ],
+   "snips": {
+    "Board change": "On December 29, 2026, the Nominating and Corporate Governance Committee recommended, and on December 29, 2026, the Board approved, the appointments of Xinhua Wei and Shiwen Feng to fill the vacancies resulting from the resignations described above and appointed Xinhua Wei and Shiwen Feng to serve on each of the Board\u2019s Audit Committee, Compensation Committee, and Nominating and Corporate Governanc"
+   },
+   "d": "2026-12-31"
+  },
+  "0001213900-26-134219": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001213900-26-134216": {
+   "tags": [
+    "Board change",
+    "Officer change"
+   ],
+   "snips": {
+    "Board change": "Resignation of Director On December 29, 2026, Todd Kantor resigned as a member of the board of directors (the \u201cBoard\u201d) of T1 Energy Inc., a Delaware corporation (the \u201cCompany\u201d), and from each committee of the Board on which he served, effective as of such date.",
+    "Officer change": "Appointment of Chief Operating Officer On December 30, 2026, the Board appointed David Seigler, the Company\u2019s Senior Vice President, Special Projects & Operations, as Chief Operating Officer of the Company, effective as of such date."
+   },
+   "d": "2026-12-31"
+  },
+  "0001493152-26-058947": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001493152-26-058937": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001104659-26-141746": {
+   "tags": [
+    "CFO change"
+   ],
+   "snips": {
+    "CFO change": "(the \u201cCompany\u201d) announced that Matthew Sobczyk had been appointed to serve as the Chief Financial Officer of the Company, effective as of the same date (the \u201cEffective Date\u201d)."
+   },
+   "d": "2026-12-31"
   }
  },
  "catalysts": {
@@ -176021,6 +173399,12 @@
      "d": "2026-12-28",
      "acc": "0001677703-26-000166",
      "link": "https://www.sec.gov/Archives/edgar/data/1677703/000167770326000166/0001677703-26-000166-index.htm"
+    },
+    {
+     "t": "Divestiture closed",
+     "d": "2026-12-31",
+     "acc": "0001677703-26-000172",
+     "link": "https://www.sec.gov/Archives/edgar/data/1677703/000167770326000172/0001677703-26-000172-index.htm"
     }
    ],
    "n": 6,
@@ -177661,6 +175045,12 @@
      "d": "2026-12-29",
      "acc": "0001753926-26-002511",
      "link": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002511/0001753926-26-002511-index.htm"
+    },
+    {
+     "t": "Strategic review",
+     "d": "2026-12-31",
+     "acc": "0001753926-26-002554",
+     "link": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002554/0001753926-26-002554-index.htm"
     }
    ],
    "n": 2,
@@ -179047,6 +176437,12 @@
      "d": "2026-12-30",
      "acc": "0001753926-26-002532",
      "link": "https://www.sec.gov/Archives/edgar/data/1266806/000175392626002532/0001753926-26-002532-index.htm"
+    },
+    {
+     "t": "Strategic review",
+     "d": "2026-12-31",
+     "acc": "0001753926-26-002556",
+     "link": "https://www.sec.gov/Archives/edgar/data/1266806/000175392626002556/0001753926-26-002556-index.htm"
     }
    ],
    "n": 2,
@@ -179133,6 +176529,24 @@
     "issuer": "AgomAb Therapeutics NV",
     "ticker": "AGMB",
     "link": "https://www.sec.gov/Archives/edgar/data/2020932/000144582626000023/0001445826-26-000023-index.htm"
+   },
+   {
+    "acc": "0001445826-26-000025",
+    "key": "0001445826",
+    "owner": "Epstein David R",
+    "role": "Director",
+    "insider": true,
+    "d": "2026-12-28",
+    "filed": "2026-12-31T07:43:57-05:00",
+    "usd": 25500,
+    "shares": 5000.0,
+    "price": 5.1,
+    "pct_added": 7.1,
+    "new_position": false,
+    "plan": false,
+    "issuer": "AgomAb Therapeutics NV",
+    "ticker": "AGMB",
+    "link": "https://www.sec.gov/Archives/edgar/data/2020932/000144582626000025/0001445826-26-000025-index.htm"
    }
   ],
   "0001729173": [
@@ -180135,6 +177549,24 @@
     "issuer": "OBOOK HOLDINGS INC.",
     "ticker": "OWLS",
     "link": "https://www.sec.gov/Archives/edgar/data/2025416/000210933726000027/0002109337-26-000027-index.htm"
+   },
+   {
+    "acc": "0002114106-26-000004",
+    "key": "0002114106",
+    "owner": "HSIEH CHUNG HAN",
+    "role": "Chief Technology Officer, Director",
+    "insider": true,
+    "d": "2026-12-30",
+    "filed": "2026-12-31T09:52:26-05:00",
+    "usd": 546,
+    "shares": 1000.0,
+    "price": 0.5455,
+    "pct_added": 0.5,
+    "new_position": false,
+    "plan": false,
+    "issuer": "OBOOK HOLDINGS INC.",
+    "ticker": "OWLS",
+    "link": "https://www.sec.gov/Archives/edgar/data/2025416/000211410626000004/0002114106-26-000004-index.htm"
    }
   ],
   "0001782303": [
@@ -189859,6 +187291,24 @@
     "issuer": "FIRST KEYSTONE CORP",
     "ticker": "FKYS",
     "link": "https://www.sec.gov/Archives/edgar/data/737875/000173977426000004/0001739774-26-000004-index.htm"
+   },
+   {
+    "acc": "0001928835-26-000003",
+    "key": "0001928835",
+    "owner": "Jones Jack W.",
+    "role": "President & CEO, Director",
+    "insider": true,
+    "d": "2026-12-31",
+    "filed": "2026-12-31T12:30:17-05:00",
+    "usd": 9390,
+    "shares": 500.0,
+    "price": 18.78,
+    "pct_added": 31.2,
+    "new_position": false,
+    "plan": false,
+    "issuer": "FIRST KEYSTONE CORP",
+    "ticker": "FKYS",
+    "link": "https://www.sec.gov/Archives/edgar/data/737875/000192883526000003/0001928835-26-000003-index.htm"
    }
   ],
   "0001104038": [
@@ -208847,6 +206297,24 @@
     "issuer": "17 Education & Technology Group Inc.",
     "ticker": "YQ",
     "link": "https://www.sec.gov/Archives/edgar/data/1821468/000119312526514068/0001193125-26-514068-index.htm"
+   },
+   {
+    "acc": "0001193125-26-515831",
+    "key": "0001843196",
+    "owner": "Liu Chang",
+    "role": "Chief Executive Officer, Director",
+    "insider": true,
+    "d": "2026-12-30",
+    "filed": "2026-12-31T09:03:15-05:00",
+    "usd": 8104,
+    "shares": 3847.0,
+    "price": 2.1067,
+    "pct_added": 3.0,
+    "new_position": false,
+    "plan": true,
+    "issuer": "17 Education & Technology Group Inc.",
+    "ticker": "YQ",
+    "link": "https://www.sec.gov/Archives/edgar/data/1821468/000119312526515831/0001193125-26-515831-index.htm"
    }
   ],
   "0001619762": [
@@ -209827,6 +207295,24 @@
     "issuer": "Pyxis Oncology, Inc.",
     "ticker": "PYXS",
     "link": "https://www.sec.gov/Archives/edgar/data/1782223/000091957426008574/0000919574-26-008574-index.htm"
+   },
+   {
+    "acc": "0000919574-26-008665",
+    "key": "0002039349",
+    "owner": "GordonMD Global Investments LP + 3 related",
+    "role": "10% owner",
+    "insider": false,
+    "d": "2026-12-29",
+    "filed": "2026-12-31T12:43:34-05:00",
+    "usd": 199206,
+    "shares": 95000.0,
+    "price": 2.0969,
+    "pct_added": 0.6,
+    "new_position": false,
+    "plan": false,
+    "issuer": "Pyxis Oncology, Inc.",
+    "ticker": "PYXS",
+    "link": "https://www.sec.gov/Archives/edgar/data/1782223/000091957426008665/0000919574-26-008665-index.htm"
    }
   ],
   "0001611842": [
@@ -211465,75 +208951,6 @@
   ]
  },
  "seen4": {
-  "0001041061-26-000230": "2026-12-21T15:40:17.261214+00:00",
-  "0001104659-26-139470": "2026-12-21T15:40:17.261214+00:00",
-  "0002116899-26-000004": "2026-12-21T15:40:17.261214+00:00",
-  "0001104659-26-139467": "2026-12-21T15:40:17.261214+00:00",
-  "0001104659-26-139465": "2026-12-21T15:40:17.261214+00:00",
-  "0002116938-26-000006": "2026-12-21T15:40:17.261214+00:00",
-  "0001104659-26-139464": "2026-12-21T15:40:17.261214+00:00",
-  "0001104659-26-139463": "2026-12-21T15:40:17.261214+00:00",
-  "0002116619-26-000004": "2026-12-21T15:40:17.261214+00:00",
-  "0002116435-26-000006": "2026-12-21T15:40:17.261214+00:00",
-  "0001104659-26-139462": "2026-12-21T15:40:17.261214+00:00",
-  "0001193125-26-504574": "2026-12-21T15:40:17.261214+00:00",
-  "0001003078-26-000147": "2026-12-21T15:40:17.261214+00:00",
-  "0001628280-26-080564": "2026-12-21T15:40:17.261214+00:00",
-  "0001041061-26-000229": "2026-12-21T15:40:17.261214+00:00",
-  "0001193125-26-504534": "2026-12-21T15:40:17.261214+00:00",
-  "0001193125-26-504515": "2026-12-21T15:40:17.261214+00:00",
-  "0001193125-26-504513": "2026-12-21T15:40:17.261214+00:00",
-  "0001193125-26-504511": "2026-12-21T15:40:17.261214+00:00",
-  "0001193125-26-504509": "2026-12-21T15:40:17.261214+00:00",
-  "0001193125-26-504508": "2026-12-21T15:40:17.261214+00:00",
-  "0001193125-26-504507": "2026-12-21T15:40:17.261214+00:00",
-  "0001193125-26-504505": "2026-12-21T15:40:17.261214+00:00",
-  "0001193125-26-504502": "2026-12-21T15:40:17.261214+00:00",
-  "0001202557-26-000015": "2026-12-21T15:40:17.261214+00:00",
-  "0001388144-26-000004": "2026-12-21T15:40:17.261214+00:00",
-  "0001388249-26-000004": "2026-12-21T15:40:17.261214+00:00",
-  "0001306565-26-000004": "2026-12-21T15:40:17.261214+00:00",
-  "0001434851-26-000010": "2026-12-21T15:40:17.261214+00:00",
-  "0001850133-26-000008": "2026-12-21T15:40:17.261214+00:00",
-  "0001493152-26-057584": "2026-12-21T15:40:17.261214+00:00",
-  "0001493152-26-057583": "2026-12-21T15:40:17.261214+00:00",
-  "0001140361-26-048942": "2026-12-21T15:40:17.261214+00:00",
-  "0001628280-26-080549": "2026-12-21T15:40:17.261214+00:00",
-  "0001628280-26-080546": "2026-12-21T15:40:17.261214+00:00",
-  "0001823529-26-000274": "2026-12-21T15:40:17.261214+00:00",
-  "0001823529-26-000273": "2026-12-21T15:40:17.261214+00:00",
-  "0001823529-26-000272": "2026-12-21T15:40:17.261214+00:00",
-  "0001823529-26-000271": "2026-12-21T15:40:17.261214+00:00",
-  "0001823529-26-000270": "2026-12-21T15:40:17.261214+00:00",
-  "0001823529-26-000269": "2026-12-21T15:40:17.261214+00:00",
-  "0001823529-26-000268": "2026-12-21T15:40:17.261214+00:00",
-  "0001823529-26-000267": "2026-12-21T15:40:17.261214+00:00",
-  "0001823529-26-000266": "2026-12-21T15:40:17.261214+00:00",
-  "0001823529-26-000265": "2026-12-21T15:40:17.261214+00:00",
-  "0001823529-26-000264": "2026-12-21T15:40:17.261214+00:00",
-  "0001823529-26-000263": "2026-12-21T15:40:17.261214+00:00",
-  "0001823529-26-000262": "2026-12-21T15:40:17.261214+00:00",
-  "0001823529-26-000261": "2026-12-21T15:40:17.261214+00:00",
-  "0001104659-26-139394": "2026-12-21T15:40:17.261214+00:00",
-  "0001104659-26-139392": "2026-12-21T15:40:17.261214+00:00",
-  "0001104659-26-139386": "2026-12-21T15:40:17.261214+00:00",
-  "0001753926-26-002460": "2026-12-21T15:40:17.261214+00:00",
-  "0001193125-26-504272": "2026-12-21T15:40:17.261214+00:00",
-  "0001193125-26-504249": "2026-12-21T15:40:17.261214+00:00",
-  "0001215588-26-000006": "2026-12-21T15:40:17.261214+00:00",
-  "0001797543-26-000008": "2026-12-21T15:40:17.261214+00:00",
-  "0001976408-26-001063": "2026-12-21T15:40:17.261214+00:00",
-  "0001171843-26-008187": "2026-12-21T15:40:17.261214+00:00",
-  "0001976408-26-001062": "2026-12-21T15:40:17.261214+00:00",
-  "0001712648-26-000019": "2026-12-21T15:40:17.261214+00:00",
-  "0001976408-26-001061": "2026-12-21T15:40:17.261214+00:00",
-  "0001437749-26-040376": "2026-12-21T15:40:17.261214+00:00",
-  "0001193125-26-503770": "2026-12-21T15:40:17.261214+00:00",
-  "0001193125-26-503752": "2026-12-21T15:40:17.261214+00:00",
-  "0001213900-26-131091": "2026-12-21T15:40:17.261214+00:00",
-  "0001178913-26-005790": "2026-12-21T15:40:17.261214+00:00",
-  "0001104659-26-139292": "2026-12-21T15:40:17.261214+00:00",
-  "0001550550-26-000003": "2026-12-21T15:40:17.261214+00:00",
   "0000899140-26-001449": "2026-12-21T23:04:40.671441+00:00",
   "0000899140-26-001448": "2026-12-21T23:04:40.671441+00:00",
   "0001008886-26-000272": "2026-12-21T23:04:40.671441+00:00",
@@ -214187,7 +211604,53 @@
   "0001213900-26-134187": "2026-12-31T09:32:25.245424+00:00",
   "0001193125-26-515642": "2026-12-31T09:32:25.245424+00:00",
   "0001193125-26-515641": "2026-12-31T09:32:25.245424+00:00",
-  "0002144747-26-000004": "2026-12-31T09:32:25.245424+00:00"
+  "0002144747-26-000004": "2026-12-31T09:32:25.245424+00:00",
+  "0000919574-26-008665": "2026-12-31T17:56:36.698647+00:00",
+  "0001840036-26-000005": "2026-12-31T17:56:36.698647+00:00",
+  "0000892712-26-000409": "2026-12-31T17:56:36.698647+00:00",
+  "0001928835-26-000003": "2026-12-31T17:56:36.698647+00:00",
+  "0002050921-26-000002": "2026-12-31T17:56:36.698647+00:00",
+  "0001493152-26-058986": "2026-12-31T17:56:36.698647+00:00",
+  "0001493152-26-058985": "2026-12-31T17:56:36.698647+00:00",
+  "0001215315-26-000056": "2026-12-31T17:56:36.698647+00:00",
+  "0001968243-26-000064": "2026-12-31T17:56:36.698647+00:00",
+  "0001750052-26-000062": "2026-12-31T17:56:36.698647+00:00",
+  "0001578926-26-000060": "2026-12-31T17:56:36.698647+00:00",
+  "0002111103-26-000053": "2026-12-31T17:56:36.698647+00:00",
+  "0001750240-26-000007": "2026-12-31T17:56:36.698647+00:00",
+  "0001950027-26-000063": "2026-12-31T17:56:36.698647+00:00",
+  "0001760581-26-000093": "2026-12-31T17:56:36.698647+00:00",
+  "0001193125-26-515935": "2026-12-31T17:56:36.698647+00:00",
+  "0001976408-26-001091": "2026-12-31T17:56:36.698647+00:00",
+  "0001649989-26-000018": "2026-12-31T17:56:36.698647+00:00",
+  "0002114106-26-000004": "2026-12-31T17:56:36.698647+00:00",
+  "0001216704-26-000006": "2026-12-31T17:56:36.698647+00:00",
+  "0001194455-26-000017": "2026-12-31T17:56:36.698647+00:00",
+  "0001737206-26-000009": "2026-12-31T17:56:36.698647+00:00",
+  "0001498935-26-000008": "2026-12-31T17:56:36.698647+00:00",
+  "0001184258-26-000006": "2026-12-31T17:56:36.698647+00:00",
+  "0001988737-26-000006": "2026-12-31T17:56:36.698647+00:00",
+  "0001509370-26-000010": "2026-12-31T17:56:36.698647+00:00",
+  "0001160193-26-000006": "2026-12-31T17:56:36.698647+00:00",
+  "0001207928-26-000013": "2026-12-31T17:56:36.698647+00:00",
+  "0001493152-26-058979": "2026-12-31T17:56:36.698647+00:00",
+  "0002051485-26-000010": "2026-12-31T17:56:36.698647+00:00",
+  "0001193125-26-515831": "2026-12-31T17:56:36.698647+00:00",
+  "0001628280-26-081531": "2026-12-31T17:56:36.698647+00:00",
+  "0001104659-26-141856": "2026-12-31T17:56:36.698647+00:00",
+  "0001962944-26-000011": "2026-12-31T17:56:36.698647+00:00",
+  "0001104659-26-141854": "2026-12-31T17:56:36.698647+00:00",
+  "0001493152-26-058966": "2026-12-31T17:56:36.698647+00:00",
+  "0001493152-26-058965": "2026-12-31T17:56:36.698647+00:00",
+  "0001969473-26-000004": "2026-12-31T17:56:36.698647+00:00",
+  "0001445826-26-000025": "2026-12-31T17:56:36.698647+00:00",
+  "0001649989-26-000017": "2026-12-31T17:56:36.698647+00:00",
+  "0001213900-26-134252": "2026-12-31T17:56:36.698647+00:00",
+  "0001213900-26-134250": "2026-12-31T17:56:36.698647+00:00",
+  "0001104659-26-141818": "2026-12-31T17:56:36.698647+00:00",
+  "0001104659-26-141810": "2026-12-31T17:56:36.698647+00:00",
+  "0001493152-26-058945": "2026-12-31T17:56:36.698647+00:00",
+  "0001178913-26-005946": "2026-12-31T17:56:36.698647+00:00"
  },
  "f4_index": {
   "2026-12-21": "done",
@@ -226784,6 +224247,9 @@
   "0001376474-26-000771": "2026-12-30T23:42:18.373971+00:00",
   "0001193125-26-515307": "2026-12-30T23:42:18.373971+00:00",
   "0002093375-26-000021": "2026-12-30T23:42:18.373971+00:00",
-  "0001477932-26-007807": "2026-12-30T23:42:18.373971+00:00"
+  "0001477932-26-007807": "2026-12-30T23:42:18.373971+00:00",
+  "0001940243-26-000028": "2026-12-31T17:56:36.698647+00:00",
+  "0001376474-26-000772": "2026-12-31T17:56:36.698647+00:00",
+  "0001213900-26-134171": "2026-12-31T17:56:36.698647+00:00"
  }
 }
