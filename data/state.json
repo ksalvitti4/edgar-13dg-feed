@@ -1,1925 +1,5 @@
 {
  "kept": {
-  "0001753926-26-002162": {
-   "acc": "0001753926-26-002162",
-   "form": "SCHEDULE 13D",
-   "link": "https://www.sec.gov/Archives/edgar/data/1603978/000175392626002162/0001753926-26-002162-index.htm",
-   "updated": "2026-11-16T21:52:53-05:00",
-   "filers": [
-    "UNIVEST SECURITIES, LLC"
-   ],
-   "filer_ciks": [
-    "0000920097"
-   ],
-   "issuer": "AQUABOUNTY TECHNOLOGIES INC",
-   "issuer_cik": "0001603978",
-   "ticker": "AQB",
-   "group": "13D",
-   "cap": 10660146.122195184,
-   "cap_src": "yahoo",
-   "pct": 10.7,
-   "event_date": "04/07/2026"
-  },
-  "0001193125-26-464271": {
-   "acc": "0001193125-26-464271",
-   "form": "SCHEDULE 13D/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1227636/000119312526464271/0001193125-26-464271-index.htm",
-   "updated": "2026-11-16T21:26:19-05:00",
-   "filers": [
-    "Madryn Asset Management, LP"
-   ],
-   "filer_ciks": [
-    "0001787423"
-   ],
-   "issuer": "Neuronetics, Inc.",
-   "issuer_cik": "0001227636",
-   "ticker": "STIM",
-   "group": "13D",
-   "cap": 120597888.75,
-   "cap_src": "yahoo",
-   "pct": 21.6,
-   "event_date": "11/12/2026"
-  },
-  "0000950142-26-003080": {
-   "acc": "0000950142-26-003080",
-   "form": "SCHEDULE 13D",
-   "link": "https://www.sec.gov/Archives/edgar/data/352955/000095014226003080/0000950142-26-003080-index.htm",
-   "updated": "2026-11-16T19:45:23-05:00",
-   "filers": [
-    "Jacobs Private Equity II, LLC"
-   ],
-   "filer_ciks": [
-    "0002003870"
-   ],
-   "issuer": "CKX LANDS, INC.",
-   "issuer_cik": "0000352955",
-   "ticker": "CKX",
-   "group": "13D",
-   "cap": 29790902.259923935,
-   "cap_src": "yahoo",
-   "pct": 10.3,
-   "event_date": "11/08/2026"
-  },
-  "0000950103-26-017580": {
-   "acc": "0000950103-26-017580",
-   "form": "SCHEDULE 13D/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1708055/000095010326017580/0000950103-26-017580-index.htm",
-   "updated": "2026-11-16T19:22:13-05:00",
-   "filers": [
-    "Swarth Investments Ltd."
-   ],
-   "filer_ciks": [
-    "0001805595"
-   ],
-   "issuer": "Ribbon Communications Inc.",
-   "issuer_cik": "0001708055",
-   "ticker": "RBBN",
-   "group": "13D",
-   "cap": 261593478.89493084,
-   "cap_src": "yahoo",
-   "pct": 15.7,
-   "event_date": "11/02/2026"
-  },
-  "0001008886-26-000244": {
-   "acc": "0001008886-26-000244",
-   "form": "SCHEDULE 13D/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/928658/000100888626000244/0001008886-26-000244-index.htm",
-   "updated": "2026-11-16T18:33:10-05:00",
-   "filers": [
-    "PARKER DAVID R & JACQUELINE F"
-   ],
-   "filer_ciks": [
-    "0001078819"
-   ],
-   "issuer": "COVENANT LOGISTICS GROUP, INC.",
-   "issuer_cik": "0000928658",
-   "ticker": "CVLG",
-   "group": "13D",
-   "cap": 841748627.4172058,
-   "cap_src": "yahoo",
-   "pct": 28.9,
-   "event_date": "11/12/2026"
-  },
-  "0001493152-26-052644": {
-   "acc": "0001493152-26-052644",
-   "form": "SCHEDULE 13D/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2076163/000149315226052644/0001493152-26-052644-index.htm",
-   "updated": "2026-11-16T18:01:37-05:00",
-   "filers": [
-    "Pompliano Anthony John III"
-   ],
-   "filer_ciks": [
-    "0002067990"
-   ],
-   "issuer": "Silvia, Inc.",
-   "issuer_cik": "0002076163",
-   "ticker": "SVIA",
-   "group": "13D",
-   "cap": 184548331.90992475,
-   "cap_src": "yahoo",
-   "pct": 20.0,
-   "event_date": "11/12/2026"
-  },
-  "0000919574-26-008157": {
-   "acc": "0000919574-26-008157",
-   "form": "SCHEDULE 13D",
-   "link": "https://www.sec.gov/Archives/edgar/data/1999001/000091957426008157/0000919574-26-008157-index.htm",
-   "updated": "2026-11-16T18:01:33-05:00",
-   "filers": [
-    "H PARTNERS MANAGEMENT, LLC"
-   ],
-   "filer_ciks": [
-    "0001364412"
-   ],
-   "issuer": "Six Flags Entertainment Corporation/NEW",
-   "issuer_cik": "0001999001",
-   "ticker": "FUN",
-   "group": "13D",
-   "cap": 1187816986.6847105,
-   "cap_src": "yahoo",
-   "pct": 7.2,
-   "event_date": "11/06/2026"
-  },
-  "0001104659-26-128741": {
-   "acc": "0001104659-26-128741",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1840233/000110465926128741/0001104659-26-128741-index.htm",
-   "updated": "2026-11-16T21:56:34-05:00",
-   "filers": [
-    "ADAR1 Capital Management, LLC"
-   ],
-   "filer_ciks": [
-    "0001940272"
-   ],
-   "issuer": "Xilio Therapeutics, Inc.",
-   "issuer_cik": "0001840233",
-   "ticker": "XLO",
-   "group": "13G",
-   "cap": 54392660.05265236,
-   "cap_src": "yahoo",
-   "pct": 9.3,
-   "event_date": "09/30/2025"
-  },
-  "0001104659-26-128739": {
-   "acc": "0001104659-26-128739",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1444192/000110465926128739/0001104659-26-128739-index.htm",
-   "updated": "2026-11-16T21:55:04-05:00",
-   "filers": [
-    "ADAR1 Capital Management, LLC"
-   ],
-   "filer_ciks": [
-    "0001940272"
-   ],
-   "issuer": "Grace Therapeutics, Inc.",
-   "issuer_cik": "0001444192",
-   "ticker": "GRCE",
-   "group": "13G",
-   "cap": 39442368.75,
-   "cap_src": "yahoo",
-   "pct": 9.9,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128738": {
-   "acc": "0001104659-26-128738",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2017526/000110465926128738/0001104659-26-128738-index.htm",
-   "updated": "2026-11-16T21:54:27-05:00",
-   "filers": [
-    "ADAR1 Capital Management, LLC"
-   ],
-   "filer_ciks": [
-    "0001940272"
-   ],
-   "issuer": "Freenome, Inc.",
-   "issuer_cik": "0002017526",
-   "ticker": "FRNM",
-   "group": "13G",
-   "cap": 1125044663.0536957,
-   "cap_src": "yahoo",
-   "pct": 1.5,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128737": {
-   "acc": "0001104659-26-128737",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/2147219/000110465926128737/0001104659-26-128737-index.htm",
-   "updated": "2026-11-16T21:54:18-05:00",
-   "filers": [
-    "ADAR1 Capital Management, LLC"
-   ],
-   "filer_ciks": [
-    "0001940272"
-   ],
-   "issuer": "Rainier Acquisition Corp",
-   "issuer_cik": "0002147219",
-   "ticker": "RNAQ",
-   "group": "13G",
-   "cap": 109592875.0,
-   "cap_src": "yahoo",
-   "pct": 8.4,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128736": {
-   "acc": "0001104659-26-128736",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1566044/000110465926128736/0001104659-26-128736-index.htm",
-   "updated": "2026-11-16T21:53:52-05:00",
-   "filers": [
-    "ADAR1 Capital Management, LLC"
-   ],
-   "filer_ciks": [
-    "0001940272"
-   ],
-   "issuer": "Yarrow Bioscience, Inc.",
-   "issuer_cik": "0001566044",
-   "ticker": "YARW",
-   "group": "13G",
-   "cap": 174689374.22566795,
-   "cap_src": "yahoo",
-   "pct": 2.5,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128735": {
-   "acc": "0001104659-26-128735",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2118032/000110465926128735/0001104659-26-128735-index.htm",
-   "updated": "2026-11-16T21:53:12-05:00",
-   "filers": [
-    "ADAR1 Capital Management, LLC"
-   ],
-   "filer_ciks": [
-    "0001940272"
-   ],
-   "issuer": "Research Alliance Corp III",
-   "issuer_cik": "0002118032",
-   "ticker": "RACC",
-   "group": "13G",
-   "cap": 92077112.43875599,
-   "cap_src": "yahoo",
-   "pct": 9.9,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128734": {
-   "acc": "0001104659-26-128734",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/34956/000110465926128734/0001104659-26-128734-index.htm",
-   "updated": "2026-11-16T21:53:08-05:00",
-   "filers": [
-    "ADAR1 Capital Management, LLC"
-   ],
-   "filer_ciks": [
-    "0001940272"
-   ],
-   "issuer": "TENAX THERAPEUTICS, INC.",
-   "issuer_cik": "0000034956",
-   "ticker": "TENX",
-   "group": "13G",
-   "cap": 75590502.16005707,
-   "cap_src": "yahoo",
-   "pct": 16.4,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128733": {
-   "acc": "0001104659-26-128733",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2112446/000110465926128733/0001104659-26-128733-index.htm",
-   "updated": "2026-11-16T21:52:12-05:00",
-   "filers": [
-    "ADAR1 Capital Management, LLC"
-   ],
-   "filer_ciks": [
-    "0001940272"
-   ],
-   "issuer": "JATT II Acquisition Corp.",
-   "issuer_cik": "0002112446",
-   "ticker": "JATT",
-   "group": "13G",
-   "cap": 79559998.51226807,
-   "cap_src": "yahoo",
-   "pct": 8.8,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128729": {
-   "acc": "0001104659-26-128729",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1177648/000110465926128729/0001104659-26-128729-index.htm",
-   "updated": "2026-11-16T21:40:43-05:00",
-   "filers": [
-    "ADAR1 Capital Management, LLC"
-   ],
-   "filer_ciks": [
-    "0001940272"
-   ],
-   "issuer": "ENANTA PHARMACEUTICALS INC",
-   "issuer_cik": "0001177648",
-   "ticker": "ENTA",
-   "group": "13G",
-   "cap": 310266316.81850433,
-   "cap_src": "yahoo",
-   "pct": 6.0,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128728": {
-   "acc": "0001104659-26-128728",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1680581/000110465926128728/0001104659-26-128728-index.htm",
-   "updated": "2026-11-16T21:39:51-05:00",
-   "filers": [
-    "ADAR1 Capital Management, LLC"
-   ],
-   "filer_ciks": [
-    "0001940272"
-   ],
-   "issuer": "Fulcrum Therapeutics, Inc.",
-   "issuer_cik": "0001680581",
-   "ticker": "FULC",
-   "group": "13G",
-   "cap": 281085568.64,
-   "cap_src": "yahoo",
-   "pct": 8.7,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128727": {
-   "acc": "0001104659-26-128727",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1075880/000110465926128727/0001104659-26-128727-index.htm",
-   "updated": "2026-11-16T21:39:09-05:00",
-   "filers": [
-    "ADAR1 Capital Management, LLC"
-   ],
-   "filer_ciks": [
-    "0001940272"
-   ],
-   "issuer": "KAZIA THERAPEUTICS LTD",
-   "issuer_cik": "0001075880",
-   "ticker": "KZIA",
-   "group": "13G",
-   "cap": 63990633.31024599,
-   "cap_src": "yahoo",
-   "pct": 6.2,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128726": {
-   "acc": "0001104659-26-128726",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/2137965/000110465926128726/0001104659-26-128726-index.htm",
-   "updated": "2026-11-16T21:38:23-05:00",
-   "filers": [
-    "ADAR1 Capital Management, LLC"
-   ],
-   "filer_ciks": [
-    "0001940272"
-   ],
-   "issuer": "TCGX Acquisition Corp.",
-   "issuer_cik": "0002137965",
-   "ticker": "TCGX",
-   "group": "13G",
-   "cap": 113037500.0,
-   "cap_src": "yahoo",
-   "pct": 5.5,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128725": {
-   "acc": "0001104659-26-128725",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/2145659/000110465926128725/0001104659-26-128725-index.htm",
-   "updated": "2026-11-16T21:37:29-05:00",
-   "filers": [
-    "ADAR1 Capital Management, LLC"
-   ],
-   "filer_ciks": [
-    "0001940272"
-   ],
-   "issuer": "JATT III Acquisition Corp",
-   "issuer_cik": "0002145659",
-   "ticker": "JTTT",
-   "group": "13G",
-   "cap": 90627565.94467163,
-   "cap_src": "yahoo",
-   "pct": 5.1,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128724": {
-   "acc": "0001104659-26-128724",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/2137777/000110465926128724/0001104659-26-128724-index.htm",
-   "updated": "2026-11-16T21:36:06-05:00",
-   "filers": [
-    "ADAR1 Capital Management, LLC"
-   ],
-   "filer_ciks": [
-    "0001940272"
-   ],
-   "issuer": "Research Alliance Corp IV",
-   "issuer_cik": "0002137777",
-   "ticker": "RACD",
-   "group": "13G",
-   "cap": 94260757.31626797,
-   "cap_src": "yahoo",
-   "pct": 6.8,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128723": {
-   "acc": "0001104659-26-128723",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1501796/000110465926128723/0001104659-26-128723-index.htm",
-   "updated": "2026-11-16T21:33:24-05:00",
-   "filers": [
-    "ADAR1 Capital Management, LLC"
-   ],
-   "filer_ciks": [
-    "0001940272"
-   ],
-   "issuer": "Aura Biosciences, Inc.",
-   "issuer_cik": "0001501796",
-   "ticker": "AURA",
-   "group": "13G",
-   "cap": 751416438.6043425,
-   "cap_src": "yahoo",
-   "pct": 5.2,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128721": {
-   "acc": "0001104659-26-128721",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1055726/000110465926128721/0001104659-26-128721-index.htm",
-   "updated": "2026-11-16T21:31:49-05:00",
-   "filers": [
-    "ADAR1 Capital Management, LLC"
-   ],
-   "filer_ciks": [
-    "0001940272"
-   ],
-   "issuer": "INOVIO PHARMACEUTICALS, INC.",
-   "issuer_cik": "0001055726",
-   "ticker": "INO",
-   "group": "13G",
-   "cap": 262229633.1342559,
-   "cap_src": "yahoo",
-   "pct": 7.4,
-   "event_date": "06/30/2026"
-  },
-  "0001213900-26-121005": {
-   "acc": "0001213900-26-121005",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1339005/000121390026121005/0001213900-26-121005-index.htm",
-   "updated": "2026-11-16T21:13:03-05:00",
-   "filers": [
-    "Alumni Capital LP"
-   ],
-   "filer_ciks": [
-    "0001912606"
-   ],
-   "issuer": "FEMASYS INC",
-   "issuer_cik": "0001339005",
-   "ticker": "FEMY",
-   "group": "13G",
-   "cap": 11892537.980582833,
-   "cap_src": "yahoo",
-   "pct": 9.99,
-   "event_date": "09/30/2026"
-  },
-  "0001213900-26-121004": {
-   "acc": "0001213900-26-121004",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1527352/000121390026121004/0001213900-26-121004-index.htm",
-   "updated": "2026-11-16T21:11:37-05:00",
-   "filers": [
-    "Alumni Capital LP"
-   ],
-   "filer_ciks": [
-    "0001912606"
-   ],
-   "issuer": "Nexalin Technology, Inc.",
-   "issuer_cik": "0001527352",
-   "ticker": "NXL",
-   "group": "13G",
-   "cap": 1700903.3419203758,
-   "cap_src": "yahoo",
-   "pct": 9.99,
-   "event_date": "09/30/2026"
-  },
-  "0001213900-26-121000": {
-   "acc": "0001213900-26-121000",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1417926/000121390026121000/0001213900-26-121000-index.htm",
-   "updated": "2026-11-16T21:06:10-05:00",
-   "filers": [
-    "Alumni Capital LP"
-   ],
-   "filer_ciks": [
-    "0001912606"
-   ],
-   "issuer": "INVO Fertility, Inc.",
-   "issuer_cik": "0001417926",
-   "ticker": "IVF",
-   "group": "13G",
-   "cap": 2862818.5137581825,
-   "cap_src": "yahoo",
-   "pct": 9.99,
-   "event_date": "09/30/2026"
-  },
-  "0001062993-26-006139": {
-   "acc": "0001062993-26-006139",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1867102/000106299326006139/0001062993-26-006139-index.htm",
-   "updated": "2026-11-16T21:00:17-05:00",
-   "filers": [
-    "Saba Capital Management, L.P."
-   ],
-   "filer_ciks": [
-    "0001510281"
-   ],
-   "issuer": "Vertical Aerospace Ltd.",
-   "issuer_cik": "0001867102",
-   "ticker": "EVTL",
-   "group": "13G",
-   "cap": 65567591.994215965,
-   "cap_src": "yahoo",
-   "pct": 17.02,
-   "event_date": "09/30/2026"
-  },
-  "0001778253-26-000015": {
-   "acc": "0001778253-26-000015",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/911216/000177825326000015/0001778253-26-000015-index.htm",
-   "updated": "2026-11-16T20:58:16-05:00",
-   "filers": [
-    "Ikarian Capital, LLC"
-   ],
-   "filer_ciks": [
-    "0001778253"
-   ],
-   "issuer": "PALATIN TECHNOLOGIES INC",
-   "issuer_cik": "0000911216",
-   "ticker": "PTN",
-   "group": "13G",
-   "cap": 10917156.273812294,
-   "cap_src": "yahoo",
-   "pct": 6.9,
-   "event_date": "09/30/2026"
-  },
-  "0001062993-26-006137": {
-   "acc": "0001062993-26-006137",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/886043/000106299326006137/0001062993-26-006137-index.htm",
-   "updated": "2026-11-16T20:56:48-05:00",
-   "filers": [
-    "Saba Capital Management, L.P."
-   ],
-   "filer_ciks": [
-    "0001510281"
-   ],
-   "issuer": "WESTERN ASSET MANAGED MUNICIPALS FUND INC.",
-   "issuer_cik": "0000886043",
-   "ticker": "MMU",
-   "group": "13G",
-   "cap": 499356878.5392933,
-   "cap_src": "yahoo",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0001213900-26-120992": {
-   "acc": "0001213900-26-120992",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1088034/000121390026120992/0001213900-26-120992-index.htm",
-   "updated": "2026-11-16T20:56:30-05:00",
-   "filers": [
-    "National Services, Inc"
-   ],
-   "filer_ciks": [
-    "0001671550"
-   ],
-   "issuer": "Usio, Inc.",
-   "issuer_cik": "0001088034",
-   "ticker": "USIO",
-   "group": "13G",
-   "cap": 61312236.419623375,
-   "cap_src": "yahoo",
-   "pct": 0.03,
-   "event_date": "09/30/2026"
-  },
-  "0001778253-26-000013": {
-   "acc": "0001778253-26-000013",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1837607/000177825326000013/0001778253-26-000013-index.htm",
-   "updated": "2026-11-16T20:56:16-05:00",
-   "filers": [
-    "Ikarian Capital, LLC"
-   ],
-   "filer_ciks": [
-    "0001778253"
-   ],
-   "issuer": "AEON Biopharma, Inc.",
-   "issuer_cik": "0001837607",
-   "ticker": "AEON",
-   "group": "13G",
-   "cap": 10083900.00756085,
-   "cap_src": "yahoo",
-   "pct": 9.9,
-   "event_date": "09/30/2026"
-  },
-  "0001213900-26-120991": {
-   "acc": "0001213900-26-120991",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1088034/000121390026120991/0001213900-26-120991-index.htm",
-   "updated": "2026-11-16T20:55:57-05:00",
-   "filers": [
-    "WHITTIER TRUST CO"
-   ],
-   "filer_ciks": [
-    "0001137881"
-   ],
-   "issuer": "Usio, Inc.",
-   "issuer_cik": "0001088034",
-   "ticker": "USIO",
-   "group": "13G",
-   "cap": 61312236.419623375,
-   "cap_src": "yahoo",
-   "pct": 0.03,
-   "event_date": "09/30/2026"
-  },
-  "0001778253-26-000011": {
-   "acc": "0001778253-26-000011",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1661059/000177825326000011/0001778253-26-000011-index.htm",
-   "updated": "2026-11-16T20:53:44-05:00",
-   "filers": [
-    "Ikarian Capital, LLC"
-   ],
-   "filer_ciks": [
-    "0001778253"
-   ],
-   "issuer": "NextCure, Inc.",
-   "issuer_cik": "0001661059",
-   "ticker": "NXTC",
-   "group": "13G",
-   "cap": 30587872.853958607,
-   "cap_src": "yahoo",
-   "pct": 9.8,
-   "event_date": "09/30/2026"
-  },
-  "0001062993-26-006135": {
-   "acc": "0001062993-26-006135",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1826397/000106299326006135/0001062993-26-006135-index.htm",
-   "updated": "2026-11-16T20:51:55-05:00",
-   "filers": [
-    "Saba Capital Management, L.P."
-   ],
-   "filer_ciks": [
-    "0001510281"
-   ],
-   "issuer": "AVAX ONE TECHNOLOGY LTD.",
-   "issuer_cik": "0001826397",
-   "ticker": "AVX",
-   "group": "13G",
-   "cap": 34321175.47498703,
-   "cap_src": "yahoo",
-   "pct": 4.44,
-   "event_date": "09/30/2026"
-  },
-  "0001778253-26-000009": {
-   "acc": "0001778253-26-000009",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1662774/000177825326000009/0001778253-26-000009-index.htm",
-   "updated": "2026-11-16T20:51:37-05:00",
-   "filers": [
-    "Ikarian Capital, LLC"
-   ],
-   "filer_ciks": [
-    "0001778253"
-   ],
-   "issuer": "IRulya Therapeutics Inc.",
-   "issuer_cik": "0001662774",
-   "ticker": "IRLA",
-   "group": "13G",
-   "cap": 431490497.7286148,
-   "cap_src": "yahoo",
-   "pct": 2.3,
-   "event_date": "09/30/2026"
-  },
-  "0001778253-26-000007": {
-   "acc": "0001778253-26-000007",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1835268/000177825326000007/0001778253-26-000007-index.htm",
-   "updated": "2026-11-16T20:49:45-05:00",
-   "filers": [
-    "Ikarian Capital, LLC"
-   ],
-   "filer_ciks": [
-    "0001778253"
-   ],
-   "issuer": "Connect Biopharma Holdings Ltd",
-   "issuer_cik": "0001835268",
-   "ticker": "CNTB",
-   "group": "13G",
-   "cap": 40492481.10739887,
-   "cap_src": "yahoo",
-   "pct": 3.4,
-   "event_date": "09/30/2026"
-  },
-  "0001062993-26-006133": {
-   "acc": "0001062993-26-006133",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1953366/000106299326006133/0001062993-26-006133-index.htm",
-   "updated": "2026-11-16T20:47:41-05:00",
-   "filers": [
-    "Saba Capital Management, L.P."
-   ],
-   "filer_ciks": [
-    "0001510281"
-   ],
-   "issuer": "Star Holdings",
-   "issuer_cik": "0001953366",
-   "ticker": "STHO",
-   "group": "13G",
-   "cap": 93808865.7269001,
-   "cap_src": "yahoo",
-   "pct": 6.1,
-   "event_date": "09/30/2026"
-  },
-  "0002073679-26-000183": {
-   "acc": "0002073679-26-000183",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1835068/000207367926000183/0002073679-26-000183-index.htm",
-   "updated": "2026-11-16T20:47:33-05:00",
-   "filers": [
-    "Almitas Capital LLC"
-   ],
-   "filer_ciks": [
-    "0001596468"
-   ],
-   "issuer": "Nuveen Core Plus Impact Fund",
-   "issuer_cik": "0001835068",
-   "ticker": "NPCT",
-   "group": "13G",
-   "cap": 253619091.2246704,
-   "cap_src": "yahoo",
-   "pct": 0.0095,
-   "event_date": "09/30/2026"
-  },
-  "0001062993-26-006131": {
-   "acc": "0001062993-26-006131",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1756908/000106299326006131/0001062993-26-006131-index.htm",
-   "updated": "2026-11-16T20:37:04-05:00",
-   "filers": [
-    "Saba Capital Management, L.P."
-   ],
-   "filer_ciks": [
-    "0001510281"
-   ],
-   "issuer": "PIMCO Dynamic Income Strategy Fund",
-   "issuer_cik": "0001756908",
-   "ticker": "PDX",
-   "group": "13G",
-   "cap": 896821332.9439144,
-   "cap_src": "yahoo",
-   "pct": 14.14,
-   "event_date": "09/30/2026"
-  },
-  "0002073679-26-000182": {
-   "acc": "0002073679-26-000182",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/879535/000207367926000182/0002073679-26-000182-index.htm",
-   "updated": "2026-11-16T20:36:41-05:00",
-   "filers": [
-    "Almitas Capital LLC"
-   ],
-   "filer_ciks": [
-    "0001596468"
-   ],
-   "issuer": "DTF TAX-FREE INCOME 2028 TERM FUND INC",
-   "issuer_cik": "0000879535",
-   "ticker": "DTF",
-   "group": "13G",
-   "cap": 80207358.3973732,
-   "cap_src": "yahoo",
-   "pct": 4.7,
-   "event_date": "09/30/2026"
-  },
-  "0001493152-26-052664": {
-   "acc": "0001493152-26-052664",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1819794/000149315226052664/0001493152-26-052664-index.htm",
-   "updated": "2026-11-16T20:33:35-05:00",
-   "filers": [
-    "Roxy Capital Corp"
-   ],
-   "filer_ciks": [
-    "0002011636"
-   ],
-   "issuer": "Fusion Fuel Green PLC",
-   "issuer_cik": "0001819794",
-   "ticker": "HTOO",
-   "group": "13G",
-   "cap": 7441096.481680632,
-   "cap_src": "yahoo",
-   "pct": 9.99,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128698": {
-   "acc": "0001104659-26-128698",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1636651/000110465926128698/0001104659-26-128698-index.htm",
-   "updated": "2026-11-16T20:32:54-05:00",
-   "filers": [
-    "ADAR1 Capital Management, LLC"
-   ],
-   "filer_ciks": [
-    "0001940272"
-   ],
-   "issuer": "Ovid Therapeutics Inc.",
-   "issuer_cik": "0001636651",
-   "ticker": "OVID",
-   "group": "13G",
-   "cap": 452956611.5988779,
-   "cap_src": "yahoo",
-   "pct": 3.5,
-   "event_date": "09/30/2026"
-  },
-  "0001493152-26-052662": {
-   "acc": "0001493152-26-052662",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1819794/000149315226052662/0001493152-26-052662-index.htm",
-   "updated": "2026-11-16T20:31:21-05:00",
-   "filers": [
-    "Lipschitz Gregory"
-   ],
-   "filer_ciks": [
-    "0002044426"
-   ],
-   "issuer": "Fusion Fuel Green PLC",
-   "issuer_cik": "0001819794",
-   "ticker": "HTOO",
-   "group": "13G",
-   "cap": 7441096.481680632,
-   "cap_src": "yahoo",
-   "pct": 9.99,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128696": {
-   "acc": "0001104659-26-128696",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1755237/000110465926128696/0001104659-26-128696-index.htm",
-   "updated": "2026-11-16T20:29:41-05:00",
-   "filers": [
-    "ADAR1 Capital Management, LLC"
-   ],
-   "filer_ciks": [
-    "0001940272"
-   ],
-   "issuer": "Korsana Biosciences, Inc.",
-   "issuer_cik": "0001755237",
-   "ticker": "KRSA",
-   "group": "13G",
-   "cap": 1488291593.3381195,
-   "cap_src": "yahoo",
-   "pct": 0.1,
-   "event_date": "09/30/2026"
-  },
-  "0001062993-26-006128": {
-   "acc": "0001062993-26-006128",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1737995/000106299326006128/0001062993-26-006128-index.htm",
-   "updated": "2026-11-16T20:29:05-05:00",
-   "filers": [
-    "Saba Capital Management, L.P."
-   ],
-   "filer_ciks": [
-    "0001510281"
-   ],
-   "issuer": "SkyAI, Inc.",
-   "issuer_cik": "0001737995",
-   "ticker": "SKYA",
-   "group": "13G",
-   "cap": 107302354.55518222,
-   "cap_src": "yahoo",
-   "pct": 6.39,
-   "event_date": "09/30/2026"
-  },
-  "0001062993-26-006125": {
-   "acc": "0001062993-26-006125",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1867102/000106299326006125/0001062993-26-006125-index.htm",
-   "updated": "2026-11-16T20:24:47-05:00",
-   "filers": [
-    "Saba Capital Management, L.P."
-   ],
-   "filer_ciks": [
-    "0001510281"
-   ],
-   "issuer": "Vertical Aerospace Ltd.",
-   "issuer_cik": "0001867102",
-   "ticker": "EVTL",
-   "group": "13G",
-   "cap": 65567591.994215965,
-   "cap_src": "yahoo",
-   "pct": 17.02,
-   "event_date": "08/10/2026"
-  },
-  "0001104659-26-128694": {
-   "acc": "0001104659-26-128694",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1849380/000110465926128694/0001104659-26-128694-index.htm",
-   "updated": "2026-11-16T20:23:37-05:00",
-   "filers": [
-    "Off the Chain LP"
-   ],
-   "filer_ciks": [
-    "0001785414"
-   ],
-   "issuer": "OneMedNet Corp",
-   "issuer_cik": "0001849380",
-   "ticker": "ONMD",
-   "group": "13G",
-   "cap": 31104678.528800964,
-   "cap_src": "yahoo",
-   "pct": 0.5,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128689": {
-   "acc": "0001104659-26-128689",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/744452/000110465926128689/0001104659-26-128689-index.htm",
-   "updated": "2026-11-16T20:15:33-05:00",
-   "filers": [
-    "Off the Chain LP"
-   ],
-   "filer_ciks": [
-    "0001785414"
-   ],
-   "issuer": "BNB PLUS CORP.",
-   "issuer_cik": "0000744452",
-   "ticker": "BNBX",
-   "group": "13G",
-   "cap": 495777.82891850173,
-   "cap_src": "yahoo",
-   "pct": 9.9,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-464185": {
-   "acc": "0001193125-26-464185",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1095651/000119312526464185/0001193125-26-464185-index.htm",
-   "updated": "2026-11-16T20:14:09-05:00",
-   "filers": [
-    "MSD CAPITAL, L.P."
-   ],
-   "filer_ciks": [
-    "0001105497"
-   ],
-   "issuer": "Safehold Inc.",
-   "issuer_cik": "0001095651",
-   "ticker": "SAFE",
-   "group": "13G",
-   "cap": 673269679.470686,
-   "cap_src": "yahoo",
-   "pct": 4.6,
-   "event_date": "09/30/2026"
-  },
-  "0001062993-26-006120": {
-   "acc": "0001062993-26-006120",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2069856/000106299326006120/0001062993-26-006120-index.htm",
-   "updated": "2026-11-16T20:12:31-05:00",
-   "filers": [
-    "Saba Capital Management, L.P."
-   ],
-   "filer_ciks": [
-    "0001510281"
-   ],
-   "issuer": "HCM III ACQUISITION CORP.",
-   "issuer_cik": "0002069856",
-   "ticker": "HCMA",
-   "group": "13G",
-   "cap": 348802668.3672981,
-   "cap_src": "yahoo",
-   "pct": 10.21,
-   "event_date": "09/30/2026"
-  },
-  "0001062993-26-006118": {
-   "acc": "0001062993-26-006118",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/2016072/000106299326006118/0001062993-26-006118-index.htm",
-   "updated": "2026-11-16T20:07:36-05:00",
-   "filers": [
-    "Saba Capital Management, L.P."
-   ],
-   "filer_ciks": [
-    "0001510281"
-   ],
-   "issuer": "Velos Acquisition I Corp.",
-   "issuer_cik": "0002016072",
-   "ticker": "VLOS",
-   "group": "13G",
-   "cap": 251602104.66725826,
-   "cap_src": "yahoo",
-   "pct": 6.75,
-   "event_date": "09/30/2026"
-  },
-  "0001321655-26-000050": {
-   "acc": "0001321655-26-000050",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1936224/000132165526000050/0001321655-26-000050-index.htm",
-   "updated": "2026-11-16T20:00:52-05:00",
-   "filers": [
-    "Palantir Technologies Inc."
-   ],
-   "filer_ciks": [
-    "0001321655"
-   ],
-   "issuer": "SURF AIR MOBILITY INC.",
-   "issuer_cik": "0001936224",
-   "ticker": "SRFM",
-   "group": "13G",
-   "cap": 68120689.63678265,
-   "cap_src": "yahoo",
-   "pct": 8.5,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-464174": {
-   "acc": "0001193125-26-464174",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526464174/0001193125-26-464174-index.htm",
-   "updated": "2026-11-16T20:00:03-05:00",
-   "filers": [
-    "Cui Jingrong Jean"
-   ],
-   "filer_ciks": [
-    "0001772259"
-   ],
-   "issuer": "BlossomHill Therapeutics, Inc.",
-   "issuer_cik": "0001839970",
-   "ticker": "BLSM",
-   "group": "13G",
-   "cap": 471688049.56,
-   "cap_src": "yahoo",
-   "pct": 12.5,
-   "event_date": "09/30/2026"
-  },
-  "0000919574-26-008166": {
-   "acc": "0000919574-26-008166",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1966394/000091957426008166/0000919574-26-008166-index.htm",
-   "updated": "2026-11-16T19:53:48-05:00",
-   "filers": [
-    "TIEDEMANN ADVISORS, LLC"
-   ],
-   "filer_ciks": [
-    "0001483232"
-   ],
-   "issuer": "Fortress Net Lease REIT",
-   "issuer_cik": "0001966394",
-   "ticker": null,
-   "group": "13G",
-   "cap": 0.0,
-   "cap_src": "float",
-   "pct": 13.8,
-   "event_date": "09/30/2026"
-  },
-  "0000905148-26-005003": {
-   "acc": "0000905148-26-005003",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1822966/000090514826005003/0000905148-26-005003-index.htm",
-   "updated": "2026-11-16T19:44:59-05:00",
-   "filers": [
-    "Global X Management CO LLC"
-   ],
-   "filer_ciks": [
-    "0001432354"
-   ],
-   "issuer": "NUSCALE POWER Corp",
-   "issuer_cik": "0001822966",
-   "ticker": "SMR",
-   "group": "13G",
-   "cap": 1900806691.9427338,
-   "cap_src": "yahoo",
-   "pct": 5.61,
-   "event_date": "09/30/2026"
-  },
-  "0000905148-26-004992": {
-   "acc": "0000905148-26-004992",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1711570/000090514826004992/0000905148-26-004992-index.htm",
-   "updated": "2026-11-16T19:44:59-05:00",
-   "filers": [
-    "Global X Management CO LLC"
-   ],
-   "filer_ciks": [
-    "0001432354"
-   ],
-   "issuer": "Uranium Royalty Corp. /CA",
-   "issuer_cik": "0001711570",
-   "ticker": null,
-   "group": "13G",
-   "cap": null,
-   "cap_src": null,
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0000905148-26-004993": {
-   "acc": "0000905148-26-004993",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1631569/000090514826004993/0000905148-26-004993-index.htm",
-   "updated": "2026-11-16T19:44:59-05:00",
-   "filers": [
-    "Global X Management CO LLC"
-   ],
-   "filer_ciks": [
-    "0001432354"
-   ],
-   "issuer": "Community Healthcare Trust Inc",
-   "issuer_cik": "0001631569",
-   "ticker": "CHCT",
-   "group": "13G",
-   "cap": 423618498.84207726,
-   "cap_src": "yahoo",
-   "pct": 4.47,
-   "event_date": "09/30/2026"
-  },
-  "0000905148-26-004995": {
-   "acc": "0000905148-26-004995",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1621906/000090514826004995/0000905148-26-004995-index.htm",
-   "updated": "2026-11-16T19:44:59-05:00",
-   "filers": [
-    "Global X Management CO LLC"
-   ],
-   "filer_ciks": [
-    "0001432354"
-   ],
-   "issuer": "Western Uranium & Vanadium Corp.",
-   "issuer_cik": "0001621906",
-   "ticker": "WSTRF",
-   "group": "13G",
-   "cap": 17885673.11810422,
-   "cap_src": "yahoo",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0000905148-26-005000": {
-   "acc": "0000905148-26-005000",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1598428/000090514826005000/0000905148-26-005000-index.htm",
-   "updated": "2026-11-16T19:44:59-05:00",
-   "filers": [
-    "Global X Management CO LLC"
-   ],
-   "filer_ciks": [
-    "0001432354"
-   ],
-   "issuer": "Metallus Inc.",
-   "issuer_cik": "0001598428",
-   "ticker": "MTUS",
-   "group": "13G",
-   "cap": 682009546.1502342,
-   "cap_src": "yahoo",
-   "pct": 5.5,
-   "event_date": "09/30/2026"
-  },
-  "0000905148-26-005002": {
-   "acc": "0000905148-26-005002",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1001385/000090514826005002/0000905148-26-005002-index.htm",
-   "updated": "2026-11-16T19:44:59-05:00",
-   "filers": [
-    "Global X Management CO LLC"
-   ],
-   "filer_ciks": [
-    "0001432354"
-   ],
-   "issuer": "NWPX Infrastructure, Inc.",
-   "issuer_cik": "0001001385",
-   "ticker": "NWPX",
-   "group": "13G",
-   "cap": 833861837.9138794,
-   "cap_src": "yahoo",
-   "pct": 3.9,
-   "event_date": "09/30/2026"
-  },
-  "0000905148-26-004998": {
-   "acc": "0000905148-26-004998",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1084554/000090514826004998/0000905148-26-004998-index.htm",
-   "updated": "2026-11-16T19:44:59-05:00",
-   "filers": [
-    "Global X Management CO LLC"
-   ],
-   "filer_ciks": [
-    "0001432354"
-   ],
-   "issuer": "LIGHTBRIDGE Corp",
-   "issuer_cik": "0001084554",
-   "ticker": "LTBR",
-   "group": "13G",
-   "cap": 144203375.6690569,
-   "cap_src": "yahoo",
-   "pct": 6.13,
-   "event_date": "09/30/2026"
-  },
-  "0000905148-26-004997": {
-   "acc": "0000905148-26-004997",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/764401/000090514826004997/0000905148-26-004997-index.htm",
-   "updated": "2026-11-16T19:44:59-05:00",
-   "filers": [
-    "Global X Management CO LLC"
-   ],
-   "filer_ciks": [
-    "0001432354"
-   ],
-   "issuer": "INSTEEL INDUSTRIES INC",
-   "issuer_cik": "0000764401",
-   "ticker": "IIIN",
-   "group": "13G",
-   "cap": 526612472.2612152,
-   "cap_src": "yahoo",
-   "pct": 7.47,
-   "event_date": "09/30/2026"
-  },
-  "0000905148-26-004996": {
-   "acc": "0000905148-26-004996",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1005210/000090514826004996/0000905148-26-004996-index.htm",
-   "updated": "2026-11-16T19:44:59-05:00",
-   "filers": [
-    "Global X Management CO LLC"
-   ],
-   "filer_ciks": [
-    "0001432354"
-   ],
-   "issuer": "SUBURBAN PROPANE PARTNERS LP",
-   "issuer_cik": "0001005210",
-   "ticker": "SPH",
-   "group": "13G",
-   "cap": 1162796925.7690048,
-   "cap_src": "yahoo",
-   "pct": 7.5,
-   "event_date": "09/30/2026"
-  },
-  "0000905148-26-004994": {
-   "acc": "0000905148-26-004994",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1323468/000090514826004994/0000905148-26-004994-index.htm",
-   "updated": "2026-11-16T19:44:59-05:00",
-   "filers": [
-    "Global X Management CO LLC"
-   ],
-   "filer_ciks": [
-    "0001432354"
-   ],
-   "issuer": "GLOBAL PARTNERS LP",
-   "issuer_cik": "0001323468",
-   "ticker": "GLP",
-   "group": "13G",
-   "cap": 1498402243.894352,
-   "cap_src": "yahoo",
-   "pct": 6.72,
-   "event_date": "09/30/2026"
-  },
-  "0001493152-26-052654": {
-   "acc": "0001493152-26-052654",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1335105/000149315226052654/0001493152-26-052654-index.htm",
-   "updated": "2026-11-16T19:30:31-05:00",
-   "filers": [
-    "Pursglove Geordan Garrett"
-   ],
-   "filer_ciks": [
-    "0002073519"
-   ],
-   "issuer": "NOMAD POWER SOLUTIONS, INC.",
-   "issuer_cik": "0001335105",
-   "ticker": "NMAD",
-   "group": "13G",
-   "cap": 45082989.63224125,
-   "cap_src": "yahoo",
-   "pct": 9.77,
-   "event_date": "11/09/2026"
-  },
-  "0001193125-26-464136": {
-   "acc": "0001193125-26-464136",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1641614/000119312526464136/0001193125-26-464136-index.htm",
-   "updated": "2026-11-16T19:29:30-05:00",
-   "filers": [
-    "Parallel49 Equity, ULC"
-   ],
-   "filer_ciks": [
-    "0001655148"
-   ],
-   "issuer": "CPI Card Group Inc.",
-   "issuer_cik": "0001641614",
-   "ticker": "PMTS",
-   "group": "13G",
-   "cap": 295343886.7802124,
-   "cap_src": "yahoo",
-   "pct": 0.0,
-   "event_date": "09/14/2026"
-  },
-  "0001193125-26-464095": {
-   "acc": "0001193125-26-464095",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1755237/000119312526464095/0001193125-26-464095-index.htm",
-   "updated": "2026-11-16T19:16:08-05:00",
-   "filers": [
-    "TCG Crossover GP II, LLC"
-   ],
-   "filer_ciks": [
-    "0001969280"
-   ],
-   "issuer": "Korsana Biosciences, Inc.",
-   "issuer_cik": "0001755237",
-   "ticker": "KRSA",
-   "group": "13G",
-   "cap": 1488291593.3381195,
-   "cap_src": "yahoo",
-   "pct": 9.99,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-464080": {
-   "acc": "0001193125-26-464080",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1824893/000119312526464080/0001193125-26-464080-index.htm",
-   "updated": "2026-11-16T19:04:41-05:00",
-   "filers": [
-    "TCG Crossover GP II, LLC"
-   ],
-   "filer_ciks": [
-    "0001969280"
-   ],
-   "issuer": "Surrozen, Inc./DE",
-   "issuer_cik": "0001824893",
-   "ticker": "SRZN",
-   "group": "13G",
-   "cap": 553022113.1082001,
-   "cap_src": "yahoo",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-464051": {
-   "acc": "0001193125-26-464051",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1691082/000119312526464051/0001193125-26-464051-index.htm",
-   "updated": "2026-11-16T18:40:06-05:00",
-   "filers": [
-    "TCG Crossover GP II, LLC"
-   ],
-   "filer_ciks": [
-    "0001969280"
-   ],
-   "issuer": "LB PHARMACEUTICALS INC",
-   "issuer_cik": "0001691082",
-   "ticker": "LBRX",
-   "group": "13G",
-   "cap": 1391287143.920288,
-   "cap_src": "yahoo",
-   "pct": 2.4,
-   "event_date": "09/30/2026"
-  },
-  "0002108573-26-000003": {
-   "acc": "0002108573-26-000003",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1738758/000210857326000003/0002108573-26-000003-index.htm",
-   "updated": "2026-11-16T18:36:48-05:00",
-   "filers": [
-    "Brueckner Frank Ulrich"
-   ],
-   "filer_ciks": [
-    "0002108573"
-   ],
-   "issuer": "Cheer Holding, Inc.",
-   "issuer_cik": "0001738758",
-   "ticker": "CHR",
-   "group": "13G",
-   "cap": 2837998.2194719315,
-   "cap_src": "yahoo",
-   "pct": 10.3,
-   "event_date": "10/09/2026"
-  },
-  "0001062993-26-006104": {
-   "acc": "0001062993-26-006104",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/95953/000106299326006104/0001062993-26-006104-index.htm",
-   "updated": "2026-11-16T18:32:51-05:00",
-   "filers": [
-    "Pinnacle Family Office Investments L.P."
-   ],
-   "filer_ciks": [
-    "0001542604"
-   ],
-   "issuer": "ASCENT INDUSTRIES CO.",
-   "issuer_cik": "0000095953",
-   "ticker": "ACNT",
-   "group": "13G",
-   "cap": 115292812.25104046,
-   "cap_src": "yahoo",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-464039": {
-   "acc": "0001193125-26-464039",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/2137965/000119312526464039/0001193125-26-464039-index.htm",
-   "updated": "2026-11-16T18:32:41-05:00",
-   "filers": [
-    "TCGX Sponsor, LLC"
-   ],
-   "filer_ciks": [
-    "0002138016"
-   ],
-   "issuer": "TCGX Acquisition Corp.",
-   "issuer_cik": "0002137965",
-   "ticker": "TCGX",
-   "group": "13G",
-   "cap": 113037500.0,
-   "cap_src": "yahoo",
-   "pct": 22.3,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-464037": {
-   "acc": "0001193125-26-464037",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1326190/000119312526464037/0001193125-26-464037-index.htm",
-   "updated": "2026-11-16T18:31:30-05:00",
-   "filers": [
-    "TCG Crossover GP II, LLC"
-   ],
-   "filer_ciks": [
-    "0001969280"
-   ],
-   "issuer": "Altimmune, Inc.",
-   "issuer_cik": "0001326190",
-   "ticker": "ALT",
-   "group": "13G",
-   "cap": 303559532.4255023,
-   "cap_src": "yahoo",
-   "pct": 4.9,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-464034": {
-   "acc": "0001193125-26-464034",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1098972/000119312526464034/0001193125-26-464034-index.htm",
-   "updated": "2026-11-16T18:30:22-05:00",
-   "filers": [
-    "TCG Crossover GP III, LLC"
-   ],
-   "filer_ciks": [
-    "0002062816"
-   ],
-   "issuer": "AGENUS INC",
-   "issuer_cik": "0001098972",
-   "ticker": "AGEN",
-   "group": "13G",
-   "cap": 304509013.1630087,
-   "cap_src": "yahoo",
-   "pct": 9.99,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-464030": {
-   "acc": "0001193125-26-464030",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1826457/000119312526464030/0001193125-26-464030-index.htm",
-   "updated": "2026-11-16T18:27:26-05:00",
-   "filers": [
-    "TCG Crossover GP II, LLC"
-   ],
-   "filer_ciks": [
-    "0001969280"
-   ],
-   "issuer": "Monte Rosa Therapeutics, Inc.",
-   "issuer_cik": "0001826457",
-   "ticker": "GLUE",
-   "group": "13G",
-   "cap": 782723077.0013466,
-   "cap_src": "yahoo",
-   "pct": 4.4,
-   "event_date": "09/30/2026"
-  },
-  "0000947871-26-001037": {
-   "acc": "0000947871-26-001037",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1907108/000094787126001037/0000947871-26-001037-index.htm",
-   "updated": "2026-11-16T18:25:40-05:00",
-   "filers": [
-    "ORBIMED ADVISORS LLC"
-   ],
-   "filer_ciks": [
-    "0001055951"
-   ],
-   "issuer": "Lexeo Therapeutics, Inc.",
-   "issuer_cik": "0001907108",
-   "ticker": "LXEO",
-   "group": "13G",
-   "cap": 265144738.98570728,
-   "cap_src": "yahoo",
-   "pct": 3.9,
-   "event_date": "09/30/2026"
-  },
-  "0000905148-26-004979": {
-   "acc": "0000905148-26-004979",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1899123/000090514826004979/0000905148-26-004979-index.htm",
-   "updated": "2026-11-16T18:25:29-05:00",
-   "filers": [
-    "Paloma Partners Management Co"
-   ],
-   "filer_ciks": [
-    "0001103882"
-   ],
-   "issuer": "Bitdeer Technologies Group",
-   "issuer_cik": "0001899123",
-   "ticker": "BTDR",
-   "group": "13G",
-   "cap": 1241495666.3120117,
-   "cap_src": "yahoo",
-   "pct": 0.0,
-   "event_date": "09/30/2026"
-  },
-  "0000947871-26-001036": {
-   "acc": "0000947871-26-001036",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1903784/000094787126001036/0000947871-26-001036-index.htm",
-   "updated": "2026-11-16T18:22:20-05:00",
-   "filers": [
-    "ORBIMED ADVISORS LLC"
-   ],
-   "filer_ciks": [
-    "0001055951"
-   ],
-   "issuer": "Vogenx, Inc.",
-   "issuer_cik": "0001903784",
-   "ticker": "VOGX",
-   "group": "13G",
-   "cap": 280909692.9032936,
-   "cap_src": "yahoo",
-   "pct": 4.4,
-   "event_date": "09/30/2026"
-  },
-  "0001011438-26-000735": {
-   "acc": "0001011438-26-000735",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/2068385/000101143826000735/0001011438-26-000735-index.htm",
-   "updated": "2026-11-16T18:20:52-05:00",
-   "filers": [
-    "Two Seas Capital LP"
-   ],
-   "filer_ciks": [
-    "0001823138"
-   ],
-   "issuer": "SharonAI Holdings Inc.",
-   "issuer_cik": "0002068385",
-   "ticker": "SHAZ",
-   "group": "13G",
-   "cap": 720724525.6025028,
-   "cap_src": "yahoo",
-   "pct": 6.6,
-   "event_date": "09/30/2026"
-  },
-  "0000947871-26-001035": {
-   "acc": "0000947871-26-001035",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1782223/000094787126001035/0000947871-26-001035-index.htm",
-   "updated": "2026-11-16T18:18:53-05:00",
-   "filers": [
-    "ORBIMED ADVISORS LLC"
-   ],
-   "filer_ciks": [
-    "0001055951"
-   ],
-   "issuer": "Pyxis Oncology, Inc.",
-   "issuer_cik": "0001782223",
-   "ticker": "PYXS",
-   "group": "13G",
-   "cap": 168647071.55765712,
-   "cap_src": "yahoo",
-   "pct": 3.6,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-464018": {
-   "acc": "0001193125-26-464018",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1479615/000119312526464018/0001193125-26-464018-index.htm",
-   "updated": "2026-11-16T18:18:09-05:00",
-   "filers": [
-    "TCG Crossover GP I, LLC"
-   ],
-   "filer_ciks": [
-    "0001839947"
-   ],
-   "issuer": "Silence Therapeutics plc",
-   "issuer_cik": "0001479615",
-   "ticker": "SLN",
-   "group": "13G",
-   "cap": 1232552953.7799988,
-   "cap_src": "yahoo",
-   "pct": 3.9,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-464016": {
-   "acc": "0001193125-26-464016",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1380106/000119312526464016/0001193125-26-464016-index.htm",
-   "updated": "2026-11-16T18:17:59-05:00",
-   "filers": [
-    "Longitude Capital Partners II, LLC"
-   ],
-   "filer_ciks": [
-    "0001647491"
-   ],
-   "issuer": "RAPID MICRO BIOSYSTEMS, INC.",
-   "issuer_cik": "0001380106",
-   "ticker": "RPID",
-   "group": "13G",
-   "cap": 37118071.9183588,
-   "cap_src": "yahoo",
-   "pct": 3.5,
-   "event_date": "10/15/2026"
-  },
-  "0001193125-26-464014": {
-   "acc": "0001193125-26-464014",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1499832/000119312526464014/0001193125-26-464014-index.htm",
-   "updated": "2026-11-16T18:16:30-05:00",
-   "filers": [
-    "MSD CAPITAL, L.P."
-   ],
-   "filer_ciks": [
-    "0001105497"
-   ],
-   "issuer": "Townsquare Media, Inc.",
-   "issuer_cik": "0001499832",
-   "ticker": "TSQ",
-   "group": "13G",
-   "cap": 23343899.63822317,
-   "cap_src": "yahoo",
-   "pct": 5.4,
-   "event_date": "09/30/2026"
-  },
-  "0000929638-26-004367": {
-   "acc": "0000929638-26-004367",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1557746/000092963826004367/0000929638-26-004367-index.htm",
-   "updated": "2026-11-16T18:16:22-05:00",
-   "filers": [
-    "Bonita Biotech (HK) Ltd"
-   ],
-   "filer_ciks": [
-    "0002099513"
-   ],
-   "issuer": "Aclaris Therapeutics, Inc.",
-   "issuer_cik": "0001557746",
-   "ticker": "ACRS",
-   "group": "13G",
-   "cap": 571796800.1702867,
-   "cap_src": "yahoo",
-   "pct": 4.7,
-   "event_date": "09/30/2026"
-  },
-  "0001011438-26-000734": {
-   "acc": "0001011438-26-000734",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1831481/000101143826000734/0001011438-26-000734-index.htm",
-   "updated": "2026-11-16T18:16:02-05:00",
-   "filers": [
-    "Two Seas Capital LP"
-   ],
-   "filer_ciks": [
-    "0001823138"
-   ],
-   "issuer": "Sable Offshore Corp.",
-   "issuer_cik": "0001831481",
-   "ticker": "SOC",
-   "group": "13G",
-   "cap": 148913886.89242727,
-   "cap_src": "yahoo",
-   "pct": 9.1,
-   "event_date": "09/30/2026"
-  },
-  "0000947871-26-001034": {
-   "acc": "0000947871-26-001034",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1833141/000094787126001034/0000947871-26-001034-index.htm",
-   "updated": "2026-11-16T18:15:06-05:00",
-   "filers": [
-    "ORBIMED ADVISORS LLC"
-   ],
-   "filer_ciks": [
-    "0001055951"
-   ],
-   "issuer": "Helus Pharma Inc.",
-   "issuer_cik": "0001833141",
-   "ticker": "HELP",
-   "group": "13G",
-   "cap": 668222147.3086395,
-   "cap_src": "yahoo",
-   "pct": 1.2,
-   "event_date": "09/30/2026"
-  },
-  "0001011438-26-000733": {
-   "acc": "0001011438-26-000733",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/709283/000101143826000733/0001011438-26-000733-index.htm",
-   "updated": "2026-11-16T18:14:54-05:00",
-   "filers": [
-    "Two Seas Capital LP"
-   ],
-   "filer_ciks": [
-    "0001823138"
-   ],
-   "issuer": "QUANTUM CORP /DE/",
-   "issuer_cik": "0000709283",
-   "ticker": "QMCO",
-   "group": "13G",
-   "cap": 604549421.3534889,
-   "cap_src": "yahoo",
-   "pct": 3.8,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-464010": {
-   "acc": "0001193125-26-464010",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1817229/000119312526464010/0001193125-26-464010-index.htm",
-   "updated": "2026-11-16T18:14:26-05:00",
-   "filers": [
-    "TCG Crossover GP II, LLC"
-   ],
-   "filer_ciks": [
-    "0001969280"
-   ],
-   "issuer": "Vor Biopharma Inc.",
-   "issuer_cik": "0001817229",
-   "ticker": "VOR",
-   "group": "13G",
-   "cap": 1182611122.0,
-   "cap_src": "yahoo",
-   "pct": 9.2,
-   "event_date": "09/30/2026"
-  },
-  "0001193125-26-464008": {
-   "acc": "0001193125-26-464008",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1501796/000119312526464008/0001193125-26-464008-index.htm",
-   "updated": "2026-11-16T18:12:27-05:00",
-   "filers": [
-    "TCG Crossover GP II, LLC"
-   ],
-   "filer_ciks": [
-    "0001969280"
-   ],
-   "issuer": "Aura Biosciences, Inc.",
-   "issuer_cik": "0001501796",
-   "ticker": "AURA",
-   "group": "13G",
-   "cap": 751416438.6043425,
-   "cap_src": "yahoo",
-   "pct": 9.99,
-   "event_date": "09/30/2026"
-  },
-  "0001011438-26-000731": {
-   "acc": "0001011438-26-000731",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1447028/000101143826000731/0001011438-26-000731-index.htm",
-   "updated": "2026-11-16T18:12:25-05:00",
-   "filers": [
-    "Two Seas Capital LP"
-   ],
-   "filer_ciks": [
-    "0001823138"
-   ],
-   "issuer": "Arbutus Biopharma Corp",
-   "issuer_cik": "0001447028",
-   "ticker": "ABUS",
-   "group": "13G",
-   "cap": 619303011.1923428,
-   "cap_src": "yahoo",
-   "pct": 4.1,
-   "event_date": "09/30/2026"
-  },
-  "0000919574-26-008159": {
-   "acc": "0000919574-26-008159",
-   "form": "SCHEDULE 13G",
-   "link": "https://www.sec.gov/Archives/edgar/data/1941365/000091957426008159/0000919574-26-008159-index.htm",
-   "updated": "2026-11-16T18:11:22-05:00",
-   "filers": [
-    "REDWOOD CAPITAL MANAGEMENT, LLC"
-   ],
-   "filer_ciks": [
-    "0001316622"
-   ],
-   "issuer": "MasterBrand, Inc.",
-   "issuer_cik": "0001941365",
-   "ticker": "MBC",
-   "group": "13G",
-   "cap": 1235529978.9511485,
-   "cap_src": "yahoo",
-   "pct": 8.7,
-   "event_date": "09/30/2026"
-  },
-  "0000947871-26-001033": {
-   "acc": "0000947871-26-001033",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1683553/000094787126001033/0000947871-26-001033-index.htm",
-   "updated": "2026-11-16T18:05:47-05:00",
-   "filers": [
-    "ORBIMED ADVISORS LLC"
-   ],
-   "filer_ciks": [
-    "0001055951"
-   ],
-   "issuer": "SPRUCE BIOSCIENCES, INC.",
-   "issuer_cik": "0001683553",
-   "ticker": "SPRB",
-   "group": "13G",
-   "cap": 121427049.25,
-   "cap_src": "yahoo",
-   "pct": 5.6,
-   "event_date": "09/30/2026"
-  },
-  "0001104659-26-128617": {
-   "acc": "0001104659-26-128617",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1883313/000110465926128617/0001104659-26-128617-index.htm",
-   "updated": "2026-11-16T18:04:48-05:00",
-   "filers": [
-    "ARES MANAGEMENT LLC"
-   ],
-   "filer_ciks": [
-    "0001259313"
-   ],
-   "issuer": "Savers Value Village, Inc.",
-   "issuer_cik": "0001883313",
-   "ticker": "SVV",
-   "group": "13G",
-   "cap": 1524683793.022828,
-   "cap_src": "yahoo",
-   "pct": 61.5,
-   "event_date": "09/30/2026"
-  },
-  "0000947871-26-001032": {
-   "acc": "0000947871-26-001032",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1280776/000094787126001032/0000947871-26-001032-index.htm",
-   "updated": "2026-11-16T17:58:13-05:00",
-   "filers": [
-    "ORBIMED ADVISORS LLC"
-   ],
-   "filer_ciks": [
-    "0001055951"
-   ],
-   "issuer": "IMMUNIC, INC.",
-   "issuer_cik": "0001280776",
-   "ticker": "IMUX",
-   "group": "13G",
-   "cap": 105062393.29752445,
-   "cap_src": "yahoo",
-   "pct": 2.3,
-   "event_date": "09/30/2026"
-  },
-  "0000950142-26-003076": {
-   "acc": "0000950142-26-003076",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1036044/000095014226003076/0000950142-26-003076-index.htm",
-   "updated": "2026-11-16T17:57:44-05:00",
-   "filers": [
-    "Grossman Bruce"
-   ],
-   "filer_ciks": [
-    "0001638139"
-   ],
-   "issuer": "INVE Technologies, Inc.",
-   "issuer_cik": "0001036044",
-   "ticker": "INVE",
-   "group": "13G",
-   "cap": 64709460.51,
-   "cap_src": "yahoo",
-   "pct": 9.0,
-   "event_date": "09/30/2026"
-  },
-  "0000950142-26-003075": {
-   "acc": "0000950142-26-003075",
-   "form": "SCHEDULE 13G/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1854445/000095014226003075/0000950142-26-003075-index.htm",
-   "updated": "2026-11-16T17:57:27-05:00",
-   "filers": [
-    "Grossman Bruce"
-   ],
-   "filer_ciks": [
-    "0001638139"
-   ],
-   "issuer": "Brightline Interactive, Inc./NV",
-   "issuer_cik": "0001854445",
-   "ticker": "BTLN",
-   "group": "13G",
-   "cap": 10245390.607996464,
-   "cap_src": "yahoo",
-   "pct": 9.99,
-   "event_date": "09/30/2026"
-  },
   "0001104659-26-128837": {
    "acc": "0001104659-26-128837",
    "form": "SCHEDULE 13D/A",
@@ -26190,6 +24270,409 @@
    "cap_src": "yahoo",
    "pct": 9.24,
    "event_date": "12/30/2026"
+  },
+  "0001493152-26-059138": {
+   "acc": "0001493152-26-059138",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1566610/000149315226059138/0001493152-26-059138-index.htm",
+   "updated": "2026-12-31T17:33:06-05:00",
+   "filers": [
+    "Stotz Manuel"
+   ],
+   "filer_ciks": [
+    "0001853406"
+   ],
+   "issuer": "TON Strategy Co",
+   "issuer_cik": "0001566610",
+   "ticker": "TONX",
+   "group": "13D",
+   "cap": 95626132.44855106,
+   "cap_src": "yahoo",
+   "pct": 21.75,
+   "event_date": "12/31/2026",
+   "intent": [
+    "capital"
+   ]
+  },
+  "0001193125-26-516467": {
+   "acc": "0001193125-26-516467",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1749723/000119312526516467/0001193125-26-516467-index.htm",
+   "updated": "2026-12-31T17:28:54-05:00",
+   "filers": [
+    "Strategic Value Partners, L.P."
+   ],
+   "filer_ciks": [
+    "0001301912"
+   ],
+   "issuer": "New Fortress Energy Inc.",
+   "issuer_cik": "0001749723",
+   "ticker": "NFE",
+   "group": "13D",
+   "cap": 89768552.5,
+   "cap_src": "yahoo",
+   "pct": 15.3,
+   "event_date": "12/29/2026"
+  },
+  "0001193125-26-516459": {
+   "acc": "0001193125-26-516459",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1799567/000119312526516459/0001193125-26-516459-index.htm",
+   "updated": "2026-12-31T17:19:42-05:00",
+   "filers": [
+    "DoubleU Games Co., Ltd"
+   ],
+   "filer_ciks": [
+    "0001815365"
+   ],
+   "issuer": "DoubleDown Interactive Co., Ltd.",
+   "issuer_cik": "0001799567",
+   "ticker": "DDI",
+   "group": "13D",
+   "cap": 810198762.9031372,
+   "cap_src": "yahoo",
+   "pct": 94.9,
+   "event_date": "12/30/2026"
+  },
+  "0000921895-26-003418": {
+   "acc": "0000921895-26-003418",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1315257/000092189526003418/0000921895-26-003418-index.htm",
+   "updated": "2026-12-31T16:38:31-05:00",
+   "filers": [
+    "Simcoe Capital Management, LLC"
+   ],
+   "filer_ciks": [
+    "0001633362"
+   ],
+   "issuer": "Koppers Holdings Inc.",
+   "issuer_cik": "0001315257",
+   "ticker": "KOP",
+   "group": "13D",
+   "cap": 565020164.7416325,
+   "cap_src": "yahoo",
+   "pct": 4.8,
+   "event_date": "12/29/2026"
+  },
+  "0001213900-26-134631": {
+   "acc": "0001213900-26-134631",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1953021/000121390026134631/0001213900-26-134631-index.htm",
+   "updated": "2026-12-31T16:30:23-05:00",
+   "filers": [
+    "Demir Yaman"
+   ],
+   "filer_ciks": [
+    "0002090299"
+   ],
+   "issuer": "Mega Matrix Inc",
+   "issuer_cik": "0001953021",
+   "ticker": "MPU",
+   "group": "13D",
+   "cap": 23145039.923208237,
+   "cap_src": "yahoo",
+   "pct": 9.034,
+   "event_date": "12/30/2026"
+  },
+  "0001213900-26-134629": {
+   "acc": "0001213900-26-134629",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1953021/000121390026134629/0001213900-26-134629-index.htm",
+   "updated": "2026-12-31T16:30:16-05:00",
+   "filers": [
+    "Hu Yucheng"
+   ],
+   "filer_ciks": [
+    "0001883407"
+   ],
+   "issuer": "Mega Matrix Inc",
+   "issuer_cik": "0001953021",
+   "ticker": "MPU",
+   "group": "13D",
+   "cap": 23145039.923208237,
+   "cap_src": "yahoo",
+   "pct": 3.045,
+   "event_date": "12/30/2026"
+  },
+  "0001398344-26-022714": {
+   "acc": "0001398344-26-022714",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1494582/000139834426022714/0001398344-26-022714-index.htm",
+   "updated": "2026-12-31T16:22:16-05:00",
+   "filers": [
+    "MAGNOLIA CAPITAL FUND, LP"
+   ],
+   "filer_ciks": [
+    "0001618333"
+   ],
+   "issuer": "BOSTON OMAHA Corp",
+   "issuer_cik": "0001494582",
+   "ticker": "BOC",
+   "group": "13D",
+   "cap": 377438548.2502842,
+   "cap_src": "yahoo",
+   "pct": 17.5,
+   "event_date": "12/29/2026"
+  },
+  "0001437749-26-040979": {
+   "acc": "0001437749-26-040979",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1786248/000143774926040979/0001437749-26-040979-index.htm",
+   "updated": "2026-12-31T16:17:56-05:00",
+   "filers": [
+    "DONDERO JAMES D"
+   ],
+   "filer_ciks": [
+    "0001228922"
+   ],
+   "issuer": "NexPoint Real Estate Finance, Inc.",
+   "issuer_cik": "0001786248",
+   "ticker": "NREF",
+   "group": "13D",
+   "cap": 194511653.52803802,
+   "cap_src": "yahoo",
+   "pct": 56.1,
+   "event_date": "12/29/2026"
+  },
+  "0001193125-26-516390": {
+   "acc": "0001193125-26-516390",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1715497/000119312526516390/0001193125-26-516390-index.htm",
+   "updated": "2026-12-31T16:13:42-05:00",
+   "filers": [
+    "Drew Holdings Ltd"
+   ],
+   "filer_ciks": [
+    "0002011074"
+   ],
+   "issuer": "Borr Drilling Ltd",
+   "issuer_cik": "0001715497",
+   "ticker": "BORR",
+   "group": "13D",
+   "cap": 1501006346.5374289,
+   "cap_src": "yahoo",
+   "pct": 17.8,
+   "event_date": "12/30/2026"
+  },
+  "0000921895-26-003417": {
+   "acc": "0000921895-26-003417",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1992243/000092189526003417/0000921895-26-003417-index.htm",
+   "updated": "2026-12-31T16:01:10-05:00",
+   "filers": [
+    "Encompass Capital Advisors LLC"
+   ],
+   "filer_ciks": [
+    "0001541901"
+   ],
+   "issuer": "T1 Energy Inc.",
+   "issuer_cik": "0001992243",
+   "ticker": "TE",
+   "group": "13D",
+   "cap": 181003475.83360672,
+   "cap_src": "yahoo",
+   "pct": 19.99,
+   "event_date": "12/29/2026"
+  },
+  "0000950157-26-001394": {
+   "acc": "0000950157-26-001394",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1941131/000095015726001394/0000950157-26-001394-index.htm",
+   "updated": "2026-12-31T14:49:44-05:00",
+   "filers": [
+    "Pani Corp."
+   ],
+   "filer_ciks": [
+    "0001974347"
+   ],
+   "issuer": "TORO CORP.",
+   "issuer_cik": "0001941131",
+   "ticker": "TORO",
+   "group": "13D",
+   "cap": 121994433.91124964,
+   "cap_src": "yahoo",
+   "pct": 74.7,
+   "event_date": "12/30/2026"
+  },
+  "0001213900-26-134485": {
+   "acc": "0001213900-26-134485",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1528356/000121390026134485/0001213900-26-134485-index.htm",
+   "updated": "2026-12-31T14:37:41-05:00",
+   "filers": [
+    "JONAS HOWARD S"
+   ],
+   "filer_ciks": [
+    "0001034247"
+   ],
+   "issuer": "Genie Energy Ltd.",
+   "issuer_cik": "0001528356",
+   "ticker": "GNE",
+   "group": "13D",
+   "cap": 486342999.02295876,
+   "cap_src": "yahoo",
+   "pct": 13.7,
+   "event_date": "12/21/2026"
+  },
+  "0001520138-26-000612": {
+   "acc": "0001520138-26-000612",
+   "form": "SCHEDULE 13G",
+   "link": "https://www.sec.gov/Archives/edgar/data/1840102/000152013826000612/0001520138-26-000612-index.htm",
+   "updated": "2026-12-31T18:34:16-05:00",
+   "filers": [
+    "Hawkeye Digital, Inc."
+   ],
+   "filer_ciks": [
+    "0001750777"
+   ],
+   "issuer": "SPECIFICITY, INC.",
+   "issuer_cik": "0001840102",
+   "ticker": "SPTY",
+   "group": "13G",
+   "cap": 3580163.6853060722,
+   "cap_src": "yahoo",
+   "pct": 10.47,
+   "event_date": "12/21/2026"
+  },
+  "0000902664-26-005027": {
+   "acc": "0000902664-26-005027",
+   "form": "SCHEDULE 13G",
+   "link": "https://www.sec.gov/Archives/edgar/data/1766368/000090266426005027/0000902664-26-005027-index.htm",
+   "updated": "2026-12-31T17:29:40-05:00",
+   "filers": [
+    "EVR Research LP"
+   ],
+   "filer_ciks": [
+    "0001843019"
+   ],
+   "issuer": "Mayville Engineering Company, Inc.",
+   "issuer_cik": "0001766368",
+   "ticker": "MEC",
+   "group": "13G",
+   "cap": 261895795.17345428,
+   "cap_src": "yahoo",
+   "pct": 5.6,
+   "event_date": "12/23/2026"
+  },
+  "0000919574-26-008673": {
+   "acc": "0000919574-26-008673",
+   "form": "SCHEDULE 13G",
+   "link": "https://www.sec.gov/Archives/edgar/data/22701/000091957426008673/0000919574-26-008673-index.htm",
+   "updated": "2026-12-31T16:50:24-05:00",
+   "filers": [
+    "CASEY CAPITAL, LLC"
+   ],
+   "filer_ciks": [
+    "0001535344"
+   ],
+   "issuer": "SUNation Energy, Inc.",
+   "issuer_cik": "0000022701",
+   "ticker": "SUNE",
+   "group": "13G",
+   "cap": 5205927.321918726,
+   "cap_src": "yahoo",
+   "pct": 6.6,
+   "event_date": "12/22/2026"
+  },
+  "0001213900-26-134601": {
+   "acc": "0001213900-26-134601",
+   "form": "SCHEDULE 13G/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/2016221/000121390026134601/0001213900-26-134601-index.htm",
+   "updated": "2026-12-31T16:10:16-05:00",
+   "filers": [
+    "Melar Acquisition Sponsor I LLC"
+   ],
+   "filer_ciks": [
+    "0002026868"
+   ],
+   "issuer": "Everli Global Holdings Inc.",
+   "issuer_cik": "0002016221",
+   "ticker": "EVRL",
+   "group": "13G",
+   "cap": 6672861.475933194,
+   "cap_src": "yahoo",
+   "pct": 47.1,
+   "event_date": "11/20/2026"
+  },
+  "0001617201-26-000010": {
+   "acc": "0001617201-26-000010",
+   "form": "SCHEDULE 13G/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1680367/000161720126000010/0001617201-26-000010-index.htm",
+   "updated": "2026-12-31T16:04:44-05:00",
+   "filers": [
+    "Prosight Management, LP"
+   ],
+   "filer_ciks": [
+    "0001617201"
+   ],
+   "issuer": "Shattuck Labs, Inc.",
+   "issuer_cik": "0001680367",
+   "ticker": "STTK",
+   "group": "13G",
+   "cap": 411443906.19501495,
+   "cap_src": "yahoo",
+   "pct": 10.14,
+   "event_date": "12/29/2026"
+  },
+  "0002170778-26-000001": {
+   "acc": "0002170778-26-000001",
+   "form": "SCHEDULE 13G",
+   "link": "https://www.sec.gov/Archives/edgar/data/1031093/000217077826000001/0002170778-26-000001-index.htm",
+   "updated": "2026-12-31T15:17:32-05:00",
+   "filers": [
+    "LSM Holdings Ltd."
+   ],
+   "filer_ciks": [
+    "0002170778"
+   ],
+   "issuer": "SILVER BULL RESOURCES, INC.",
+   "issuer_cik": "0001031093",
+   "ticker": "SVBL",
+   "group": "13G",
+   "cap": 3774347.9024215937,
+   "cap_src": "yahoo",
+   "pct": 6.3,
+   "event_date": "12/24/2026"
+  },
+  "0001011438-26-000772": {
+   "acc": "0001011438-26-000772",
+   "form": "SCHEDULE 13G",
+   "link": "https://www.sec.gov/Archives/edgar/data/2145371/000101143826000772/0001011438-26-000772-index.htm",
+   "updated": "2026-12-31T14:07:42-05:00",
+   "filers": [
+    "LMR Partners LLP"
+   ],
+   "filer_ciks": [
+    "0001578621"
+   ],
+   "issuer": "Quantum Space, Inc.",
+   "issuer_cik": "0002145371",
+   "ticker": "QSPC",
+   "group": "13G",
+   "cap": 614353159.6027827,
+   "cap_src": "yahoo",
+   "pct": 4.9,
+   "event_date": "11/30/2026"
+  },
+  "0000892712-26-000411": {
+   "acc": "0000892712-26-000411",
+   "form": "SCHEDULE 13G/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/884144/000089271226000411/0000892712-26-000411-index.htm",
+   "updated": "2026-12-31T13:21:15-05:00",
+   "filers": [
+    "CALM WATERS PARTNERSHIP"
+   ],
+   "filer_ciks": [
+    "0001144819"
+   ],
+   "issuer": "ASURE SOFTWARE INC",
+   "issuer_cik": "0000884144",
+   "ticker": "ASUR",
+   "group": "13G",
+   "cap": 329151946.0764618,
+   "cap_src": "yahoo",
+   "pct": 0.0,
+   "event_date": "12/31/2026"
   }
  },
  "seen": {
@@ -34909,7 +33392,154 @@
   "0001193125-26-515670": "2026-12-31T17:56:36.698647+00:00",
   "0001999371-26-028906": "2026-12-31T17:56:36.698647+00:00",
   "0001999371-26-028969": "2026-12-31T17:56:36.698647+00:00",
-  "0001628280-26-081528": "2026-12-31T17:56:36.698647+00:00"
+  "0001628280-26-081528": "2026-12-31T17:56:36.698647+00:00",
+  "0001493152-26-059138": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516467": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516459": "2026-12-31T23:41:33.271455+00:00",
+  "0000921895-26-003418": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134631": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134629": "2026-12-31T23:41:33.271455+00:00",
+  "0001398344-26-022714": "2026-12-31T23:41:33.271455+00:00",
+  "0001437749-26-040979": "2026-12-31T23:41:33.271455+00:00",
+  "0000897069-26-002102": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516390": "2026-12-31T23:41:33.271455+00:00",
+  "0000921895-26-003417": "2026-12-31T23:41:33.271455+00:00",
+  "0000950157-26-001394": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134485": "2026-12-31T23:41:33.271455+00:00",
+  "0001520138-26-000612": "2026-12-31T23:41:33.271455+00:00",
+  "0001140361-26-050074": "2026-12-31T23:41:33.271455+00:00",
+  "0000902664-26-005027": "2026-12-31T23:41:33.271455+00:00",
+  "0000919574-26-008673": "2026-12-31T23:41:33.271455+00:00",
+  "0001104659-26-141973": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134601": "2026-12-31T23:41:33.271455+00:00",
+  "0001617201-26-000010": "2026-12-31T23:41:33.271455+00:00",
+  "0002170778-26-000001": "2026-12-31T23:41:33.271455+00:00",
+  "0001011438-26-000772": "2026-12-31T23:41:33.271455+00:00",
+  "0000892712-26-000411": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059136": "2026-12-31T23:41:33.271455+00:00",
+  "0001437749-26-040994": "2026-12-31T23:41:33.271455+00:00",
+  "0001178913-26-005965": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059133": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059134": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516461": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134660": "2026-12-31T23:41:33.271455+00:00",
+  "0001477932-26-007858": "2026-12-31T23:41:33.271455+00:00",
+  "0001104659-26-142023": "2026-12-31T23:41:33.271455+00:00",
+  "0001171843-26-008328": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059130": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516450": "2026-12-31T23:41:33.271455+00:00",
+  "0001253986-26-000072": "2026-12-31T23:41:33.271455+00:00",
+  "0001104659-26-142009": "2026-12-31T23:41:33.271455+00:00",
+  "0001437749-26-040990": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134651": "2026-12-31T23:41:33.271455+00:00",
+  "0001104659-26-142007": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059113": "2026-12-31T23:41:33.271455+00:00",
+  "0001104659-26-142006": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516443": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134649": "2026-12-31T23:41:33.271455+00:00",
+  "0001570562-26-000089": "2026-12-31T23:41:33.271455+00:00",
+  "0001437749-26-040989": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059109": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059102": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081611": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059096": "2026-12-31T23:41:33.271455+00:00",
+  "0001104659-26-142000": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081606": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516430": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059085": "2026-12-31T23:41:33.271455+00:00",
+  "0001104659-26-141994": "2026-12-31T23:41:33.271455+00:00",
+  "0000929638-26-004943": "2026-12-31T23:41:33.271455+00:00",
+  "0001829126-26-014045": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516416": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516412": "2026-12-31T23:41:33.271455+00:00",
+  "0001108426-26-000076": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059073": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059072": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134630": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134628": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134627": "2026-12-31T23:41:33.271455+00:00",
+  "0001079973-26-001672": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516407": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516406": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134622": "2026-12-31T23:41:33.271455+00:00",
+  "0001140361-26-050055": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134616": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134613": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059063": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134612": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059060": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059059": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059062": "2026-12-31T23:41:33.271455+00:00",
+  "0001829126-26-014040": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516394": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134608": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081575": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516388": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516378": "2026-12-31T23:41:33.271455+00:00",
+  "0000050863-26-000199": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516370": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134590": "2026-12-31T23:41:33.271455+00:00",
+  "0001104659-26-141970": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134588": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134587": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059052": "2026-12-31T23:41:33.271455+00:00",
+  "0001438472-26-000052": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516367": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134580": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134579": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134578": "2026-12-31T23:41:33.271455+00:00",
+  "0001104659-26-141969": "2026-12-31T23:41:33.271455+00:00",
+  "0001437749-26-040977": "2026-12-31T23:41:33.271455+00:00",
+  "0001104659-26-141968": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516363": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516361": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516360": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516362": "2026-12-31T23:41:33.271455+00:00",
+  "0001876042-26-000336": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516365": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516364": "2026-12-31T23:41:33.271455+00:00",
+  "0001829126-26-014033": "2026-12-31T23:41:33.271455+00:00",
+  "0001829126-26-014032": "2026-12-31T23:41:33.271455+00:00",
+  "0001185185-26-006337": "2026-12-31T23:41:33.271455+00:00",
+  "0001829126-26-014031": "2026-12-31T23:41:33.271455+00:00",
+  "0001829126-26-014030": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081564": "2026-12-31T23:41:33.271455+00:00",
+  "0001104659-26-141963": "2026-12-31T23:41:33.271455+00:00",
+  "0001829126-26-014029": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134568": "2026-12-31T23:41:33.271455+00:00",
+  "0001437749-26-040975": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134567": "2026-12-31T23:41:33.271455+00:00",
+  "0001829126-26-014028": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516352": "2026-12-31T23:41:33.271455+00:00",
+  "0001104659-26-141959": "2026-12-31T23:41:33.271455+00:00",
+  "0001372514-26-000097": "2026-12-31T23:41:33.271455+00:00",
+  "0001829126-26-014027": "2026-12-31T23:41:33.271455+00:00",
+  "0001999784-26-000094": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516349": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516347": "2026-12-31T23:41:33.271455+00:00",
+  "0001865200-26-000131": "2026-12-31T23:41:33.271455+00:00",
+  "0001683168-26-009851": "2026-12-31T23:41:33.271455+00:00",
+  "0001654954-26-010916": "2026-12-31T23:41:33.271455+00:00",
+  "0001662972-26-000188": "2026-12-31T23:41:33.271455+00:00",
+  "0001482430-26-000058": "2026-12-31T23:41:33.271455+00:00",
+  "0001539497-26-003446": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134505": "2026-12-31T23:41:33.271455+00:00",
+  "0001437749-26-040970": "2026-12-31T23:41:33.271455+00:00",
+  "0001477932-26-007851": "2026-12-31T23:41:33.271455+00:00",
+  "0001683168-26-009845": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134459": "2026-12-31T23:41:33.271455+00:00",
+  "0001976927-26-000100": "2026-12-31T23:41:33.271455+00:00",
+  "0001683168-26-009839": "2026-12-31T23:41:33.271455+00:00",
+  "0001539497-26-003443": "2026-12-31T23:41:33.271455+00:00",
+  "0001062993-26-006718": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516372": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516396": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134560": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134559": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134558": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134557": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134555": "2026-12-31T23:41:33.271455+00:00",
+  "0002071844-26-002117": "2026-12-31T23:41:33.271455+00:00"
  },
  "caps": {
   "0001677250": {
@@ -36278,9 +34908,9 @@
    "checked": "2026-10-02T19:22:38.541733+00:00"
   },
   "0000902791": {
-   "cap": 802184421.02005,
+   "cap": 665488816.3599892,
    "src": "yahoo",
-   "checked": "2026-11-05T00:55:44.393688+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000063296": {
    "cap": 637372995.0413761,
@@ -36513,9 +35143,9 @@
    "checked": "2026-12-15T12:46:17.698529+00:00"
   },
   "0001739174": {
-   "cap": 545911.6666400172,
+   "cap": 318448.4681715984,
    "src": "yahoo",
-   "checked": "2026-11-30T23:27:10.201270+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0002035016": {
    "cap": 38653668.85124779,
@@ -36648,9 +35278,9 @@
    "checked": "2026-11-10T02:46:21.587924+00:00"
   },
   "0001585389": {
-   "cap": 2250510969.4011116,
+   "cap": 2178172995.577999,
    "src": "yahoo",
-   "checked": "2026-12-02T13:57:03.305493+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000024545": {
    "cap": 7776993374.726326,
@@ -36788,9 +35418,9 @@
    "checked": "2026-11-20T03:26:27.127027+00:00"
   },
   "0001938046": {
-   "cap": 7572082.451671958,
+   "cap": 6545091.54163599,
    "src": "yahoo",
-   "checked": "2026-12-21T15:40:17.261214+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001705402": {
    "cap": 2428441.98745203,
@@ -36863,9 +35493,9 @@
    "checked": "2026-11-26T00:29:26.771812+00:00"
   },
   "0000802257": {
-   "cap": 198000.00172108412,
+   "cap": 92399.99670535326,
    "src": "yahoo",
-   "checked": "2026-12-12T05:56:10.232109+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0002002473": {
    "cap": 493748095.0,
@@ -37933,9 +36563,9 @@
    "checked": "2026-11-17T02:58:11.799670+00:00"
   },
   "0001315257": {
-   "cap": 604981055.9914856,
+   "cap": 565020164.7416325,
    "src": "yahoo",
-   "checked": "2026-11-06T15:58:47.906924+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001127371": {
    "cap": 588899090.904808,
@@ -37973,9 +36603,9 @@
    "checked": "2026-12-16T07:00:11.695054+00:00"
   },
   "0000944745": {
-   "cap": 503279857.8344364,
+   "cap": 495839157.49933815,
    "src": "yahoo",
-   "checked": "2026-12-21T15:40:17.261214+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000933036": {
    "cap": 1441234793.5669327,
@@ -38123,9 +36753,9 @@
    "checked": "2026-12-29T03:01:40.915025+00:00"
   },
   "0001681682": {
-   "cap": 6629611.154434204,
+   "cap": 5969649.788608551,
    "src": "yahoo",
-   "checked": "2026-11-17T02:58:11.799670+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001888654": {
    "cap": 211300614.55993938,
@@ -38343,9 +36973,9 @@
    "checked": "2026-12-08T23:36:52.634236+00:00"
   },
   "0000724004": {
-   "cap": 715263973.8722763,
+   "cap": 831668351.2609863,
    "src": "yahoo",
-   "checked": "2026-11-10T02:46:21.587924+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001867066": {
    "cap": 103888775.48459888,
@@ -38458,9 +37088,9 @@
    "checked": "2026-12-28T19:10:56.934257+00:00"
   },
   "0001898496": {
-   "cap": 6844386.511912979,
+   "cap": 337315.85147868464,
    "src": "yahoo",
-   "checked": "2026-11-17T02:58:11.799670+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001649739": {
    "cap": 177044764.07279968,
@@ -38628,9 +37258,9 @@
    "checked": "2026-12-18T22:07:33.685668+00:00"
   },
   "0001724965": {
-   "cap": 2218293593.8333597,
+   "cap": 2337663695.9445324,
    "src": "yahoo",
-   "checked": "2026-12-17T22:12:17.602538+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001114483": {
    "cap": 4316641878.89,
@@ -39143,9 +37773,9 @@
    "checked": "2026-12-10T03:15:26.992940+00:00"
   },
   "0001053691": {
-   "cap": 29122438.778614998,
+   "cap": 23903093.849246502,
    "src": "yahoo",
-   "checked": "2026-12-10T19:48:58.727564+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001833214": {
    "cap": 304950692.07584596,
@@ -39493,9 +38123,9 @@
    "checked": "2026-12-17T01:26:37.809197+00:00"
   },
   "0001273441": {
-   "cap": 334004280.99320126,
+   "cap": 363704521.8671665,
    "src": "yahoo",
-   "checked": "2026-12-17T16:39:51.819698+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000917520": {
    "cap": 1023860832.2885132,
@@ -39653,9 +38283,9 @@
    "checked": "2026-12-15T12:46:17.698529+00:00"
   },
   "0001583771": {
-   "cap": 12507429.886375226,
+   "cap": 10812673.361819468,
    "src": "yahoo",
-   "checked": "2026-12-07T23:51:54.229831+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001786117": {
    "cap": 297994489.82011414,
@@ -39683,9 +38313,9 @@
    "checked": "2026-12-10T03:15:26.992940+00:00"
   },
   "0001819574": {
-   "cap": 74856067.40055656,
+   "cap": 81103169.92890263,
    "src": "yahoo",
-   "checked": "2026-12-12T05:56:10.232109+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000043196": {
    "cap": 800188653.9457288,
@@ -39723,9 +38353,9 @@
    "checked": "2026-11-12T18:22:42.523563+00:00"
   },
   "0001828161": {
-   "cap": 14634897.510497808,
+   "cap": 16685759.786588967,
    "src": "yahoo",
-   "checked": "2026-12-12T05:56:10.232109+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000858877": {
    "cap": 388936201037.36017,
@@ -39748,9 +38378,9 @@
    "checked": "2026-11-13T01:09:56.810024+00:00"
   },
   "0000945841": {
-   "cap": 7586659772.424316,
+   "cap": 6898651777.575684,
    "src": "yahoo",
-   "checked": "2026-11-17T02:58:11.799670+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001840317": {
    "cap": 9242338.972342014,
@@ -40718,9 +39348,9 @@
    "checked": "2026-11-30T23:27:10.201270+00:00"
   },
   "0002034266": {
-   "cap": 324893808.4888458,
+   "cap": 326801200.0,
    "src": "yahoo",
-   "checked": "2026-11-27T22:44:55.088270+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000910406": {
    "cap": 7088569.146357954,
@@ -40908,9 +39538,9 @@
    "checked": "2026-11-05T18:05:01.719769+00:00"
   },
   "0001921865": {
-   "cap": 437894739.3830824,
+   "cap": 342835753.4307647,
    "src": "yahoo",
-   "checked": "2026-12-18T16:20:50.297085+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001818201": {
    "cap": 4577699806.371477,
@@ -41278,9 +39908,9 @@
    "checked": "2026-12-11T10:21:17.613019+00:00"
   },
   "0000022701": {
-   "cap": 6175077.504731655,
+   "cap": 5205927.321918726,
    "src": "yahoo",
-   "checked": "2026-12-17T22:12:17.602538+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000776901": {
    "cap": 3282448851.075897,
@@ -41313,9 +39943,9 @@
    "checked": "2026-10-27T23:49:03.034875+00:00"
   },
   "0002016221": {
-   "cap": 10734854.30920875,
+   "cap": 6672861.475933194,
    "src": "yahoo",
-   "checked": "2026-12-18T22:07:33.685668+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000007536": {
    "cap": 9685428306.754303,
@@ -41363,9 +39993,9 @@
    "checked": "2026-11-10T02:46:21.587924+00:00"
   },
   "0000799850": {
-   "cap": 1540950.7344,
+   "cap": 2168004.200478077,
    "src": "yahoo",
-   "checked": "2026-12-03T23:44:41.452391+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001074902": {
    "cap": 264852373.67746735,
@@ -41448,9 +40078,9 @@
    "checked": "2026-12-14T14:23:26.418707+00:00"
   },
   "0001630212": {
-   "cap": 1798873.0579948425,
+   "cap": 1456427.8428974748,
    "src": "yahoo",
-   "checked": "2026-12-22T15:56:10.642690+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000750558": {
    "cap": 253144992.51702118,
@@ -41588,9 +40218,9 @@
    "checked": "2026-12-28T19:10:56.934257+00:00"
   },
   "0000315293": {
-   "cap": 72795369193.19629,
+   "cap": 68902283718.69165,
    "src": "yahoo",
-   "checked": "2026-11-17T02:58:11.799670+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000066740": {
    "cap": 91308655503.70992,
@@ -41763,9 +40393,9 @@
    "checked": "2026-12-11T10:21:17.613019+00:00"
   },
   "0001534133": {
-   "cap": 5496123.319848239,
+   "cap": 4978297.5977271795,
    "src": "yahoo",
-   "checked": "2026-12-17T16:39:51.819698+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001530950": {
    "cap": 3243547578.53833,
@@ -41783,9 +40413,9 @@
    "checked": "2026-12-30T02:45:17.763618+00:00"
   },
   "0001823584": {
-   "cap": 244045027.6954651,
+   "cap": 231957326.22359276,
    "src": "yahoo",
-   "checked": "2026-11-12T18:22:42.523563+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000077476": {
    "cap": 179186833672.8404,
@@ -41813,9 +40443,9 @@
    "checked": "2026-11-09T18:53:09.265663+00:00"
   },
   "0000884144": {
-   "cap": 208797541.99082947,
+   "cap": 329151946.0764618,
    "src": "yahoo",
-   "checked": "2026-10-29T23:58:35.660640+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001880343": {
    "cap": 242121.69220000002,
@@ -41903,9 +40533,9 @@
    "checked": "2026-12-17T01:26:37.809197+00:00"
   },
   "0000008177": {
-   "cap": 26516395.427384377,
+   "cap": 33349467.585476875,
    "src": "yahoo",
-   "checked": "2026-12-15T12:46:17.698529+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001585101": {
    "cap": 0.0,
@@ -41958,9 +40588,9 @@
    "checked": "2026-11-26T00:29:26.771812+00:00"
   },
   "0001500435": {
-   "cap": 131392063.97103453,
+   "cap": 153482187.4104458,
    "src": "yahoo",
-   "checked": "2026-11-17T02:58:11.799670+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001791145": {
    "cap": 247650756.42,
@@ -42163,9 +40793,9 @@
    "checked": "2026-12-07T23:51:54.229831+00:00"
   },
   "0000868278": {
-   "cap": 138773.74500773102,
+   "cap": 40540.645710364915,
    "src": "yahoo",
-   "checked": "2026-10-19T19:59:28.869198+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001818644": {
    "cap": 36884864.171682835,
@@ -42338,9 +40968,9 @@
    "checked": "2026-12-24T00:28:05.528272+00:00"
   },
   "0001790169": {
-   "cap": 25587120.151884794,
+   "cap": 13168837.970722914,
    "src": "yahoo",
-   "checked": "2026-12-15T12:46:17.698529+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001631596": {
    "cap": 273923863.1233287,
@@ -42953,9 +41583,9 @@
    "checked": "2026-11-12T18:22:42.523563+00:00"
   },
   "0000881787": {
-   "cap": 82320001.60217285,
+   "cap": 80580001.83105469,
    "src": "yahoo",
-   "checked": "2026-12-24T00:28:05.528272+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001693577": {
    "cap": 115658432.5,
@@ -43253,9 +41883,9 @@
    "checked": "2026-11-20T03:26:27.127027+00:00"
   },
   "0001857044": {
-   "cap": 708107928.1381574,
+   "cap": 453127627.1743419,
    "src": "yahoo",
-   "checked": "2026-12-18T16:20:50.297085+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000049938": {
    "cap": 51595609530.07,
@@ -43638,9 +42268,9 @@
    "checked": "2026-10-30T19:27:09.786783+00:00"
   },
   "0001595248": {
-   "cap": 2429250.530010581,
+   "cap": 1868654.1681770086,
    "src": "yahoo",
-   "checked": "2026-12-18T22:07:33.685668+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000720672": {
    "cap": 9609357976.033081,
@@ -43703,9 +42333,9 @@
    "checked": "2026-12-08T23:36:52.634236+00:00"
   },
   "0001329606": {
-   "cap": 11243915.145475745,
+   "cap": 11717176.884682298,
    "src": "yahoo",
-   "checked": "2026-12-01T16:13:16.662630+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001995574": {
    "cap": 3694269.590919018,
@@ -43783,14 +42413,14 @@
    "checked": "2026-11-13T17:49:37.727266+00:00"
   },
   "0001840102": {
-   "cap": 5262160.4,
+   "cap": 3580163.6853060722,
    "src": "yahoo",
-   "checked": "2026-10-21T23:25:14.430513+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001815776": {
-   "cap": 86563709.76080036,
+   "cap": 84835575.59825015,
    "src": "yahoo",
-   "checked": "2026-12-24T00:28:05.528272+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001980210": {
    "cap": 3932089.8446804434,
@@ -44368,9 +42998,9 @@
    "checked": "2026-11-12T18:22:42.523563+00:00"
   },
   "0000006201": {
-   "cap": 7885159111.831127,
+   "cap": 7891785447.832451,
    "src": "yahoo",
-   "checked": "2026-11-20T21:51:48.661172+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001751788": {
    "cap": 21944710193.967552,
@@ -44415,7 +43045,7 @@
   "0001662972": {
    "cap": 0.0,
    "src": "float",
-   "checked": "2026-11-30T23:27:10.201270+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000836157": {
    "cap": 1115933418.176918,
@@ -44883,9 +43513,9 @@
    "checked": "2026-10-22T19:23:45.481666+00:00"
   },
   "0001391437": {
-   "cap": 147338146.9545126,
+   "cap": 145010991.89386272,
    "src": "yahoo",
-   "checked": "2026-12-18T01:31:22.585244+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001420529": {
    "cap": 40221089.40213543,
@@ -45143,9 +43773,9 @@
    "checked": "2026-10-22T21:42:23.651349+00:00"
   },
   "0001342423": {
-   "cap": 198726797.41168118,
+   "cap": 168446344.33831882,
    "src": "yahoo",
-   "checked": "2026-10-22T21:42:23.651349+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001327607": {
    "cap": 268928719.3533211,
@@ -45318,9 +43948,9 @@
    "checked": "2026-10-22T21:42:23.651349+00:00"
   },
   "0001178839": {
-   "cap": 266858718.36903572,
+   "cap": 256788573.78967857,
    "src": "yahoo",
-   "checked": "2026-11-20T21:51:48.661172+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001083220": {
    "cap": 2634519.082,
@@ -45408,9 +44038,9 @@
    "checked": "2026-11-30T23:27:10.201270+00:00"
   },
   "0000072331": {
-   "cap": 17773110696.94,
+   "cap": 17582907149.421143,
    "src": "yahoo",
-   "checked": "2026-12-16T07:00:11.695054+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001831096": {
    "cap": 68985419.09521866,
@@ -45658,9 +44288,9 @@
    "checked": "2026-12-03T16:39:41.705051+00:00"
   },
   "0001720580": {
-   "cap": 14978553.823197842,
+   "cap": 15633864.918243885,
    "src": "yahoo",
-   "checked": "2026-12-16T18:58:45.157379+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001947861": {
    "cap": 181988.96759999997,
@@ -45708,9 +44338,9 @@
    "checked": "2026-12-23T19:04:58.772433+00:00"
   },
   "0001970743": {
-   "cap": 20278827.169999998,
+   "cap": 11466562.415640235,
    "src": "yahoo",
-   "checked": "2026-12-12T05:56:10.232109+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001894954": {
    "cap": 1285872.4406881332,
@@ -45993,9 +44623,9 @@
    "checked": "2026-12-29T03:01:40.915025+00:00"
   },
   "0001494582": {
-   "cap": 394890648.333807,
+   "cap": 377438548.2502842,
    "src": "yahoo",
-   "checked": "2026-12-17T22:12:17.602538+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001898795": {
    "cap": 30052016.8487,
@@ -46178,9 +44808,9 @@
    "checked": "2026-10-26T19:58:41.801537+00:00"
   },
   "0002078856": {
-   "cap": 2144047398.4377365,
+   "cap": 2204989389.927044,
    "src": "yahoo",
-   "checked": "2026-11-30T23:27:10.201270+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001939965": {
    "cap": 35229741.32496405,
@@ -47158,9 +45788,9 @@
    "checked": "2026-12-21T23:04:40.671441+00:00"
   },
   "0001766368": {
-   "cap": 300802737.3527527,
+   "cap": 261895795.17345428,
    "src": "yahoo",
-   "checked": "2026-12-18T16:20:50.297085+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001801368": {
    "cap": 5918496939.207672,
@@ -47278,9 +45908,9 @@
    "checked": "2026-11-05T23:41:14.211032+00:00"
   },
   "0001680367": {
-   "cap": 459663691.08289146,
+   "cap": 411443906.19501495,
    "src": "yahoo",
-   "checked": "2026-11-05T18:05:01.719769+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000006281": {
    "cap": 152829519510.0798,
@@ -47393,9 +46023,9 @@
    "checked": "2026-11-09T18:53:09.265663+00:00"
   },
   "0001108426": {
-   "cap": 6530457306.080715,
+   "cap": 6519444898.419285,
    "src": "yahoo",
-   "checked": "2026-12-22T21:31:44.715623+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001579877": {
    "cap": 5926284529.761505,
@@ -47413,9 +46043,9 @@
    "checked": "2026-12-18T22:07:33.685668+00:00"
   },
   "0001438472": {
-   "cap": 3227980990.8085327,
+   "cap": 3821171575.132805,
    "src": "yahoo",
-   "checked": "2026-10-27T23:49:03.034875+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001510295": {
    "cap": 118113491536.78867,
@@ -48543,9 +47173,9 @@
    "checked": "2026-10-28T13:06:11.197543+00:00"
   },
   "0000091142": {
-   "cap": 8179290048.852112,
+   "cap": 8043618028.758804,
    "src": "yahoo",
-   "checked": "2026-12-22T15:56:10.642690+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001818502": {
    "cap": 438899007.8352103,
@@ -48713,9 +47343,9 @@
    "checked": "2026-12-08T23:36:52.634236+00:00"
   },
   "0001356093": {
-   "cap": 22995060.84499407,
+   "cap": 20019229.137997627,
    "src": "yahoo",
-   "checked": "2026-12-15T12:46:17.698529+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001870940": {
    "cap": 64833097.465464234,
@@ -48848,9 +47478,9 @@
    "checked": "2026-12-16T18:58:45.157379+00:00"
   },
   "0001464790": {
-   "cap": 90851445.91662526,
+   "cap": 93665426.08300209,
    "src": "yahoo",
-   "checked": "2026-12-24T00:28:05.528272+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001530804": {
    "cap": 293058060.8622494,
@@ -49358,9 +47988,9 @@
    "checked": "2026-11-10T12:44:27.585840+00:00"
   },
   "0001585364": {
-   "cap": 2052879681.5851288,
+   "cap": 2200009724.148712,
    "src": "yahoo",
-   "checked": "2026-12-11T10:21:17.613019+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001690680": {
    "cap": 2169306713.5832644,
@@ -50378,9 +49008,9 @@
    "checked": "2026-12-17T22:12:17.602538+00:00"
   },
   "0000050863": {
-   "cap": 486691711472.33997,
+   "cap": 295088802433.0139,
    "src": "yahoo",
-   "checked": "2026-10-29T23:58:35.660640+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001849253": {
    "cap": 5283522942.56,
@@ -50608,9 +49238,9 @@
    "checked": "2026-12-15T12:46:17.698529+00:00"
   },
   "0001253986": {
-   "cap": 169442503.59377915,
+   "cap": 144910178.22397554,
    "src": "yahoo",
-   "checked": "2026-12-05T02:29:49.728047+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001527469": {
    "cap": 0.0,
@@ -51288,9 +49918,9 @@
    "checked": "2026-12-31T17:56:36.698647+00:00"
   },
   "0001279620": {
-   "cap": 589052.5609081574,
+   "cap": 2196932.590894729,
    "src": "yahoo",
-   "checked": "2026-12-18T22:07:33.685668+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001720893": {
    "cap": 125222.00194772566,
@@ -51463,9 +50093,9 @@
    "checked": "2026-11-02T16:18:07.695011+00:00"
   },
   "0001173313": {
-   "cap": 26961420.50542164,
+   "cap": 27977796.52286291,
    "src": "yahoo",
-   "checked": "2026-11-02T16:18:07.695011+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0002090452": {
    "cap": 292499460.4873657,
@@ -51478,9 +50108,9 @@
    "checked": "2026-12-17T01:26:37.809197+00:00"
   },
   "0001098146": {
-   "cap": 109173990.09661674,
+   "cap": 74787975.60563326,
    "src": "yahoo",
-   "checked": "2026-11-12T18:22:42.523563+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000055529": {
    "cap": 101308196.3897438,
@@ -52263,9 +50893,9 @@
    "checked": "2026-11-03T16:18:34.980459+00:00"
   },
   "0001096275": {
-   "cap": 7113952.8719999995,
+   "cap": 7150434.9174108505,
    "src": "yahoo",
-   "checked": "2026-12-16T07:00:11.695054+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001000697": {
    "cap": 46094330649.30954,
@@ -52413,9 +51043,9 @@
    "checked": "2026-12-17T22:12:17.602538+00:00"
   },
   "0001389050": {
-   "cap": 4890624068.572388,
+   "cap": 4860813868.393936,
    "src": "yahoo",
-   "checked": "2026-12-21T15:40:17.261214+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000874866": {
    "cap": 4354895438.0,
@@ -53213,14 +51843,14 @@
    "checked": "2026-11-04T12:15:15.138058+00:00"
   },
   "0001876042": {
-   "cap": 11705235370.0,
+   "cap": 11260115577.972412,
    "src": "yahoo",
-   "checked": "2026-12-22T15:56:10.642690+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001698514": {
-   "cap": 1892483102.2549744,
+   "cap": 2166032448.253441,
    "src": "yahoo",
-   "checked": "2026-11-09T18:53:09.265663+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000093556": {
    "cap": 16347663449.467896,
@@ -53323,9 +51953,9 @@
    "checked": "2026-12-30T23:42:18.373971+00:00"
   },
   "0001716947": {
-   "cap": 6109433.520109892,
+   "cap": 8094026.470999002,
    "src": "yahoo",
-   "checked": "2026-12-15T12:46:17.698529+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000078128": {
    "cap": 13310758115.147453,
@@ -53968,9 +52598,9 @@
    "checked": "2026-12-30T23:42:18.373971+00:00"
   },
   "0001570562": {
-   "cap": 461994795.9424429,
+   "cap": 441476406.2697716,
    "src": "yahoo",
-   "checked": "2026-11-10T02:46:21.587924+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000778164": {
    "cap": 231163449.93956137,
@@ -54378,9 +53008,9 @@
    "checked": "2026-12-07T23:51:54.229831+00:00"
   },
   "0001658678": {
-   "cap": 11737321.952517986,
+   "cap": 7675288.3054436445,
    "src": "yahoo",
-   "checked": "2026-12-14T14:23:26.418707+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000315709": {
    "cap": 3641272646.76,
@@ -54468,9 +53098,9 @@
    "checked": "2026-12-18T22:07:33.685668+00:00"
   },
   "0000921582": {
-   "cap": 2582943788.3297653,
+   "cap": 2664091909.6037636,
    "src": "yahoo",
-   "checked": "2026-11-19T00:28:24.857316+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001981599": {
    "cap": 2477744873.738594,
@@ -54608,9 +53238,9 @@
    "checked": "2026-11-25T02:34:09.971195+00:00"
   },
   "0001528356": {
-   "cap": 499561664.65050507,
+   "cap": 486342999.02295876,
    "src": "yahoo",
-   "checked": "2026-12-03T16:39:41.705051+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0002032966": {
    "cap": 2112448200.4379349,
@@ -54888,9 +53518,9 @@
    "checked": "2026-12-30T02:45:17.763618+00:00"
   },
   "0001786248": {
-   "cap": 171328583.60999998,
+   "cap": 194511653.52803802,
    "src": "yahoo",
-   "checked": "2026-12-17T01:26:37.809197+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001754195": {
    "cap": 1356521338.5046015,
@@ -55888,9 +54518,9 @@
    "checked": "2026-12-23T02:31:31.119295+00:00"
   },
   "0001289460": {
-   "cap": 11759411106.4682,
+   "cap": 11975975044.240952,
    "src": "yahoo",
-   "checked": "2026-12-22T21:31:44.715623+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001547903": {
    "cap": 3329894298.2019997,
@@ -56035,7 +54665,7 @@
   "0001482430": {
    "cap": 133664400.0,
    "src": "yahoo",
-   "checked": "2026-12-22T21:31:44.715623+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000774415": {
    "cap": 130072229.595,
@@ -56523,9 +55153,9 @@
    "checked": "2026-11-07T01:59:11.866799+00:00"
   },
   "0001821806": {
-   "cap": 206976.99479260482,
+   "cap": 93828.837902762,
    "src": "yahoo",
-   "checked": "2026-12-16T18:58:45.157379+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001590418": {
    "cap": 2794806.1520000002,
@@ -56533,9 +55163,9 @@
    "checked": "2026-11-07T01:59:11.866799+00:00"
   },
   "0001799567": {
-   "cap": 777988998.5484314,
+   "cap": 810198762.9031372,
    "src": "yahoo",
-   "checked": "2026-11-13T09:39:45.867250+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001086745": {
    "cap": 11135744.903770804,
@@ -56953,9 +55583,9 @@
    "checked": "2026-11-10T02:46:21.587924+00:00"
   },
   "0002137679": {
-   "cap": 167471921.28801346,
+   "cap": 169075739.54606056,
    "src": "yahoo",
-   "checked": "2026-11-10T02:46:21.587924+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001945422": {
    "cap": 58995000.0,
@@ -57803,9 +56433,9 @@
    "checked": "2026-12-17T22:12:17.602538+00:00"
   },
   "0001865200": {
-   "cap": 921615025.3800001,
+   "cap": 994322382.8758135,
    "src": "yahoo",
-   "checked": "2026-12-19T01:23:07.715197+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001011509": {
    "cap": 6578284.377381459,
@@ -58618,9 +57248,9 @@
    "checked": "2026-11-23T20:18:22.258570+00:00"
   },
   "0001637147": {
-   "cap": 2113570.831105076,
+   "cap": 1127237.7950073034,
    "src": "yahoo",
-   "checked": "2026-12-05T02:29:49.728047+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001437424": {
    "cap": 901632638.48,
@@ -58653,9 +57283,9 @@
    "checked": "2026-12-03T16:39:41.705051+00:00"
   },
   "0000700841": {
-   "cap": 229981619.25,
+   "cap": 219142172.22558975,
    "src": "yahoo",
-   "checked": "2026-11-19T00:28:24.857316+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001610601": {
    "cap": 631997009.6,
@@ -58708,9 +57338,9 @@
    "checked": "2026-12-29T03:01:40.915025+00:00"
   },
   "0000888981": {
-   "cap": 23590847.535,
+   "cap": 26129493.87090373,
    "src": "yahoo",
-   "checked": "2026-12-16T07:00:11.695054+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001633369": {
    "cap": 35862028.74907708,
@@ -58763,9 +57393,9 @@
    "checked": "2026-11-18T17:18:53.925818+00:00"
   },
   "0001946573": {
-   "cap": 49535477.974828005,
+   "cap": 44031536.94965601,
    "src": "yahoo",
-   "checked": "2026-12-21T23:04:40.671441+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001162896": {
    "cap": 32520154.48680997,
@@ -58818,9 +57448,9 @@
    "checked": "2026-12-29T12:42:56.047381+00:00"
   },
   "0001847986": {
-   "cap": 3371532.9899999998,
+   "cap": 10036644.635858059,
    "src": "yahoo",
-   "checked": "2026-11-20T03:26:27.127027+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001370053": {
    "cap": 1519789746.8850975,
@@ -59248,9 +57878,9 @@
    "checked": "2026-11-13T17:49:37.727266+00:00"
   },
   "0001016504": {
-   "cap": 5280133.7,
+   "cap": 3829649.9448423088,
    "src": "yahoo",
-   "checked": "2026-11-13T17:49:37.727266+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001932213": {
    "cap": 0.0,
@@ -59308,9 +57938,9 @@
    "checked": "2026-11-13T17:49:37.727266+00:00"
   },
   "0001854368": {
-   "cap": 220038055.47620773,
+   "cap": 181506035.51189613,
    "src": "yahoo",
-   "checked": "2026-12-24T00:28:05.528272+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001408443": {
    "cap": 46201466.02900773,
@@ -59933,9 +58563,9 @@
    "checked": "2026-12-12T05:56:10.232109+00:00"
   },
   "0002034267": {
-   "cap": 590931008.720398,
+   "cap": 594931500.0,
    "src": "yahoo",
-   "checked": "2026-11-27T22:44:55.088270+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000701719": {
    "cap": 255480607.80171204,
@@ -60253,9 +58883,9 @@
    "checked": "2026-11-17T22:27:30.947888+00:00"
   },
   "0002048948": {
-   "cap": 406366884.08949375,
+   "cap": 408478391.18044376,
    "src": "yahoo",
-   "checked": "2026-11-27T22:44:55.088270+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0002081536": {
    "cap": 159641217.20999998,
@@ -60953,9 +59583,9 @@
    "checked": "2026-12-10T03:15:26.992940+00:00"
   },
   "0002145371": {
-   "cap": 339213402.0,
+   "cap": 614353159.6027827,
    "src": "yahoo",
-   "checked": "2026-12-17T01:26:37.809197+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001021917": {
    "cap": 10234654.8,
@@ -61063,9 +59693,9 @@
    "checked": "2026-11-24T17:53:37.600461+00:00"
   },
   "0001899005": {
-   "cap": 15995750.205687284,
+   "cap": 11287098.994627893,
    "src": "yahoo",
-   "checked": "2026-11-30T23:27:10.201270+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001057861": {
    "cap": 161475107.56100893,
@@ -61643,9 +60273,9 @@
    "checked": "2026-12-17T16:39:51.819698+00:00"
   },
   "0001326205": {
-   "cap": 24971055.604097128,
+   "cap": 26371300.308718443,
    "src": "yahoo",
-   "checked": "2026-12-24T00:28:05.528272+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001005731": {
    "cap": 1949661839.306839,
@@ -62283,9 +60913,9 @@
    "checked": "2026-12-12T05:56:10.232109+00:00"
   },
   "0000797542": {
-   "cap": 55536061.498990774,
+   "cap": 76334428.50504613,
    "src": "yahoo",
-   "checked": "2026-12-12T05:56:10.232109+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0001528985": {
    "cap": 364784730.0,
@@ -62798,9 +61428,9 @@
    "checked": "2026-12-18T22:07:33.685668+00:00"
   },
   "0001832161": {
-   "cap": 7533771.8632,
+   "cap": 7477938.5737,
    "src": "yahoo",
-   "checked": "2026-12-18T22:07:33.685668+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000040570": {
    "cap": 28383259.0,
@@ -62828,9 +61458,9 @@
    "checked": "2026-12-18T22:07:33.685668+00:00"
   },
   "0001973276": {
-   "cap": 1045863449.5940552,
+   "cap": 722678189.864685,
    "src": "yahoo",
-   "checked": "2026-12-19T01:23:07.715197+00:00"
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   },
   "0000082473": {
    "cap": 9630680.202,
@@ -63261,6 +61891,91 @@
    "cap": 182325881.71419144,
    "src": "yahoo",
    "checked": "2026-12-31T17:56:36.698647+00:00"
+  },
+  "0001953021": {
+   "cap": 23145039.923208237,
+   "src": "yahoo",
+   "checked": "2026-12-31T23:41:33.271455+00:00"
+  },
+  "0001941131": {
+   "cap": 121994433.91124964,
+   "src": "yahoo",
+   "checked": "2026-12-31T23:41:33.271455+00:00"
+  },
+  "0001379006": {
+   "cap": 23766150.182783604,
+   "src": "yahoo",
+   "checked": "2026-12-31T23:41:33.271455+00:00"
+  },
+  "0000091847": {
+   "cap": 414511704.583786,
+   "src": "yahoo",
+   "checked": "2026-12-31T23:41:33.271455+00:00"
+  },
+  "0001831359": {
+   "cap": 303784416.0,
+   "src": "yahoo",
+   "checked": "2026-12-31T23:41:33.271455+00:00"
+  },
+  "0001571934": {
+   "cap": 11763372.618522048,
+   "src": "yahoo",
+   "checked": "2026-12-31T23:41:33.271455+00:00"
+  },
+  "0002052547": {
+   "cap": 216480000.0,
+   "src": "yahoo",
+   "checked": "2026-12-31T23:41:33.271455+00:00"
+  },
+  "0001080720": {
+   "cap": 466578436.590075,
+   "src": "yahoo",
+   "checked": "2026-12-31T23:41:33.271455+00:00"
+  },
+  "0000921671": {
+   "cap": 201308082.93633056,
+   "src": "yahoo",
+   "checked": "2026-12-31T23:41:33.271455+00:00"
+  },
+  "0001378701": {
+   "cap": 87554948.751894,
+   "src": "yahoo",
+   "checked": "2026-12-31T23:41:33.271455+00:00"
+  },
+  "0001313510": {
+   "cap": 740505331.3829899,
+   "src": "yahoo",
+   "checked": "2026-12-31T23:41:33.271455+00:00"
+  },
+  "0001438893": {
+   "cap": 140664251.58236504,
+   "src": "yahoo",
+   "checked": "2026-12-31T23:41:33.271455+00:00"
+  },
+  "0001282957": {
+   "cap": 100201788.60500336,
+   "src": "yahoo",
+   "checked": "2026-12-31T23:41:33.271455+00:00"
+  },
+  "0001953988": {
+   "cap": 15558523.711647034,
+   "src": "yahoo",
+   "checked": "2026-12-31T23:41:33.271455+00:00"
+  },
+  "0000811222": {
+   "cap": 22047.238,
+   "src": "yahoo",
+   "checked": "2026-12-31T23:41:33.271455+00:00"
+  },
+  "0001819559": {
+   "cap": 552344932.0626106,
+   "src": "yahoo",
+   "checked": "2026-12-31T23:41:33.271455+00:00"
+  },
+  "0001415397": {
+   "cap": 30466391.18,
+   "src": "yahoo",
+   "checked": "2026-12-31T23:41:33.271455+00:00"
   }
  },
  "events": {
@@ -78970,6 +77685,168 @@
    "groups": [
     "LEAD"
    ]
+  },
+  "0001493152-26-059136": {
+   "acc": "0001493152-26-059136",
+   "form": "8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1574235/000149315226059136/0001493152-26-059136-index.htm",
+   "updated": "2026-12-31T17:28:55-05:00",
+   "issuer": "Eos SENOLYTIX, Inc.",
+   "issuer_cik": "0001574235",
+   "ticker": "MTXL",
+   "cap": 5032841.84,
+   "cap_src": "yahoo",
+   "items": [
+    "1.01",
+    "1.02",
+    "2.01",
+    "3.02",
+    "3.03",
+    "5.01",
+    "5.02",
+    "5.03",
+    "7.01",
+    "9.01"
+   ],
+   "filers": [],
+   "tags": [
+    "CEO change",
+    "Board change"
+   ],
+   "snips": {
+    "CEO change": "[Interim] Higgins, Richard Batycky, Ph.D., Todd Bazemore, Christopher Cabell, M.D. and Anand Varadan resigned as a director of the Company and from all committees of the Board on which they served, effective as of 1:06 p.m. eastern time, and (ii) Peter Ludlum resigned as Interim Chief Executive Officer and Interim Chief Financial Officer of the Company, effective as of the closing of the Merger.",
+    "Board change": "Higgins, Richard Batycky, Ph.D., Todd Bazemore, Christopher Cabell, M.D. and Anand Varadan resigned as a director of the Company and from all committees of the Board on which they served, effective as of 1:06 p.m. eastern time, and (ii) Peter Ludlum resigned as Interim Chief Executive Officer and Interim Chief Financial Officer of the Company, effective as of the closing of the Merger."
+   },
+   "groups": [
+    "LEAD"
+   ]
+  },
+  "0001193125-26-516450": {
+   "acc": "0001193125-26-516450",
+   "form": "8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526516450/0001193125-26-516450-index.htm",
+   "updated": "2026-12-31T17:11:32-05:00",
+   "issuer": "GRAN TIERRA ENERGY INC.",
+   "issuer_cik": "0001273441",
+   "ticker": "GTE",
+   "cap": 363704521.8671665,
+   "cap_src": "yahoo",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "filers": [],
+   "tags": [
+    "Board change"
+   ],
+   "snips": {
+    "Board change": "(\u201cGran Tierra\u201d) appointed Murray Suey as an independent director, effective January 1, 2027."
+   },
+   "groups": [
+    "LEAD"
+   ]
+  },
+  "0001493152-26-059109": {
+   "acc": "0001493152-26-059109",
+   "form": "8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1329606/000149315226059109/0001493152-26-059109-index.htm",
+   "updated": "2026-12-31T16:53:42-05:00",
+   "issuer": "Clean Energy Technologies, Inc.",
+   "issuer_cik": "0001329606",
+   "ticker": "CETY",
+   "cap": 11717176.884682298,
+   "cap_src": "yahoo",
+   "items": [
+    "5.02"
+   ],
+   "filers": [],
+   "tags": [
+    "Board change"
+   ],
+   "snips": {
+    "Board change": "On December 24, 2026, Ruoxin (Skyler) Wang, resigned as a member of the Board of Directors (the \u201c Board \u201d) of Clean Energy Technologies, Inc."
+   },
+   "groups": [
+    "LEAD"
+   ]
+  },
+  "0001193125-26-516362": {
+   "acc": "0001193125-26-516362",
+   "form": "8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/944745/000119312526516362/0001193125-26-516362-index.htm",
+   "updated": "2026-12-31T16:05:16-05:00",
+   "issuer": "CIVISTA BANCSHARES, INC.",
+   "issuer_cik": "0000944745",
+   "ticker": "CIVB",
+   "cap": 495839157.49933815,
+   "cap_src": "yahoo",
+   "items": [
+    "5.02",
+    "9.01"
+   ],
+   "filers": [],
+   "tags": [
+    "CEO change"
+   ],
+   "snips": {
+    "CEO change": "Parcher\u2019s salary in connection with his promotion to Chief Executive Officer and President of the Bank in August 2026."
+   },
+   "groups": [
+    "LEAD"
+   ]
+  },
+  "0001193125-26-516364": {
+   "acc": "0001193125-26-516364",
+   "form": "8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1534133/000119312526516364/0001193125-26-516364-index.htm",
+   "updated": "2026-12-31T16:05:14-05:00",
+   "issuer": "CalciMedica, Inc.",
+   "issuer_cik": "0001534133",
+   "ticker": "CALC",
+   "cap": 4978297.5977271795,
+   "cap_src": "yahoo",
+   "items": [
+    "5.02"
+   ],
+   "filers": [],
+   "tags": [
+    "Officer change"
+   ],
+   "snips": {
+    "Officer change": "Dunn would step down from his position as President of the Company."
+   },
+   "groups": [
+    "LEAD"
+   ]
+  },
+  "0001683168-26-009851": {
+   "acc": "0001683168-26-009851",
+   "form": "8-K",
+   "link": "https://www.sec.gov/Archives/edgar/data/1953988/000168316826009851/0001683168-26-009851-index.htm",
+   "updated": "2026-12-31T15:58:11-05:00",
+   "issuer": "Helio Corp /FL/",
+   "issuer_cik": "0001953988",
+   "ticker": "HLEO",
+   "cap": 15558523.711647034,
+   "cap_src": "yahoo",
+   "items": [
+    "5.02"
+   ],
+   "filers": [],
+   "tags": [
+    "CEO change",
+    "CFO change",
+    "Board change"
+   ],
+   "snips": {
+    "CEO change": "Cabrera\u2019s resignation as Chief Executive Officer, Chairman of the Board and director.",
+    "CFO change": "Appointment of Mark Knauf as Chief Executive Officer and Director At the Special Meeting, the Board appointed Mark Knauf, the Company\u2019s Chief Financial Officer, as Chief Executive Officer and principal executive officer of the Company, effective upon Mr.",
+    "Board change": "Knauf will serve as Chief Executive Officer at the pleasure of the Board, until his earlier resignation or removal by the Board."
+   },
+   "groups": [
+    "LEAD"
+   ]
   }
  },
  "signals": {
@@ -80537,6 +79414,12 @@
     "d": "2026-12-18",
     "acc": "0001193125-26-503422",
     "link": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526503422/0001193125-26-503422-index.htm"
+   },
+   {
+    "t": "Board change",
+    "d": "2026-12-31",
+    "acc": "0001193125-26-516450",
+    "link": "https://www.sec.gov/Archives/edgar/data/1273441/000119312526516450/0001193125-26-516450-index.htm"
    }
   ],
   "0000008504": [
@@ -84851,6 +83734,12 @@
     "d": "2026-10-23",
     "acc": "0001193125-26-430445",
     "link": "https://www.sec.gov/Archives/edgar/data/944745/000119312526430445/0001193125-26-430445-index.htm"
+   },
+   {
+    "t": "CEO change",
+    "d": "2026-12-31",
+    "acc": "0001193125-26-516362",
+    "link": "https://www.sec.gov/Archives/edgar/data/944745/000119312526516362/0001193125-26-516362-index.htm"
    }
   ],
   "0001828972": [
@@ -85953,6 +84842,12 @@
     "d": "2026-12-22",
     "acc": "0001493152-26-057787",
     "link": "https://www.sec.gov/Archives/edgar/data/1566610/000149315226057787/0001493152-26-057787-index.htm"
+   },
+   {
+    "t": "13D Item 4",
+    "d": "2026-12-31",
+    "acc": "0001493152-26-059138",
+    "link": "https://www.sec.gov/Archives/edgar/data/1566610/000149315226059138/0001493152-26-059138-index.htm"
    }
   ],
   "0001952670": [
@@ -99551,6 +98446,12 @@
     "d": "2026-11-30",
     "acc": "0001493152-26-054708",
     "link": "https://www.sec.gov/Archives/edgar/data/1329606/000149315226054708/0001493152-26-054708-index.htm"
+   },
+   {
+    "t": "Board change",
+    "d": "2026-12-31",
+    "acc": "0001493152-26-059109",
+    "link": "https://www.sec.gov/Archives/edgar/data/1329606/000149315226059109/0001493152-26-059109-index.htm"
    }
   ],
   "0001489993": [
@@ -103161,6 +102062,12 @@
     "d": "2026-12-16",
     "acc": "0001193125-26-499655",
     "link": "https://www.sec.gov/Archives/edgar/data/1534133/000119312526499655/0001193125-26-499655-index.htm"
+   },
+   {
+    "t": "Officer change",
+    "d": "2026-12-31",
+    "acc": "0001193125-26-516364",
+    "link": "https://www.sec.gov/Archives/edgar/data/1534133/000119312526516364/0001193125-26-516364-index.htm"
    }
   ],
   "0001340677": [
@@ -104743,6 +103650,18 @@
     "d": "2026-12-30",
     "acc": "0001493152-26-058925",
     "link": "https://www.sec.gov/Archives/edgar/data/1574235/000149315226058925/0001493152-26-058925-index.htm"
+   },
+   {
+    "t": "CEO change",
+    "d": "2026-12-31",
+    "acc": "0001493152-26-059136",
+    "link": "https://www.sec.gov/Archives/edgar/data/1574235/000149315226059136/0001493152-26-059136-index.htm"
+   },
+   {
+    "t": "Board change",
+    "d": "2026-12-31",
+    "acc": "0001493152-26-059136",
+    "link": "https://www.sec.gov/Archives/edgar/data/1574235/000149315226059136/0001493152-26-059136-index.htm"
    }
   ],
   "0002119292": [
@@ -104839,6 +103758,50 @@
     "d": "2026-12-31",
     "acc": "0001213900-26-134225",
     "link": "https://www.sec.gov/Archives/edgar/data/1972529/000121390026134225/0001213900-26-134225-index.htm"
+   }
+  ],
+  "0001953988": [
+   {
+    "t": "CEO change",
+    "d": "2026-12-31",
+    "acc": "0001683168-26-009851",
+    "link": "https://www.sec.gov/Archives/edgar/data/1953988/000168316826009851/0001683168-26-009851-index.htm"
+   },
+   {
+    "t": "CFO change",
+    "d": "2026-12-31",
+    "acc": "0001683168-26-009851",
+    "link": "https://www.sec.gov/Archives/edgar/data/1953988/000168316826009851/0001683168-26-009851-index.htm"
+   },
+   {
+    "t": "Board change",
+    "d": "2026-12-31",
+    "acc": "0001683168-26-009851",
+    "link": "https://www.sec.gov/Archives/edgar/data/1953988/000168316826009851/0001683168-26-009851-index.htm"
+   },
+   {
+    "t": "Board change",
+    "d": "2026-01-27",
+    "acc": "0001213900-26-008282",
+    "link": "https://www.sec.gov/Archives/edgar/data/1953988/000121390026008282/0001213900-26-008282-index.htm"
+   },
+   {
+    "t": "CFO change",
+    "d": "2026-01-20",
+    "acc": "0001213900-26-005608",
+    "link": "https://www.sec.gov/Archives/edgar/data/1953988/000121390026005608/0001213900-26-005608-index.htm"
+   },
+   {
+    "t": "CEO change",
+    "d": "2026-01-05",
+    "acc": "0001213900-26-000862",
+    "link": "https://www.sec.gov/Archives/edgar/data/1953988/000121390026000862/0001213900-26-000862-index.htm"
+   },
+   {
+    "t": "Board change",
+    "d": "2026-01-05",
+    "acc": "0001213900-26-000862",
+    "link": "https://www.sec.gov/Archives/edgar/data/1953988/000121390026000862/0001213900-26-000862-index.htm"
    }
   ]
  },
@@ -170351,6 +169314,440 @@
     "CFO change": "(the \u201cCompany\u201d) announced that Matthew Sobczyk had been appointed to serve as the Chief Financial Officer of the Company, effective as of the same date (the \u201cEffective Date\u201d)."
    },
    "d": "2026-12-31"
+  },
+  "0001493152-26-059136": {
+   "tags": [
+    "CEO change",
+    "Board change"
+   ],
+   "snips": {
+    "CEO change": "[Interim] Higgins, Richard Batycky, Ph.D., Todd Bazemore, Christopher Cabell, M.D. and Anand Varadan resigned as a director of the Company and from all committees of the Board on which they served, effective as of 1:06 p.m. eastern time, and (ii) Peter Ludlum resigned as Interim Chief Executive Officer and Interim Chief Financial Officer of the Company, effective as of the closing of the Merger.",
+    "Board change": "Higgins, Richard Batycky, Ph.D., Todd Bazemore, Christopher Cabell, M.D. and Anand Varadan resigned as a director of the Company and from all committees of the Board on which they served, effective as of 1:06 p.m. eastern time, and (ii) Peter Ludlum resigned as Interim Chief Executive Officer and Interim Chief Financial Officer of the Company, effective as of the closing of the Merger."
+   },
+   "d": "2026-12-31"
+  },
+  "0001437749-26-040994": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001178913-26-005965": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001493152-26-059133": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001213900-26-134660": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001477932-26-007858": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001104659-26-142023": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001171843-26-008328": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001493152-26-059130": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001193125-26-516450": {
+   "tags": [
+    "Board change"
+   ],
+   "snips": {
+    "Board change": "(\u201cGran Tierra\u201d) appointed Murray Suey as an independent director, effective January 1, 2027."
+   },
+   "d": "2026-12-31"
+  },
+  "0001253986-26-000072": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001437749-26-040990": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001213900-26-134651": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001104659-26-142007": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001213900-26-134649": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001570562-26-000089": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001437749-26-040989": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001493152-26-059109": {
+   "tags": [
+    "Board change"
+   ],
+   "snips": {
+    "Board change": "On December 24, 2026, Ruoxin (Skyler) Wang, resigned as a member of the Board of Directors (the \u201c Board \u201d) of Clean Energy Technologies, Inc."
+   },
+   "d": "2026-12-31"
+  },
+  "0001628280-26-081611": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001493152-26-059096": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001628280-26-081606": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001104659-26-141994": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0000929638-26-004943": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001493152-26-059073": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001493152-26-059072": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001213900-26-134630": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001213900-26-134628": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001213900-26-134627": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001213900-26-134622": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001140361-26-050055": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001213900-26-134616": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001493152-26-059063": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001493152-26-059060": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001493152-26-059059": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001493152-26-059062": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001193125-26-516394": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001213900-26-134590": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001104659-26-141970": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001493152-26-059052": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001193125-26-516367": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001437749-26-040977": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001193125-26-516363": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001193125-26-516362": {
+   "tags": [
+    "CEO change"
+   ],
+   "snips": {
+    "CEO change": "Parcher\u2019s salary in connection with his promotion to Chief Executive Officer and President of the Bank in August 2026."
+   },
+   "d": "2026-12-31"
+  },
+  "0001193125-26-516364": {
+   "tags": [
+    "Officer change"
+   ],
+   "snips": {
+    "Officer change": "Dunn would step down from his position as President of the Company."
+   },
+   "d": "2026-12-31"
+  },
+  "0001185185-26-006337": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001437749-26-040975": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001213900-26-134567": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001104659-26-141959": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001372514-26-000097": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001865200-26-000131": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001683168-26-009851": {
+   "tags": [
+    "CEO change",
+    "CFO change",
+    "Board change"
+   ],
+   "snips": {
+    "CEO change": "Cabrera\u2019s resignation as Chief Executive Officer, Chairman of the Board and director.",
+    "CFO change": "Appointment of Mark Knauf as Chief Executive Officer and Director At the Special Meeting, the Board appointed Mark Knauf, the Company\u2019s Chief Financial Officer, as Chief Executive Officer and principal executive officer of the Company, effective upon Mr.",
+    "Board change": "Knauf will serve as Chief Executive Officer at the pleasure of the Board, until his earlier resignation or removal by the Board."
+   },
+   "d": "2026-12-31"
+  },
+  "0001662972-26-000188": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001482430-26-000058": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001437749-26-040970": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001477932-26-007851": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001683168-26-009845": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001062993-26-006718": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001193125-26-409817": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001193125-26-395696": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001193125-26-392096": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001193125-26-316153": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001193125-26-315066": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001193125-26-313253": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001193125-26-312446": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001193125-26-271237": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001193125-26-251688": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001193125-26-229611": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001193125-26-197754": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001683168-26-004704": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001213900-26-051035": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001213900-26-048545": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001213900-26-026159": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001213900-26-020758": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001213900-26-015666": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001213900-26-008282": {
+   "tags": [
+    "Board change"
+   ],
+   "snips": {
+    "Board change": "Appointment of Independent Directors On January 21, 2026, the Board of Directors (the \u201cBoard\u201d) of Helio Corporation (the \u201cCompany\u201d) appointed Vikas \u201cVik\u201d Parti as a member of the Board, effective immediately."
+   },
+   "d": "2026-12-31"
+  },
+  "0001213900-26-005608": {
+   "tags": [
+    "CFO change"
+   ],
+   "snips": {
+    "CFO change": "Compensatory Arrangements of Certain Officers Appointment of Chief Financial Officer On January 19, 2026, the Board of Directors (the \u201cBoard\u201d) of Helio Corporation (the \u201cCompany\u201d) appointed Mark Knauf as Chief Financial Officer of the Company, effective as of January 19, 2026."
+   },
+   "d": "2026-12-31"
+  },
+  "0001213900-26-005256": {
+   "tags": [],
+   "snips": {},
+   "d": "2026-12-31"
+  },
+  "0001213900-26-000862": {
+   "tags": [
+    "CEO change",
+    "Board change"
+   ],
+   "snips": {
+    "CEO change": "Compensatory Arrangements of Certain Officers Appointment of Chief Executive Officer and Chairman of the Board On January 5, 2026, the Company\u2019s Board of Directors (the \u201cBoard\u201d) appointed Edward Cabrera as the Chief Executive Officer of the Company and as the Chairman of the Company\u2019s Board of Directors, effective January 5, 2026 (the \u201cEffective Date\u201d).",
+    "Board change": "Cabrera\u2019s appointment to serve as Chairman of the Board is subject to his reelection as a member of the Board of Directors by the Company\u2019s stockholders pursuant to the Florida Business Corporation Act and the Company\u2019s bylaws."
+   },
+   "d": "2026-12-31"
   }
  },
  "catalysts": {
@@ -177273,6 +176670,24 @@
     "issuer": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
     "ticker": "LEO",
     "link": "https://www.sec.gov/Archives/edgar/data/818972/000151028126000568/0001510281-26-000568-index.htm"
+   },
+   {
+    "acc": "0001510281-26-000582",
+    "key": "0001510281",
+    "owner": "Saba Capital Management, L.P.",
+    "role": "10% owner",
+    "insider": false,
+    "d": "2026-12-30",
+    "filed": "2026-12-31T18:17:33-05:00",
+    "usd": 16669,
+    "shares": 2998.0,
+    "price": 5.56,
+    "pct_added": 0.0,
+    "new_position": false,
+    "plan": false,
+    "issuer": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
+    "ticker": "LEO",
+    "link": "https://www.sec.gov/Archives/edgar/data/818972/000151028126000582/0001510281-26-000582-index.htm"
    }
   ],
   "0000108985": [
@@ -179833,6 +179248,24 @@
     "issuer": "INTERNATIONAL TOWER HILL MINES LTD",
     "ticker": "THM",
     "link": "https://www.sec.gov/Archives/edgar/data/1134115/000112329226001729/0001123292-26-001729-index.htm"
+   },
+   {
+    "acc": "0001123292-26-001731",
+    "key": "0002150768",
+    "owner": "Wiens David Victor",
+    "role": "Chief Executive Officer, Director",
+    "insider": true,
+    "d": "2026-12-29",
+    "filed": "2026-12-31T16:08:25-05:00",
+    "usd": 11450,
+    "shares": 10000.0,
+    "price": 1.145,
+    "pct_added": 4.7,
+    "new_position": false,
+    "plan": false,
+    "issuer": "INTERNATIONAL TOWER HILL MINES LTD",
+    "ticker": "THM",
+    "link": "https://www.sec.gov/Archives/edgar/data/1134115/000112329226001731/0001123292-26-001731-index.htm"
    }
   ],
   "0001431567": [
@@ -186249,6 +185682,24 @@
     "issuer": "CV Sciences, Inc.",
     "ticker": "CVSI",
     "link": "https://www.sec.gov/Archives/edgar/data/1510964/000120255726000016/0001202557-26-000016-index.htm"
+   },
+   {
+    "acc": "0001202557-26-000017",
+    "key": "0001202557",
+    "owner": "CHEEVER CHARLIE E III",
+    "role": "10% owner",
+    "insider": false,
+    "d": "2026-12-31",
+    "filed": "2026-12-31T17:27:26-05:00",
+    "usd": 22650,
+    "shares": 2265000.0,
+    "price": 0.01,
+    "pct_added": 5.1,
+    "new_position": false,
+    "plan": false,
+    "issuer": "CV Sciences, Inc.",
+    "ticker": "CVSI",
+    "link": "https://www.sec.gov/Archives/edgar/data/1510964/000120255726000017/0001202557-26-000017-index.htm"
    }
   ],
   "0000879635": [
@@ -187715,6 +187166,24 @@
     "issuer": "SS Innovations International, Inc.",
     "ticker": "SSII",
     "link": "https://www.sec.gov/Archives/edgar/data/1676163/000121390026132713/0001213900-26-132713-index.htm"
+   },
+   {
+    "acc": "0001213900-26-134637",
+    "key": "0002035070",
+    "owner": "Adams Timothy P.",
+    "role": "Director",
+    "insider": true,
+    "d": "2026-12-29",
+    "filed": "2026-12-31T16:34:43-05:00",
+    "usd": 1614,
+    "shares": 1291.0,
+    "price": 1.25,
+    "pct_added": 1.2,
+    "new_position": false,
+    "plan": false,
+    "issuer": "SS Innovations International, Inc.",
+    "ticker": "SSII",
+    "link": "https://www.sec.gov/Archives/edgar/data/1676163/000121390026134637/0001213900-26-134637-index.htm"
    }
   ],
   "0001865200": [
@@ -191683,6 +191152,24 @@
     "issuer": "CervoMed Inc.",
     "ticker": "CRVO",
     "link": "https://www.sec.gov/Archives/edgar/data/1053691/000143774926037784/0001437749-26-037784-index.htm"
+   },
+   {
+    "acc": "0001437749-26-040983",
+    "key": "0001335822",
+    "owner": "Gregoire Sylvie",
+    "role": "Director",
+    "insider": true,
+    "d": "2026-11-18",
+    "filed": "2026-12-31T16:30:51-05:00",
+    "usd": 152526,
+    "shares": 100000.0,
+    "price": 1.5253,
+    "pct_added": 800.0,
+    "new_position": false,
+    "plan": false,
+    "issuer": "CervoMed Inc.",
+    "ticker": "CRVO",
+    "link": "https://www.sec.gov/Archives/edgar/data/1053691/000143774926040983/0001437749-26-040983-index.htm"
    }
   ],
   "0001606242": [
@@ -193925,6 +193412,24 @@
     "issuer": "CROSS TIMBERS ROYALTY TRUST",
     "ticker": "CRT",
     "link": "https://www.sec.gov/Archives/edgar/data/881787/000110465926140613/0001104659-26-140613-index.htm"
+   },
+   {
+    "acc": "0001104659-26-141976",
+    "key": "0001168602",
+    "owner": "OLIVER ERIC L + 2 related",
+    "role": "10% owner",
+    "insider": false,
+    "d": "2026-12-30",
+    "filed": "2026-12-31T16:15:15-05:00",
+    "usd": 347806,
+    "shares": 25731.0,
+    "price": 13.517,
+    "pct_added": 2.4,
+    "new_position": false,
+    "plan": false,
+    "issuer": "CROSS TIMBERS ROYALTY TRUST",
+    "ticker": "CRT",
+    "link": "https://www.sec.gov/Archives/edgar/data/881787/000110465926141976/0001104659-26-141976-index.htm"
    }
   ],
   "0002048951": [
@@ -195467,6 +194972,24 @@
     "issuer": "LENZ Therapeutics, Inc.",
     "ticker": "LENZ",
     "link": "https://www.sec.gov/Archives/edgar/data/1815776/000137360426000095/0001373604-26-000095-index.htm"
+   },
+   {
+    "acc": "0001373604-26-000097",
+    "key": "0001373603",
+    "owner": "Leonard Braden Michael",
+    "role": "10% owner",
+    "insider": false,
+    "d": "2026-12-31",
+    "filed": "2026-12-31T16:42:34-05:00",
+    "usd": 576164,
+    "shares": 211391.0,
+    "price": 2.7256,
+    "pct_added": 4.8,
+    "new_position": false,
+    "plan": false,
+    "issuer": "LENZ Therapeutics, Inc.",
+    "ticker": "LENZ",
+    "link": "https://www.sec.gov/Archives/edgar/data/1815776/000137360426000097/0001373604-26-000097-index.htm"
    }
   ],
   "0002097725": [
@@ -196389,6 +195912,24 @@
     "issuer": "Beamr Imaging Ltd.",
     "ticker": "BMR",
     "link": "https://www.sec.gov/Archives/edgar/data/1899005/000121390026124653/0001213900-26-124653-index.htm"
+   },
+   {
+    "acc": "0001213900-26-134426",
+    "key": "0001981861",
+    "owner": "Carmel Sharon",
+    "role": "Chief Executive Officer, Director",
+    "insider": true,
+    "d": "2026-12-30",
+    "filed": "2026-12-31T13:36:23-05:00",
+    "usd": 17500,
+    "shares": 25000.0,
+    "price": 0.7,
+    "pct_added": 0.7,
+    "new_position": false,
+    "plan": false,
+    "issuer": "Beamr Imaging Ltd.",
+    "ticker": "BMR",
+    "link": "https://www.sec.gov/Archives/edgar/data/1899005/000121390026134426/0001213900-26-134426-index.htm"
    }
   ],
   "0001959455": [
@@ -204863,6 +204404,24 @@
     "issuer": "MIND TECHNOLOGY, INC",
     "ticker": "MIND",
     "link": "https://www.sec.gov/Archives/edgar/data/926423/000143774926040899/0001437749-26-040899-index.htm"
+   },
+   {
+    "acc": "0001437749-26-040978",
+    "key": "0001062154",
+    "owner": "BLUM PETER H",
+    "role": "Director",
+    "insider": true,
+    "d": "2026-12-30",
+    "filed": "2026-12-31T16:15:18-05:00",
+    "usd": 35100,
+    "shares": 10000.0,
+    "price": 3.51,
+    "pct_added": 4.2,
+    "new_position": false,
+    "plan": false,
+    "issuer": "MIND TECHNOLOGY, INC",
+    "ticker": "MIND",
+    "link": "https://www.sec.gov/Archives/edgar/data/926423/000143774926040978/0001437749-26-040978-index.htm"
    }
   ],
   "0001517022": [
@@ -208807,6 +208366,24 @@
     "issuer": "Bambusa Therapeutics, Inc.",
     "ticker": "BBTX",
     "link": "https://www.sec.gov/Archives/edgar/data/2044950/000123191926001797/0001231919-26-001797-index.htm"
+   },
+   {
+    "acc": "0001231919-26-001805",
+    "key": "0001346824",
+    "owner": "RA CAPITAL MANAGEMENT, L.P. + 4 related",
+    "role": "Director",
+    "insider": true,
+    "d": "2026-12-31",
+    "filed": "2026-12-31T17:09:56-05:00",
+    "usd": 1862337,
+    "shares": 126749.0,
+    "price": 14.6931,
+    "pct_added": 2.1,
+    "new_position": false,
+    "plan": false,
+    "issuer": "Bambusa Therapeutics, Inc.",
+    "ticker": "BBTX",
+    "link": "https://www.sec.gov/Archives/edgar/data/2044950/000123191926001805/0001231919-26-001805-index.htm"
    }
   ],
   "0001659494": [
@@ -208948,429 +208525,89 @@
     "ticker": "LGPS",
     "link": "https://www.sec.gov/Archives/edgar/data/2040290/000149315226058921/0001493152-26-058921-index.htm"
    }
+  ],
+  "0001953021": [
+   {
+    "acc": "0001213900-26-134633",
+    "key": "0002090299",
+    "owner": "Demir Yaman",
+    "role": "Director",
+    "insider": true,
+    "d": "2026-12-30",
+    "filed": "2026-12-31T16:30:46-05:00",
+    "usd": 114950,
+    "shares": 95000.0,
+    "price": 1.21,
+    "pct_added": null,
+    "new_position": true,
+    "plan": false,
+    "issuer": "Mega Matrix Inc",
+    "ticker": "MPU",
+    "link": "https://www.sec.gov/Archives/edgar/data/1953021/000121390026134633/0001213900-26-134633-index.htm"
+   }
+  ],
+  "0000888981": [
+   {
+    "acc": "0001079973-26-001671",
+    "key": "0002075433",
+    "owner": "Westenburg Kevin Camerer",
+    "role": "President, Director",
+    "insider": true,
+    "d": "2026-12-30",
+    "filed": "2026-12-31T16:22:25-05:00",
+    "usd": 19995,
+    "shares": 9500.0,
+    "price": 2.1047,
+    "pct_added": 4.7,
+    "new_position": false,
+    "plan": false,
+    "issuer": "NOCOPI TECHNOLOGIES INC/MD/",
+    "ticker": "NNUP",
+    "link": "https://www.sec.gov/Archives/edgar/data/888981/000107997326001671/0001079973-26-001671-index.htm"
+   }
+  ],
+  "0001720580": [
+   {
+    "acc": "0001193125-26-516358",
+    "key": "0001340875",
+    "owner": "Schor Chen",
+    "role": "President & CEO, Director",
+    "insider": true,
+    "d": "2026-12-29",
+    "filed": "2026-12-31T16:03:10-05:00",
+    "usd": 682,
+    "shares": 450.0,
+    "price": 1.5163,
+    "pct_added": 6.6,
+    "new_position": false,
+    "plan": false,
+    "issuer": "Adicet Bio, Inc.",
+    "ticker": "ACET",
+    "link": "https://www.sec.gov/Archives/edgar/data/1720580/000119312526516358/0001193125-26-516358-index.htm"
+   }
+  ],
+  "0000902791": [
+   {
+    "acc": "0002064118-26-000006",
+    "key": "0002064118",
+    "owner": "Finn Mark Steven",
+    "role": "Director",
+    "insider": true,
+    "d": "2026-12-31",
+    "filed": "2026-12-31T13:53:45-05:00",
+    "usd": 27420,
+    "shares": 1000.0,
+    "price": 27.42,
+    "pct_added": 4.3,
+    "new_position": false,
+    "plan": false,
+    "issuer": "BARRETT BUSINESS SERVICES INC",
+    "ticker": "BBSI",
+    "link": "https://www.sec.gov/Archives/edgar/data/902791/000206411826000006/0002064118-26-000006-index.htm"
+   }
   ]
  },
  "seen4": {
-  "0000899140-26-001449": "2026-12-21T23:04:40.671441+00:00",
-  "0000899140-26-001448": "2026-12-21T23:04:40.671441+00:00",
-  "0001008886-26-000272": "2026-12-21T23:04:40.671441+00:00",
-  "0002060757-26-000065": "2026-12-21T23:04:40.671441+00:00",
-  "0000899140-26-001447": "2026-12-21T23:04:40.671441+00:00",
-  "0000899140-26-001446": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505843": "2026-12-21T23:04:40.671441+00:00",
-  "0000899140-26-001445": "2026-12-21T23:04:40.671441+00:00",
-  "0002171198-26-000004": "2026-12-21T23:04:40.671441+00:00",
-  "0001008886-26-000271": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505841": "2026-12-21T23:04:40.671441+00:00",
-  "0001398344-26-022121": "2026-12-21T23:04:40.671441+00:00",
-  "0001702455-26-000016": "2026-12-21T23:04:40.671441+00:00",
-  "0000093410-26-000218": "2026-12-21T23:04:40.671441+00:00",
-  "0000093410-26-000217": "2026-12-21T23:04:40.671441+00:00",
-  "0000093410-26-000216": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505817": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080728": "2026-12-21T23:04:40.671441+00:00",
-  "0000093410-26-000215": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040501": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040498": "2026-12-21T23:04:40.671441+00:00",
-  "0001766502-26-000080": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040496": "2026-12-21T23:04:40.671441+00:00",
-  "0001786925-26-000045": "2026-12-21T23:04:40.671441+00:00",
-  "0000905148-26-005426": "2026-12-21T23:04:40.671441+00:00",
-  "0001786951-26-000034": "2026-12-21T23:04:40.671441+00:00",
-  "0002108318-26-000002": "2026-12-21T23:04:40.671441+00:00",
-  "0001536588-26-000057": "2026-12-21T23:04:40.671441+00:00",
-  "0002039770-26-000003": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505792": "2026-12-21T23:04:40.671441+00:00",
-  "0001921890-26-000007": "2026-12-21T23:04:40.671441+00:00",
-  "0002013653-26-000005": "2026-12-21T23:04:40.671441+00:00",
-  "0001582328-26-000019": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505787": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505726": "2026-12-21T23:04:40.671441+00:00",
-  "0000947871-26-001120": "2026-12-21T23:04:40.671441+00:00",
-  "0000947871-26-001119": "2026-12-21T23:04:40.671441+00:00",
-  "0001601805-26-000007": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505623": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505619": "2026-12-21T23:04:40.671441+00:00",
-  "0000947871-26-001118": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505612": "2026-12-21T23:04:40.671441+00:00",
-  "0000950157-26-001377": "2026-12-21T23:04:40.671441+00:00",
-  "0001601806-26-000007": "2026-12-21T23:04:40.671441+00:00",
-  "0000904290-26-000010": "2026-12-21T23:04:40.671441+00:00",
-  "0000950157-26-001376": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505605": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040491": "2026-12-21T23:04:40.671441+00:00",
-  "0000947871-26-001117": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040489": "2026-12-21T23:04:40.671441+00:00",
-  "0000947871-26-001116": "2026-12-21T23:04:40.671441+00:00",
-  "0000928054-26-000124": "2026-12-21T23:04:40.671441+00:00",
-  "0001812044-26-000007": "2026-12-21T23:04:40.671441+00:00",
-  "0000947871-26-001115": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040484": "2026-12-21T23:04:40.671441+00:00",
-  "0001895106-26-000026": "2026-12-21T23:04:40.671441+00:00",
-  "0000947871-26-001114": "2026-12-21T23:04:40.671441+00:00",
-  "0002116164-26-000004": "2026-12-21T23:04:40.671441+00:00",
-  "0001218163-26-000010": "2026-12-21T23:04:40.671441+00:00",
-  "0000947871-26-001113": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040482": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040479": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505544": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505541": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505538": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040476": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505536": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080714": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505534": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040474": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505530": "2026-12-21T23:04:40.671441+00:00",
-  "0001339396-26-000104": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505494": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505464": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131439": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505461": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505452": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131437": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505451": "2026-12-21T23:04:40.671441+00:00",
-  "0001314727-26-000114": "2026-12-21T23:04:40.671441+00:00",
-  "0002102240-26-000005": "2026-12-21T23:04:40.671441+00:00",
-  "0001037976-26-000207": "2026-12-21T23:04:40.671441+00:00",
-  "0001161697-26-000271": "2026-12-21T23:04:40.671441+00:00",
-  "0001037976-26-000205": "2026-12-21T23:04:40.671441+00:00",
-  "0001468327-26-000115": "2026-12-21T23:04:40.671441+00:00",
-  "0001161697-26-000269": "2026-12-21T23:04:40.671441+00:00",
-  "0001140361-26-049037": "2026-12-21T23:04:40.671441+00:00",
-  "0001468327-26-000114": "2026-12-21T23:04:40.671441+00:00",
-  "0001181928-26-000044": "2026-12-21T23:04:40.671441+00:00",
-  "0001161697-26-000267": "2026-12-21T23:04:40.671441+00:00",
-  "0000907654-26-000136": "2026-12-21T23:04:40.671441+00:00",
-  "0000906163-26-000107": "2026-12-21T23:04:40.671441+00:00",
-  "0002042741-26-000004": "2026-12-21T23:04:40.671441+00:00",
-  "0001468327-26-000113": "2026-12-21T23:04:40.671441+00:00",
-  "0000907654-26-000135": "2026-12-21T23:04:40.671441+00:00",
-  "0001104659-26-139680": "2026-12-21T23:04:40.671441+00:00",
-  "0001865200-26-000123": "2026-12-21T23:04:40.671441+00:00",
-  "0001484697-26-000011": "2026-12-21T23:04:40.671441+00:00",
-  "0001842190-26-000016": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080707": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080706": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080705": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080703": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080702": "2026-12-21T23:04:40.671441+00:00",
-  "0001865200-26-000122": "2026-12-21T23:04:40.671441+00:00",
-  "0001031082-26-000013": "2026-12-21T23:04:40.671441+00:00",
-  "0000726958-26-000102": "2026-12-21T23:04:40.671441+00:00",
-  "0001865200-26-000121": "2026-12-21T23:04:40.671441+00:00",
-  "0001743693-26-000010": "2026-12-21T23:04:40.671441+00:00",
-  "0002135314-26-000021": "2026-12-21T23:04:40.671441+00:00",
-  "0001918426-26-000005": "2026-12-21T23:04:40.671441+00:00",
-  "0001865200-26-000120": "2026-12-21T23:04:40.671441+00:00",
-  "0002148161-26-000019": "2026-12-21T23:04:40.671441+00:00",
-  "0000906107-26-000095": "2026-12-21T23:04:40.671441+00:00",
-  "0001485957-26-000006": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040467": "2026-12-21T23:04:40.671441+00:00",
-  "0000726958-26-000100": "2026-12-21T23:04:40.671441+00:00",
-  "0001666120-26-000059": "2026-12-21T23:04:40.671441+00:00",
-  "0001768217-26-000014": "2026-12-21T23:04:40.671441+00:00",
-  "0001707112-26-000013": "2026-12-21T23:04:40.671441+00:00",
-  "0002145960-26-000006": "2026-12-21T23:04:40.671441+00:00",
-  "0001666121-26-000044": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505361": "2026-12-21T23:04:40.671441+00:00",
-  "0000906107-26-000094": "2026-12-21T23:04:40.671441+00:00",
-  "0001901021-26-000026": "2026-12-21T23:04:40.671441+00:00",
-  "0000726958-26-000098": "2026-12-21T23:04:40.671441+00:00",
-  "0001480603-26-000006": "2026-12-21T23:04:40.671441+00:00",
-  "0001104659-26-139656": "2026-12-21T23:04:40.671441+00:00",
-  "0001865200-26-000119": "2026-12-21T23:04:40.671441+00:00",
-  "0002143073-26-000011": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040466": "2026-12-21T23:04:40.671441+00:00",
-  "0001865200-26-000118": "2026-12-21T23:04:40.671441+00:00",
-  "0001170817-26-000013": "2026-12-21T23:04:40.671441+00:00",
-  "0001608347-26-000024": "2026-12-21T23:04:40.671441+00:00",
-  "0001865200-26-000117": "2026-12-21T23:04:40.671441+00:00",
-  "0001800327-26-000005": "2026-12-21T23:04:40.671441+00:00",
-  "0001477932-26-007667": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505347": "2026-12-21T23:04:40.671441+00:00",
-  "0000037472-26-000139": "2026-12-21T23:04:40.671441+00:00",
-  "0001104659-26-139650": "2026-12-21T23:04:40.671441+00:00",
-  "0000109380-26-000131": "2026-12-21T23:04:40.671441+00:00",
-  "0001336706-26-000100": "2026-12-21T23:04:40.671441+00:00",
-  "0001336706-26-000099": "2026-12-21T23:04:40.671441+00:00",
-  "0001336706-26-000098": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505343": "2026-12-21T23:04:40.671441+00:00",
-  "0001336706-26-000097": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080694": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080692": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080691": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080690": "2026-12-21T23:04:40.671441+00:00",
-  "0001493152-26-057677": "2026-12-21T23:04:40.671441+00:00",
-  "0001493152-26-057676": "2026-12-21T23:04:40.671441+00:00",
-  "0001332596-26-000010": "2026-12-21T23:04:40.671441+00:00",
-  "0002023849-26-000016": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505338": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505337": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505335": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505336": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505334": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505333": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131390": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131389": "2026-12-21T23:04:40.671441+00:00",
-  "0001773089-26-000004": "2026-12-21T23:04:40.671441+00:00",
-  "0001918953-26-000013": "2026-12-21T23:04:40.671441+00:00",
-  "0001491981-26-000007": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505327": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505326": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080682": "2026-12-21T23:04:40.671441+00:00",
-  "0000858877-26-000220": "2026-12-21T23:04:40.671441+00:00",
-  "0001809519-26-000250": "2026-12-21T23:04:40.671441+00:00",
-  "0001819810-26-000149": "2026-12-21T23:04:40.671441+00:00",
-  "0001375820-26-000005": "2026-12-21T23:04:40.671441+00:00",
-  "0002048500-26-000020": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505310": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505309": "2026-12-21T23:04:40.671441+00:00",
-  "0001491154-26-000011": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505307": "2026-12-21T23:04:40.671441+00:00",
-  "0002048593-26-000019": "2026-12-21T23:04:40.671441+00:00",
-  "0002078559-26-000018": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505305": "2026-12-21T23:04:40.671441+00:00",
-  "0001338883-26-000011": "2026-12-21T23:04:40.671441+00:00",
-  "0001032235-26-000016": "2026-12-21T23:04:40.671441+00:00",
-  "0001672013-26-000195": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080680": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040462": "2026-12-21T23:04:40.671441+00:00",
-  "0001049521-26-000108": "2026-12-21T23:04:40.671441+00:00",
-  "0001672013-26-000194": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040461": "2026-12-21T23:04:40.671441+00:00",
-  "0001434647-26-000095": "2026-12-21T23:04:40.671441+00:00",
-  "0001434647-26-000094": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040460": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040459": "2026-12-21T23:04:40.671441+00:00",
-  "0000929638-26-004770": "2026-12-21T23:04:40.671441+00:00",
-  "0001434647-26-000093": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080677": "2026-12-21T23:04:40.671441+00:00",
-  "0001672013-26-000193": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040458": "2026-12-21T23:04:40.671441+00:00",
-  "0002061876-26-000004": "2026-12-21T23:04:40.671441+00:00",
-  "0002082564-26-000020": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040457": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040456": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040455": "2026-12-21T23:04:40.671441+00:00",
-  "0000929638-26-004768": "2026-12-21T23:04:40.671441+00:00",
-  "0001672013-26-000192": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040454": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080674": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505288": "2026-12-21T23:04:40.671441+00:00",
-  "0000929638-26-004766": "2026-12-21T23:04:40.671441+00:00",
-  "0001104659-26-139612": "2026-12-21T23:04:40.671441+00:00",
-  "0001672013-26-000191": "2026-12-21T23:04:40.671441+00:00",
-  "0002089237-26-000011": "2026-12-21T23:04:40.671441+00:00",
-  "0001214659-26-015664": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080672": "2026-12-21T23:04:40.671441+00:00",
-  "0001970956-26-000008": "2026-12-21T23:04:40.671441+00:00",
-  "0001683168-26-009704": "2026-12-21T23:04:40.671441+00:00",
-  "0001914620-26-000019": "2026-12-21T23:04:40.671441+00:00",
-  "0000882796-26-000093": "2026-12-21T23:04:40.671441+00:00",
-  "0001672013-26-000190": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080670": "2026-12-21T23:04:40.671441+00:00",
-  "0002102086-26-000006": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131364": "2026-12-21T23:04:40.671441+00:00",
-  "0001480560-26-000028": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131363": "2026-12-21T23:04:40.671441+00:00",
-  "0000882796-26-000091": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080668": "2026-12-21T23:04:40.671441+00:00",
-  "0002146790-26-000041": "2026-12-21T23:04:40.671441+00:00",
-  "0001225208-26-009826": "2026-12-21T23:04:40.671441+00:00",
-  "0001723494-26-000005": "2026-12-21T23:04:40.671441+00:00",
-  "0001858398-26-000012": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080667": "2026-12-21T23:04:40.671441+00:00",
-  "0000882796-26-000089": "2026-12-21T23:04:40.671441+00:00",
-  "0001225208-26-009825": "2026-12-21T23:04:40.671441+00:00",
-  "0001225208-26-009824": "2026-12-21T23:04:40.671441+00:00",
-  "0001225208-26-009823": "2026-12-21T23:04:40.671441+00:00",
-  "0001196793-26-000007": "2026-12-21T23:04:40.671441+00:00",
-  "0000882796-26-000087": "2026-12-21T23:04:40.671441+00:00",
-  "0002023157-26-000006": "2026-12-21T23:04:40.671441+00:00",
-  "0000804328-26-000148": "2026-12-21T23:04:40.671441+00:00",
-  "0001178913-26-005806": "2026-12-21T23:04:40.671441+00:00",
-  "0001178913-26-005805": "2026-12-21T23:04:40.671441+00:00",
-  "0001482981-26-000197": "2026-12-21T23:04:40.671441+00:00",
-  "0000950103-26-019583": "2026-12-21T23:04:40.671441+00:00",
-  "0001178913-26-005804": "2026-12-21T23:04:40.671441+00:00",
-  "0001178913-26-005803": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080659": "2026-12-21T23:04:40.671441+00:00",
-  "0001493152-26-057654": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131352": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131351": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131350": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131349": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131347": "2026-12-21T23:04:40.671441+00:00",
-  "0001178913-26-005802": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505249": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505246": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505245": "2026-12-21T23:04:40.671441+00:00",
-  "0000882796-26-000085": "2026-12-21T23:04:40.671441+00:00",
-  "0002150557-26-000004": "2026-12-21T23:04:40.671441+00:00",
-  "0000950142-26-003348": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505236": "2026-12-21T23:04:40.671441+00:00",
-  "0000882796-26-000083": "2026-12-21T23:04:40.671441+00:00",
-  "0002111999-26-000014": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505230": "2026-12-21T23:04:40.671441+00:00",
-  "0002111580-26-000014": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080651": "2026-12-21T23:04:40.671441+00:00",
-  "0001591313-26-000008": "2026-12-21T23:04:40.671441+00:00",
-  "0000024741-26-000289": "2026-12-21T23:04:40.671441+00:00",
-  "0001659019-26-000006": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040440": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040439": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040438": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040437": "2026-12-21T23:04:40.671441+00:00",
-  "0002049001-26-000009": "2026-12-21T23:04:40.671441+00:00",
-  "0002057292-26-000008": "2026-12-21T23:04:40.671441+00:00",
-  "0001955392-26-000010": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040436": "2026-12-21T23:04:40.671441+00:00",
-  "0001656491-26-000008": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505192": "2026-12-21T23:04:40.671441+00:00",
-  "0001845593-26-000011": "2026-12-21T23:04:40.671441+00:00",
-  "0002107370-26-000014": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131321": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131319": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131317": "2026-12-21T23:04:40.671441+00:00",
-  "0001675163-26-000012": "2026-12-21T23:04:40.671441+00:00",
-  "0002125533-26-000023": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131316": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131315": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131314": "2026-12-21T23:04:40.671441+00:00",
-  "0002107369-26-000014": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040434": "2026-12-21T23:04:40.671441+00:00",
-  "0001976381-26-000010": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131312": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505159": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131311": "2026-12-21T23:04:40.671441+00:00",
-  "0001822993-26-000213": "2026-12-21T23:04:40.671441+00:00",
-  "0001822993-26-000212": "2026-12-21T23:04:40.671441+00:00",
-  "0001822993-26-000211": "2026-12-21T23:04:40.671441+00:00",
-  "0002022145-26-000010": "2026-12-21T23:04:40.671441+00:00",
-  "0002109627-26-000009": "2026-12-21T23:04:40.671441+00:00",
-  "0001822993-26-000210": "2026-12-21T23:04:40.671441+00:00",
-  "0001822993-26-000209": "2026-12-21T23:04:40.671441+00:00",
-  "0001822993-26-000208": "2026-12-21T23:04:40.671441+00:00",
-  "0001609077-26-000012": "2026-12-21T23:04:40.671441+00:00",
-  "0001822993-26-000207": "2026-12-21T23:04:40.671441+00:00",
-  "0001822993-26-000206": "2026-12-21T23:04:40.671441+00:00",
-  "0001822993-26-000205": "2026-12-21T23:04:40.671441+00:00",
-  "0001822993-26-000204": "2026-12-21T23:04:40.671441+00:00",
-  "0001822993-26-000203": "2026-12-21T23:04:40.671441+00:00",
-  "0001579604-26-000014": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040432": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040431": "2026-12-21T23:04:40.671441+00:00",
-  "0001822993-26-000202": "2026-12-21T23:04:40.671441+00:00",
-  "0001822993-26-000201": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131307": "2026-12-21T23:04:40.671441+00:00",
-  "0001822993-26-000200": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131306": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131305": "2026-12-21T23:04:40.671441+00:00",
-  "0001213900-26-131304": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080638": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040429": "2026-12-21T23:04:40.671441+00:00",
-  "0002105965-26-000055": "2026-12-21T23:04:40.671441+00:00",
-  "0002105965-26-000054": "2026-12-21T23:04:40.671441+00:00",
-  "0002086855-26-000004": "2026-12-21T23:04:40.671441+00:00",
-  "0001899371-26-000004": "2026-12-21T23:04:40.671441+00:00",
-  "0002027291-26-000004": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040428": "2026-12-21T23:04:40.671441+00:00",
-  "0001820738-26-000006": "2026-12-21T23:04:40.671441+00:00",
-  "0002046568-26-000006": "2026-12-21T23:04:40.671441+00:00",
-  "0000080424-26-000301": "2026-12-21T23:04:40.671441+00:00",
-  "0000080424-26-000300": "2026-12-21T23:04:40.671441+00:00",
-  "0001519822-26-000013": "2026-12-21T23:04:40.671441+00:00",
-  "0001296549-26-000010": "2026-12-21T23:04:40.671441+00:00",
-  "0001221355-26-000005": "2026-12-21T23:04:40.671441+00:00",
-  "0001849061-26-000002": "2026-12-21T23:04:40.671441+00:00",
-  "0001764157-26-000006": "2026-12-21T23:04:40.671441+00:00",
-  "0001700969-26-000004": "2026-12-21T23:04:40.671441+00:00",
-  "0000080424-26-000299": "2026-12-21T23:04:40.671441+00:00",
-  "0001548072-26-000004": "2026-12-21T23:04:40.671441+00:00",
-  "0000080424-26-000298": "2026-12-21T23:04:40.671441+00:00",
-  "0002057918-26-000009": "2026-12-21T23:04:40.671441+00:00",
-  "0001191010-26-000015": "2026-12-21T23:04:40.671441+00:00",
-  "0001362155-26-000004": "2026-12-21T23:04:40.671441+00:00",
-  "0001611024-26-000007": "2026-12-21T23:04:40.671441+00:00",
-  "0000080424-26-000297": "2026-12-21T23:04:40.671441+00:00",
-  "0001851044-26-000007": "2026-12-21T23:04:40.671441+00:00",
-  "0000080424-26-000296": "2026-12-21T23:04:40.671441+00:00",
-  "0000752642-26-000149": "2026-12-21T23:04:40.671441+00:00",
-  "0000080424-26-000295": "2026-12-21T23:04:40.671441+00:00",
-  "0000080424-26-000294": "2026-12-21T23:04:40.671441+00:00",
-  "0000080424-26-000293": "2026-12-21T23:04:40.671441+00:00",
-  "0000080424-26-000292": "2026-12-21T23:04:40.671441+00:00",
-  "0000752642-26-000148": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505068": "2026-12-21T23:04:40.671441+00:00",
-  "0000080424-26-000291": "2026-12-21T23:04:40.671441+00:00",
-  "0000752642-26-000147": "2026-12-21T23:04:40.671441+00:00",
-  "0000752642-26-000146": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505050": "2026-12-21T23:04:40.671441+00:00",
-  "0000811589-26-000171": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-505044": "2026-12-21T23:04:40.671441+00:00",
-  "0000752642-26-000145": "2026-12-21T23:04:40.671441+00:00",
-  "0001604525-26-000005": "2026-12-21T23:04:40.671441+00:00",
-  "0000752642-26-000144": "2026-12-21T23:04:40.671441+00:00",
-  "0001192952-26-000014": "2026-12-21T23:04:40.671441+00:00",
-  "0000080661-26-000398": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080602": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080601": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080600": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080599": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080598": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080597": "2026-12-21T23:04:40.671441+00:00",
-  "0001628280-26-080596": "2026-12-21T23:04:40.671441+00:00",
-  "0001385613-26-000152": "2026-12-21T23:04:40.671441+00:00",
-  "0001225208-26-009819": "2026-12-21T23:04:40.671441+00:00",
-  "0001225208-26-009818": "2026-12-21T23:04:40.671441+00:00",
-  "0001401225-26-000001": "2026-12-21T23:04:40.671441+00:00",
-  "0002111103-26-000051": "2026-12-21T23:04:40.671441+00:00",
-  "0001950027-26-000061": "2026-12-21T23:04:40.671441+00:00",
-  "0001750052-26-000060": "2026-12-21T23:04:40.671441+00:00",
-  "0001578926-26-000058": "2026-12-21T23:04:40.671441+00:00",
-  "0001968243-26-000062": "2026-12-21T23:04:40.671441+00:00",
-  "0001760581-26-000091": "2026-12-21T23:04:40.671441+00:00",
-  "0001215315-26-000054": "2026-12-21T23:04:40.671441+00:00",
-  "0001855763-26-000009": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-504839": "2026-12-21T23:04:40.671441+00:00",
-  "0001103780-26-000002": "2026-12-21T23:04:40.671441+00:00",
-  "0001498509-26-000007": "2026-12-21T23:04:40.671441+00:00",
-  "0001454513-26-000006": "2026-12-21T23:04:40.671441+00:00",
-  "0001629963-26-000011": "2026-12-21T23:04:40.671441+00:00",
-  "0001966801-26-000007": "2026-12-21T23:04:40.671441+00:00",
-  "0001940653-26-000009": "2026-12-21T23:04:40.671441+00:00",
-  "0002078512-26-000006": "2026-12-21T23:04:40.671441+00:00",
-  "0002070402-26-000009": "2026-12-21T23:04:40.671441+00:00",
-  "0001519559-26-000008": "2026-12-21T23:04:40.671441+00:00",
-  "0001638727-26-000001": "2026-12-21T23:04:40.671441+00:00",
-  "0001921069-26-000009": "2026-12-21T23:04:40.671441+00:00",
-  "0002035175-26-000001": "2026-12-21T23:04:40.671441+00:00",
-  "0001388161-26-000014": "2026-12-21T23:04:40.671441+00:00",
-  "0001566345-26-000016": "2026-12-21T23:04:40.671441+00:00",
-  "0002043837-26-000010": "2026-12-21T23:04:40.671441+00:00",
-  "0001244736-26-000001": "2026-12-21T23:04:40.671441+00:00",
-  "0001271244-26-000001": "2026-12-21T23:04:40.671441+00:00",
-  "0001225208-26-009815": "2026-12-21T23:04:40.671441+00:00",
-  "0002140078-26-000006": "2026-12-21T23:04:40.671441+00:00",
-  "0001921253-26-000010": "2026-12-21T23:04:40.671441+00:00",
-  "0001820740-26-000010": "2026-12-21T23:04:40.671441+00:00",
-  "0001104659-26-139499": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040393": "2026-12-21T23:04:40.671441+00:00",
-  "0001185533-26-000018": "2026-12-21T23:04:40.671441+00:00",
-  "0001437749-26-040391": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-504698": "2026-12-21T23:04:40.671441+00:00",
-  "0001041061-26-000231": "2026-12-21T23:04:40.671441+00:00",
-  "0002151717-26-000004": "2026-12-21T23:04:40.671441+00:00",
-  "0002154844-26-000006": "2026-12-21T23:04:40.671441+00:00",
-  "0001676766-26-000008": "2026-12-21T23:04:40.671441+00:00",
-  "0001178913-26-005796": "2026-12-21T23:04:40.671441+00:00",
-  "0001180656-26-000012": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-504633": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-504631": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-504628": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-504627": "2026-12-21T23:04:40.671441+00:00",
-  "0001193125-26-504626": "2026-12-21T23:04:40.671441+00:00",
   "0001493152-26-057751": "2026-12-22T06:48:53.002197+00:00",
   "0001493152-26-057749": "2026-12-22T06:48:53.002197+00:00",
   "0001493152-26-057737": "2026-12-22T06:48:53.002197+00:00",
@@ -211650,7 +210887,213 @@
   "0001104659-26-141818": "2026-12-31T17:56:36.698647+00:00",
   "0001104659-26-141810": "2026-12-31T17:56:36.698647+00:00",
   "0001493152-26-058945": "2026-12-31T17:56:36.698647+00:00",
-  "0001178913-26-005946": "2026-12-31T17:56:36.698647+00:00"
+  "0001178913-26-005946": "2026-12-31T17:56:36.698647+00:00",
+  "0001193125-26-516545": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516544": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516540": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516538": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516534": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516532": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081631": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516529": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516526": "2026-12-31T23:41:33.271455+00:00",
+  "0002074161-26-000007": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516522": "2026-12-31T23:41:33.271455+00:00",
+  "0001307275-26-000009": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516519": "2026-12-31T23:41:33.271455+00:00",
+  "0002140339-26-000006": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516503": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516501": "2026-12-31T23:41:33.271455+00:00",
+  "0001398344-26-022728": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516498": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516496": "2026-12-31T23:41:33.271455+00:00",
+  "0001510281-26-000582": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516493": "2026-12-31T23:41:33.271455+00:00",
+  "0001780649-26-000022": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516491": "2026-12-31T23:41:33.271455+00:00",
+  "0001140361-26-050077": "2026-12-31T23:41:33.271455+00:00",
+  "0001235498-26-000007": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516489": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516487": "2026-12-31T23:41:33.271455+00:00",
+  "0001510281-26-000581": "2026-12-31T23:41:33.271455+00:00",
+  "0002074258-26-000007": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516484": "2026-12-31T23:41:33.271455+00:00",
+  "0001607859-26-000002": "2026-12-31T23:41:33.271455+00:00",
+  "0002074262-26-000007": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516481": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516480": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081625": "2026-12-31T23:41:33.271455+00:00",
+  "0001666121-26-000052": "2026-12-31T23:41:33.271455+00:00",
+  "0001666120-26-000067": "2026-12-31T23:41:33.271455+00:00",
+  "0001510281-26-000580": "2026-12-31T23:41:33.271455+00:00",
+  "0002107955-26-000008": "2026-12-31T23:41:33.271455+00:00",
+  "0001477720-26-000074": "2026-12-31T23:41:33.271455+00:00",
+  "0001510281-26-000579": "2026-12-31T23:41:33.271455+00:00",
+  "0000905148-26-005465": "2026-12-31T23:41:33.271455+00:00",
+  "0001104659-26-142036": "2026-12-31T23:41:33.271455+00:00",
+  "0001927186-26-000002": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516472": "2026-12-31T23:41:33.271455+00:00",
+  "0001666121-26-000051": "2026-12-31T23:41:33.271455+00:00",
+  "0001666120-26-000066": "2026-12-31T23:41:33.271455+00:00",
+  "0000070858-26-000630": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516468": "2026-12-31T23:41:33.271455+00:00",
+  "0001012975-26-001239": "2026-12-31T23:41:33.271455+00:00",
+  "0001477932-26-007860": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516465": "2026-12-31T23:41:33.271455+00:00",
+  "0001202557-26-000017": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516463": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134668": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516462": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134667": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134666": "2026-12-31T23:41:33.271455+00:00",
+  "0000897069-26-002106": "2026-12-31T23:41:33.271455+00:00",
+  "0000897069-26-002104": "2026-12-31T23:41:33.271455+00:00",
+  "0000947871-26-001151": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059127": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059126": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059124": "2026-12-31T23:41:33.271455+00:00",
+  "0001231919-26-001805": "2026-12-31T23:41:33.271455+00:00",
+  "0001638833-26-000094": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059123": "2026-12-31T23:41:33.271455+00:00",
+  "0001638833-26-000093": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059122": "2026-12-31T23:41:33.271455+00:00",
+  "0001104659-26-142011": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059114": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516437": "2026-12-31T23:41:33.271455+00:00",
+  "0001456823-26-000014": "2026-12-31T23:41:33.271455+00:00",
+  "0001888654-26-000004": "2026-12-31T23:41:33.271455+00:00",
+  "0001790695-26-000018": "2026-12-31T23:41:33.271455+00:00",
+  "0001140361-26-050066": "2026-12-31T23:41:33.271455+00:00",
+  "0001395643-26-000020": "2026-12-31T23:41:33.271455+00:00",
+  "0001901420-26-000010": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081607": "2026-12-31T23:41:33.271455+00:00",
+  "0001227882-26-000010": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081604": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516428": "2026-12-31T23:41:33.271455+00:00",
+  "0000015615-26-000154": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081602": "2026-12-31T23:41:33.271455+00:00",
+  "0001373604-26-000097": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081600": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081598": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081596": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081595": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081593": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081591": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081589": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081587": "2026-12-31T23:41:33.271455+00:00",
+  "0001437749-26-040985": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081584": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134637": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081581": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134634": "2026-12-31T23:41:33.271455+00:00",
+  "0001741768-26-000007": "2026-12-31T23:41:33.271455+00:00",
+  "0001565392-26-000007": "2026-12-31T23:41:33.271455+00:00",
+  "0001682657-26-000007": "2026-12-31T23:41:33.271455+00:00",
+  "0001742527-26-000007": "2026-12-31T23:41:33.271455+00:00",
+  "0001846661-26-000007": "2026-12-31T23:41:33.271455+00:00",
+  "0001437749-26-040983": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134633": "2026-12-31T23:41:33.271455+00:00",
+  "0001414109-26-000024": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516408": "2026-12-31T23:41:33.271455+00:00",
+  "0001589827-26-000005": "2026-12-31T23:41:33.271455+00:00",
+  "0002009110-26-000017": "2026-12-31T23:41:33.271455+00:00",
+  "0001168534-26-000013": "2026-12-31T23:41:33.271455+00:00",
+  "0002026033-26-000011": "2026-12-31T23:41:33.271455+00:00",
+  "0002021913-26-000012": "2026-12-31T23:41:33.271455+00:00",
+  "0001829340-26-000016": "2026-12-31T23:41:33.271455+00:00",
+  "0001354116-26-000007": "2026-12-31T23:41:33.271455+00:00",
+  "0001079973-26-001671": "2026-12-31T23:41:33.271455+00:00",
+  "0001244673-26-000015": "2026-12-31T23:41:33.271455+00:00",
+  "0001209033-26-000016": "2026-12-31T23:41:33.271455+00:00",
+  "0001550608-26-000027": "2026-12-31T23:41:33.271455+00:00",
+  "0001437749-26-040980": "2026-12-31T23:41:33.271455+00:00",
+  "0001317996-26-000012": "2026-12-31T23:41:33.271455+00:00",
+  "0001536208-26-000011": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081578": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081577": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081576": "2026-12-31T23:41:33.271455+00:00",
+  "0001104659-26-141979": "2026-12-31T23:41:33.271455+00:00",
+  "0001008886-26-000279": "2026-12-31T23:41:33.271455+00:00",
+  "0001208590-26-000016": "2026-12-31T23:41:33.271455+00:00",
+  "0001104659-26-141978": "2026-12-31T23:41:33.271455+00:00",
+  "0001104659-26-141977": "2026-12-31T23:41:33.271455+00:00",
+  "0001821096-26-000018": "2026-12-31T23:41:33.271455+00:00",
+  "0001437749-26-040978": "2026-12-31T23:41:33.271455+00:00",
+  "0001104659-26-141976": "2026-12-31T23:41:33.271455+00:00",
+  "0001104659-26-141975": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516395": "2026-12-31T23:41:33.271455+00:00",
+  "0001683168-26-009854": "2026-12-31T23:41:33.271455+00:00",
+  "0001683168-26-009853": "2026-12-31T23:41:33.271455+00:00",
+  "0001683168-26-009852": "2026-12-31T23:41:33.271455+00:00",
+  "0001233150-26-000015": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516393": "2026-12-31T23:41:33.271455+00:00",
+  "0002045513-26-000004": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516392": "2026-12-31T23:41:33.271455+00:00",
+  "0001336706-26-000103": "2026-12-31T23:41:33.271455+00:00",
+  "0001731122-26-001608": "2026-12-31T23:41:33.271455+00:00",
+  "0001764054-26-000012": "2026-12-31T23:41:33.271455+00:00",
+  "0001731122-26-001607": "2026-12-31T23:41:33.271455+00:00",
+  "0001731122-26-001606": "2026-12-31T23:41:33.271455+00:00",
+  "0000946581-26-000116": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134600": "2026-12-31T23:41:33.271455+00:00",
+  "0001731122-26-001605": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134598": "2026-12-31T23:41:33.271455+00:00",
+  "0001876042-26-000337": "2026-12-31T23:41:33.271455+00:00",
+  "0001731122-26-001604": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134597": "2026-12-31T23:41:33.271455+00:00",
+  "0001123292-26-001731": "2026-12-31T23:41:33.271455+00:00",
+  "0002135300-26-000008": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134594": "2026-12-31T23:41:33.271455+00:00",
+  "0001731122-26-001603": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134593": "2026-12-31T23:41:33.271455+00:00",
+  "0001612084-26-000007": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134592": "2026-12-31T23:41:33.271455+00:00",
+  "0001731122-26-001602": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516376": "2026-12-31T23:41:33.271455+00:00",
+  "0001731122-26-001601": "2026-12-31T23:41:33.271455+00:00",
+  "0001966393-26-000005": "2026-12-31T23:41:33.271455+00:00",
+  "0001104659-26-141971": "2026-12-31T23:41:33.271455+00:00",
+  "0000929638-26-004942": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059040": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059038": "2026-12-31T23:41:33.271455+00:00",
+  "0001104659-26-141967": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134575": "2026-12-31T23:41:33.271455+00:00",
+  "0001070235-26-000186": "2026-12-31T23:41:33.271455+00:00",
+  "0001070235-26-000185": "2026-12-31T23:41:33.271455+00:00",
+  "0001070235-26-000184": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516358": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134572": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134571": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134570": "2026-12-31T23:41:33.271455+00:00",
+  "0001437749-26-040976": "2026-12-31T23:41:33.271455+00:00",
+  "0002064832-26-000391": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134569": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134566": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134564": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134563": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134562": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081563": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134561": "2026-12-31T23:41:33.271455+00:00",
+  "0001974022-26-000014": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516350": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516348": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516346": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516345": "2026-12-31T23:41:33.271455+00:00",
+  "0001193125-26-516344": "2026-12-31T23:41:33.271455+00:00",
+  "0000070858-26-000629": "2026-12-31T23:41:33.271455+00:00",
+  "0001535264-26-000062": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081553": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059012": "2026-12-31T23:41:33.271455+00:00",
+  "0001683168-26-009847": "2026-12-31T23:41:33.271455+00:00",
+  "0001437749-26-040969": "2026-12-31T23:41:33.271455+00:00",
+  "0000912593-26-000299": "2026-12-31T23:41:33.271455+00:00",
+  "0001140361-26-050007": "2026-12-31T23:41:33.271455+00:00",
+  "0002064118-26-000006": "2026-12-31T23:41:33.271455+00:00",
+  "0001822993-26-000215": "2026-12-31T23:41:33.271455+00:00",
+  "0001213900-26-134426": "2026-12-31T23:41:33.271455+00:00",
+  "0001628280-26-081547": "2026-12-31T23:41:33.271455+00:00",
+  "0001841752-26-000038": "2026-12-31T23:41:33.271455+00:00",
+  "0001676421-26-000011": "2026-12-31T23:41:33.271455+00:00"
  },
  "f4_index": {
   "2026-12-21": "done",
@@ -212861,7 +212304,7 @@
    "cik": "0001865200",
    "issuer": "Angel Studios, Inc.",
    "ticker": "ANGX",
-   "cap": 921615025.3800001,
+   "cap": 994322382.8758135,
    "kind": "Large buy",
    "n": 1,
    "total": 3514072,
@@ -220942,24 +220385,24 @@
    "cap": 788456551.8753567,
    "kind": "Large buy",
    "n": 1,
-   "total": 1275950,
+   "total": 3138287,
    "people": [
     {
      "owner": "RA CAPITAL MANAGEMENT, L.P. + 4 related",
      "role": "Director",
      "insider": true,
-     "usd": 1275950,
+     "usd": 3138287,
      "first": "2026-12-29",
      "plan": false,
-     "pct_added": 1.5,
+     "pct_added": 3.6,
      "new_position": false,
-     "link": "https://www.sec.gov/Archives/edgar/data/2044950/000123191926001797/0001231919-26-001797-index.htm",
-     "n": 1,
-     "last": "2026-12-29"
+     "link": "https://www.sec.gov/Archives/edgar/data/2044950/000123191926001805/0001231919-26-001805-index.htm",
+     "n": 2,
+     "last": "2026-12-31"
     }
    ],
    "start": "2026-12-29",
-   "link": "https://www.sec.gov/Archives/edgar/data/2044950/000123191926001797/0001231919-26-001797-index.htm",
+   "link": "https://www.sec.gov/Archives/edgar/data/2044950/000123191926001805/0001231919-26-001805-index.htm",
    "updated": "2026-12-30T02:45:17.763618+00:00"
   },
   "0000825202": {
@@ -221023,24 +220466,24 @@
    "cap": 32695535.95458412,
    "kind": "Large buy",
    "n": 1,
-   "total": 276007,
+   "total": 311107,
    "people": [
     {
      "owner": "BLUM PETER H",
      "role": "Director",
      "insider": true,
-     "usd": 276007,
+     "usd": 311107,
      "first": "2026-12-11",
      "plan": false,
-     "pct_added": 18.5,
+     "pct_added": 22.7,
      "new_position": false,
-     "link": "https://www.sec.gov/Archives/edgar/data/926423/000143774926040899/0001437749-26-040899-index.htm",
-     "n": 6,
-     "last": "2026-12-29"
+     "link": "https://www.sec.gov/Archives/edgar/data/926423/000143774926040978/0001437749-26-040978-index.htm",
+     "n": 7,
+     "last": "2026-12-30"
     }
    ],
    "start": "2026-12-11",
-   "link": "https://www.sec.gov/Archives/edgar/data/926423/000143774926040899/0001437749-26-040899-index.htm",
+   "link": "https://www.sec.gov/Archives/edgar/data/926423/000143774926040978/0001437749-26-040978-index.htm",
    "updated": "2026-12-30T23:42:18.373971+00:00"
   }
  },
@@ -224250,6 +223693,10 @@
   "0001477932-26-007807": "2026-12-30T23:42:18.373971+00:00",
   "0001940243-26-000028": "2026-12-31T17:56:36.698647+00:00",
   "0001376474-26-000772": "2026-12-31T17:56:36.698647+00:00",
-  "0001213900-26-134171": "2026-12-31T17:56:36.698647+00:00"
+  "0001213900-26-134171": "2026-12-31T17:56:36.698647+00:00",
+  "0001493152-26-059128": "2026-12-31T23:41:33.271455+00:00",
+  "0001415397-26-000012": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059024": "2026-12-31T23:41:33.271455+00:00",
+  "0001493152-26-059104": "2026-12-31T23:41:33.271455+00:00"
  }
 }
