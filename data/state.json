@@ -28782,6 +28782,66 @@
    "cap_src": "yahoo",
    "pct": 8.8,
    "event_date": "12/22/2026"
+  },
+  "0000911916-26-000083": {
+   "acc": "0000911916-26-000083",
+   "form": "SCHEDULE 13D",
+   "link": "https://www.sec.gov/Archives/edgar/data/911147/000091191626000083/0000911916-26-000083-index.htm",
+   "updated": "2026-12-30T19:43:10-05:00",
+   "filers": [
+    "HOETZINGER PETER"
+   ],
+   "filer_ciks": [
+    "0001169861"
+   ],
+   "issuer": "CENTURY CASINOS INC /CO/",
+   "issuer_cik": "0000911147",
+   "ticker": "CNTY",
+   "group": "13D",
+   "cap": 16544962.896,
+   "cap_src": "yahoo",
+   "pct": 4.9,
+   "event_date": "12/28/2026"
+  },
+  "0000807249-26-000114": {
+   "acc": "0000807249-26-000114",
+   "form": "SCHEDULE 13D/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1726173/000080724926000114/0000807249-26-000114-index.htm",
+   "updated": "2026-12-30T19:19:25-05:00",
+   "filers": [
+    "GAMCO INVESTORS, INC. ET AL"
+   ],
+   "filer_ciks": [
+    "0000807249"
+   ],
+   "issuer": "Biglari Holdings Inc.",
+   "issuer_cik": "0001726173",
+   "ticker": "BH-A",
+   "group": "13D",
+   "cap": 1474264367.22,
+   "cap_src": "yahoo",
+   "pct": 4.7,
+   "event_date": "12/29/2026"
+  },
+  "0002165512-26-000004": {
+   "acc": "0002165512-26-000004",
+   "form": "SCHEDULE 13G/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1792030/000216551226000004/0002165512-26-000004-index.htm",
+   "updated": "2026-12-30T19:43:11-05:00",
+   "filers": [
+    "Pipitone Edmund Demeo"
+   ],
+   "filer_ciks": [
+    "0002165512"
+   ],
+   "issuer": "IM Cannabis Corp.",
+   "issuer_cik": "0001792030",
+   "ticker": "IMCC",
+   "group": "13G",
+   "cap": 139285.26499999998,
+   "cap_src": "yahoo",
+   "pct": 3.1,
+   "event_date": "10/22/2026"
   }
  },
  "seen": {
@@ -37425,7 +37485,10 @@
   "0001771146-26-002642": "2026-12-30T23:42:18.373971+00:00",
   "0001193125-26-514336": "2026-12-30T23:42:18.373971+00:00",
   "0000894189-26-036105": "2026-12-30T23:42:18.373971+00:00",
-  "0001999371-26-028801": "2026-12-30T23:42:18.373971+00:00"
+  "0001999371-26-028801": "2026-12-30T23:42:18.373971+00:00",
+  "0000911916-26-000083": "2026-12-31T01:06:19.025720+00:00",
+  "0000807249-26-000114": "2026-12-31T01:06:19.025720+00:00",
+  "0002165512-26-000004": "2026-12-31T01:06:19.025720+00:00"
  },
  "caps": {
   "0001677250": {
@@ -38489,9 +38552,9 @@
    "checked": "2026-12-30T23:42:18.373971+00:00"
   },
   "0001792030": {
-   "cap": 190379.10120391846,
+   "cap": 139285.26499999998,
    "src": "yahoo",
-   "checked": "2026-12-07T23:51:54.229831+00:00"
+   "checked": "2026-12-31T01:06:19.025720+00:00"
   },
   "0001228454": {
    "cap": 254317582.01706696,
@@ -47349,9 +47412,9 @@
    "checked": "2026-11-12T18:22:42.523563+00:00"
   },
   "0001802883": {
-   "cap": 337353646.9463296,
+   "cap": 333126156.84,
    "src": "yahoo",
-   "checked": "2026-12-24T08:57:25.816575+00:00"
+   "checked": "2026-12-31T01:06:19.025720+00:00"
   },
   "0001144879": {
    "cap": 3224958836.564846,
@@ -58874,9 +58937,9 @@
    "checked": "2026-11-06T21:34:30.608981+00:00"
   },
   "0001726173": {
-   "cap": 1334966448.33,
+   "cap": 1474264367.22,
    "src": "yahoo",
-   "checked": "2026-12-16T07:00:11.695054+00:00"
+   "checked": "2026-12-31T01:06:19.025720+00:00"
   },
   "0002052162": {
    "cap": 241249454.28218842,
@@ -62864,9 +62927,9 @@
    "checked": "2026-11-30T23:27:10.201270+00:00"
   },
   "0000911147": {
-   "cap": 10973699.477487087,
+   "cap": 16544962.896,
    "src": "yahoo",
-   "checked": "2026-12-05T02:29:49.728047+00:00"
+   "checked": "2026-12-31T01:06:19.025720+00:00"
   },
   "0001006045": {
    "cap": 12288412.106876373,
@@ -65742,6 +65805,11 @@
    "cap": 88577.99999999999,
    "src": "yahoo",
    "checked": "2026-12-30T23:42:18.373971+00:00"
+  },
+  "0002040290": {
+   "cap": 12230430.66,
+   "src": "yahoo",
+   "checked": "2026-12-31T01:06:19.025720+00:00"
   }
  },
  "events": {
@@ -103577,6 +103645,12 @@
     "d": "2026-05-07",
     "acc": "0000911147-26-000018",
     "link": "https://www.sec.gov/Archives/edgar/data/911147/000091114726000018/0000911147-26-000018-index.htm"
+   },
+   {
+    "t": "13D",
+    "d": "2026-12-30",
+    "acc": "0000911916-26-000083",
+    "link": "https://www.sec.gov/Archives/edgar/data/911147/000091191626000083/0000911916-26-000083-index.htm"
    }
   ],
   "0000038264": [
@@ -176277,7 +176351,7 @@
    "cik": "0000911147",
    "issuer": "CENTURY CASINOS INC /CO/",
    "ticker": "CNTY",
-   "cap": 10973699.477487087,
+   "cap": 16544962.896,
    "timeline": [
     {
      "t": "Activist settlement",
@@ -176302,10 +176376,16 @@
      "d": "2026-12-04",
      "acc": "0000911147-26-000063",
      "link": "https://www.sec.gov/Archives/edgar/data/911147/000091114726000063/0000911147-26-000063-index.htm"
+    },
+    {
+     "t": "13D",
+     "d": "2026-12-30",
+     "acc": "0000911916-26-000083",
+     "link": "https://www.sec.gov/Archives/edgar/data/911147/000091191626000083/0000911916-26-000083-index.htm"
     }
    ],
-   "n": 4,
-   "updated": "2026-12-05T02:29:49.728047+00:00",
+   "n": 5,
+   "updated": "2026-12-31T01:06:19.025720+00:00",
    "buyback": "$888K spent on buybacks in the 6 months to 2026-06-30 (prior year: $949K)"
   },
   "0001502377": {
@@ -180777,6 +180857,24 @@
     "issuer": "Agora, Inc.",
     "ticker": "API",
     "link": "https://www.sec.gov/Archives/edgar/data/1802883/000119312526511001/0001193125-26-511001-index.htm"
+   },
+   {
+    "acc": "0001193125-26-515606",
+    "key": "0001843236",
+    "owner": "Zhao Bin",
+    "role": "Chief Executive Officer, Director",
+    "insider": true,
+    "d": "2026-12-30",
+    "filed": "2026-12-30T19:14:25-05:00",
+    "usd": 155499,
+    "shares": 39555.0,
+    "price": 3.9312,
+    "pct_added": 1.3,
+    "new_position": false,
+    "plan": true,
+    "issuer": "Agora, Inc.",
+    "ticker": "API",
+    "link": "https://www.sec.gov/Archives/edgar/data/1802883/000119312526515606/0001193125-26-515606-index.htm"
    }
   ],
   "0001227500": [
@@ -193090,24 +193188,6 @@
    }
   ],
   "0000714395": [
-   {
-    "acc": "0002081604-26-000015",
-    "key": "0002081604",
-    "owner": "Seger Andrew M",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-15",
-    "filed": "2026-11-18T14:41:35-05:00",
-    "usd": 1200,
-    "shares": 23.9697,
-    "price": 50.0633,
-    "pct_added": 0.1,
-    "new_position": false,
-    "plan": false,
-    "issuer": "GERMAN AMERICAN BANCORP, INC.",
-    "ticker": "GABC",
-    "link": "https://www.sec.gov/Archives/edgar/data/714395/000208160426000015/0002081604-26-000015-index.htm"
-   },
    {
     "acc": "0001746448-26-000012",
     "key": "0001746448",
@@ -211682,6 +211762,26 @@
     "ticker": "OFG",
     "link": "https://www.sec.gov/Archives/edgar/data/1030469/000143465326000010/0001434653-26-000010-index.htm"
    }
+  ],
+  "0002040290": [
+   {
+    "acc": "0001493152-26-058921",
+    "key": "0002067675",
+    "owner": "Nozawa Yasuyuki + 1 related",
+    "role": "Rep. Director, President & CEO",
+    "insider": true,
+    "d": "2026-12-29",
+    "filed": "2026-12-30T19:40:35-05:00",
+    "usd": 2220,
+    "shares": 4000.0,
+    "price": 0.555,
+    "pct_added": 0.0,
+    "new_position": false,
+    "plan": false,
+    "issuer": "LOGPROSTYLE INC.",
+    "ticker": "LGPS",
+    "link": "https://www.sec.gov/Archives/edgar/data/2040290/000149315226058921/0001493152-26-058921-index.htm"
+   }
   ]
  },
  "seen4": {
@@ -214378,7 +214478,19 @@
   "0001104659-26-141500": "2026-12-30T23:42:18.373971+00:00",
   "0001503584-26-000024": "2026-12-30T23:42:18.373971+00:00",
   "0001628280-26-081460": "2026-12-30T23:42:18.373971+00:00",
-  "0001493152-26-058699": "2026-12-30T23:42:18.373971+00:00"
+  "0001493152-26-058699": "2026-12-30T23:42:18.373971+00:00",
+  "0001493152-26-058921": "2026-12-31T01:06:19.025720+00:00",
+  "0001885246-26-000012": "2026-12-31T01:06:19.025720+00:00",
+  "0001104659-26-141753": "2026-12-31T01:06:19.025720+00:00",
+  "0001193125-26-515606": "2026-12-31T01:06:19.025720+00:00",
+  "0001225208-26-009885": "2026-12-31T01:06:19.025720+00:00",
+  "0002128469-26-000010": "2026-12-31T01:06:19.025720+00:00",
+  "0001778564-26-000243": "2026-12-31T01:06:19.025720+00:00",
+  "0001193125-26-515586": "2026-12-31T01:06:19.025720+00:00",
+  "0001104659-26-141751": "2026-12-31T01:06:19.025720+00:00",
+  "0001493152-26-058919": "2026-12-31T01:06:19.025720+00:00",
+  "0002104456-26-000039": "2026-12-31T01:06:19.025720+00:00",
+  "0000950103-26-020033": "2026-12-31T01:06:19.025720+00:00"
  },
  "f4_index": {
   "2026-12-21": "done",
@@ -216506,19 +216618,19 @@
    "cap": 135396621.02803326,
    "kind": "Large buy",
    "n": 2,
-   "total": 2045940,
+   "total": 1759514,
    "people": [
     {
      "owner": "Williams Gregg",
      "role": "Director",
      "insider": true,
-     "usd": 2045940,
-     "first": "2026-11-30",
+     "usd": 1759514,
+     "first": "2026-12-03",
      "plan": false,
-     "pct_added": 3.3,
+     "pct_added": 2.8,
      "new_position": false,
      "link": "https://www.sec.gov/Archives/edgar/data/1266806/000155485526002537/0001554855-26-002537-index.htm",
-     "n": 9,
+     "n": 8,
      "last": "2026-12-29"
     }
    ],
@@ -216827,19 +216939,19 @@
    "cap": 180161186.05459976,
    "kind": "Large buy",
    "n": 1,
-   "total": 950236,
+   "total": 761803,
    "people": [
     {
      "owner": "Hoffmann David Henry",
      "role": "Director",
      "insider": true,
-     "usd": 950236,
-     "first": "2026-11-30",
+     "usd": 761803,
+     "first": "2026-12-03",
      "plan": true,
-     "pct_added": 1.9,
+     "pct_added": 1.7,
      "new_position": false,
      "link": "https://www.sec.gov/Archives/edgar/data/58361/000118301026000085/0001183010-26-000085-index.htm",
-     "n": 5,
+     "n": 4,
      "last": "2026-12-14"
     },
     {
@@ -217202,32 +217314,6 @@
      "link": "https://www.sec.gov/Archives/edgar/data/1127371/000162828026076658/0001628280-26-076658-index.htm",
      "n": 1,
      "last": "2026-12-02"
-    },
-    {
-     "owner": "CAGLE DAWN M",
-     "role": "EXECUTIVE VICE PRESIDENT",
-     "insider": true,
-     "usd": 3463,
-     "first": "2026-11-30",
-     "plan": false,
-     "pct_added": 1.2,
-     "new_position": false,
-     "link": "https://www.sec.gov/Archives/edgar/data/1127371/000162828026076572/0001628280-26-076572-index.htm",
-     "n": 1,
-     "last": "2026-11-30"
-    },
-    {
-     "owner": "LIVINGSTON SHANNON R",
-     "role": "EXECUTIVE VICE PRESIDENT",
-     "insider": true,
-     "usd": 1948,
-     "first": "2026-11-30",
-     "plan": false,
-     "pct_added": 0.4,
-     "new_position": false,
-     "link": "https://www.sec.gov/Archives/edgar/data/1127371/000162828026076571/0001628280-26-076571-index.htm",
-     "n": 1,
-     "last": "2026-11-30"
     }
    ],
    "start": "2026-11-18",
@@ -217823,21 +217909,8 @@
    "cap": 287093916.2455969,
    "kind": "Cluster",
    "n": 4,
-   "total": 966764,
+   "total": 327631,
    "people": [
-    {
-     "owner": "Shiiba Kevin Rikio",
-     "role": "Chief Technology Officer",
-     "insider": true,
-     "usd": 650051,
-     "first": "2026-11-30",
-     "plan": false,
-     "pct_added": 19.2,
-     "new_position": false,
-     "link": "https://www.sec.gov/Archives/edgar/data/2048951/000162828026077984/0001628280-26-077984-index.htm",
-     "n": 2,
-     "last": "2026-12-07"
-    },
     {
      "owner": "Brown Michael Ashby Sutherland",
      "role": "Chief Executive Officer, Director",
@@ -217852,17 +217925,17 @@
      "last": "2026-12-04"
     },
     {
-     "owner": "Moore Evan Charles",
-     "role": "Director",
+     "owner": "Shiiba Kevin Rikio",
+     "role": "Chief Technology Officer",
      "insider": true,
-     "usd": 122048,
-     "first": "2026-11-30",
+     "usd": 132966,
+     "first": "2026-12-07",
      "plan": false,
-     "pct_added": 19.0,
+     "pct_added": 3.5,
      "new_position": false,
-     "link": "https://www.sec.gov/Archives/edgar/data/2048951/000162828026076521/0001628280-26-076521-index.htm",
+     "link": "https://www.sec.gov/Archives/edgar/data/2048951/000162828026077984/0001628280-26-077984-index.htm",
      "n": 1,
-     "last": "2026-11-30"
+     "last": "2026-12-07"
     }
    ],
    "start": "2026-11-19",
@@ -218942,19 +219015,19 @@
    "cap": 5633621.890055656,
    "kind": "Cluster",
    "n": 3,
-   "total": 237231,
+   "total": 144931,
    "people": [
     {
      "owner": "GELLER EHUD",
      "role": "Exec Chairman of the Board, Director",
      "insider": true,
-     "usd": 190900,
-     "first": "2026-11-30",
+     "usd": 98600,
+     "first": "2026-12-04",
      "plan": false,
      "pct_added": 55.4,
-     "new_position": true,
+     "new_position": false,
      "link": "https://www.sec.gov/Archives/edgar/data/1801834/000117891326005769/0001178913-26-005769-index.htm",
-     "n": 3,
+     "n": 2,
      "last": "2026-12-15"
     },
     {
@@ -219328,7 +219401,7 @@
    "cap": 124996362.36237359,
    "kind": "Cluster",
    "n": 5,
-   "total": 345144,
+   "total": 246155,
    "people": [
     {
      "owner": "Haggerty Stephen G",
@@ -219342,19 +219415,6 @@
      "link": "https://www.sec.gov/Archives/edgar/data/1574085/000110465926137336/0001104659-26-137336-index.htm",
      "n": 1,
      "last": "2026-12-15"
-    },
-    {
-     "owner": "Haiman Robert G.",
-     "role": "Chief Legal Officer",
-     "insider": true,
-     "usd": 98989,
-     "first": "2026-11-30",
-     "plan": false,
-     "pct_added": null,
-     "new_position": false,
-     "link": "https://www.sec.gov/Archives/edgar/data/1574085/000110465926133377/0001104659-26-133377-index.htm",
-     "n": 1,
-     "last": "2026-11-30"
     },
     {
      "owner": "Hirsch Daniel J.",
@@ -220207,19 +220267,19 @@
    "cap": 228932235.0,
    "kind": "Large buy",
    "n": 1,
-   "total": 1698298,
+   "total": 1612068,
    "people": [
     {
      "owner": "Yang Donghao",
      "role": "Chief Financial Officer, Director",
      "insider": true,
-     "usd": 1698298,
-     "first": "2026-11-30",
+     "usd": 1612068,
+     "first": "2026-12-02",
      "plan": false,
-     "pct_added": 15.4,
+     "pct_added": 14.4,
      "new_position": false,
      "link": "https://www.sec.gov/Archives/edgar/data/1819580/000119312526513915/0001193125-26-513915-index.htm",
-     "n": 11,
+     "n": 10,
      "last": "2026-12-29"
     }
    ],
@@ -222745,27 +222805,27 @@
    "cik": "0001802883",
    "issuer": "Agora, Inc.",
    "ticker": "API",
-   "cap": 337353646.9463296,
+   "cap": 333126156.84,
    "kind": "Large buy",
    "n": 1,
-   "total": 2021382,
+   "total": 1917365,
    "people": [
     {
      "owner": "Zhao Bin",
      "role": "Chief Executive Officer, Director",
      "insider": true,
-     "usd": 2021382,
-     "first": "2026-11-30",
+     "usd": 1917365,
+     "first": "2026-12-03",
      "plan": true,
-     "pct_added": 21.8,
+     "pct_added": 20.0,
      "new_position": false,
-     "link": "https://www.sec.gov/Archives/edgar/data/1802883/000119312526511001/0001193125-26-511001-index.htm",
+     "link": "https://www.sec.gov/Archives/edgar/data/1802883/000119312526515606/0001193125-26-515606-index.htm",
      "n": 10,
-     "last": "2026-12-28"
+     "last": "2026-12-30"
     }
    ],
    "start": "2026-11-18",
-   "link": "https://www.sec.gov/Archives/edgar/data/1802883/000119312526511001/0001193125-26-511001-index.htm",
+   "link": "https://www.sec.gov/Archives/edgar/data/1802883/000119312526515606/0001193125-26-515606-index.htm",
    "updated": "2026-12-17T08:32:40.787050+00:00"
   },
   "0001320760": {
@@ -223429,19 +223489,6 @@
      "last": "2026-12-23"
     },
     {
-     "owner": "Arsenault Denis J.",
-     "role": "10% owner",
-     "insider": false,
-     "usd": 37900,
-     "first": "2026-11-30",
-     "plan": false,
-     "pct_added": 1.0,
-     "new_position": false,
-     "link": "https://www.sec.gov/Archives/edgar/data/1909747/000162828026077944/0001628280-26-077944-index.htm",
-     "n": 2,
-     "last": "2026-12-07"
-    },
-    {
      "owner": "MOSIER MICHELLE O",
      "role": "Chief Financial Officer",
      "insider": true,
@@ -223466,6 +223513,19 @@
      "link": "https://www.sec.gov/Archives/edgar/data/1909747/000162828026080989/0001628280-26-080989-index.htm",
      "n": 1,
      "last": "2026-12-21"
+    },
+    {
+     "owner": "Arsenault Denis J.",
+     "role": "10% owner",
+     "insider": false,
+     "usd": 7800,
+     "first": "2026-12-07",
+     "plan": false,
+     "pct_added": 0.2,
+     "new_position": false,
+     "link": "https://www.sec.gov/Archives/edgar/data/1909747/000162828026077944/0001628280-26-077944-index.htm",
+     "n": 1,
+     "last": "2026-12-07"
     }
    ],
    "start": "2026-12-21",
