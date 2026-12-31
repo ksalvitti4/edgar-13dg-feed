@@ -403,67 +403,6 @@
    "pct": 4.6,
    "event_date": "10/30/2026"
   },
-  "0001493152-26-052084": {
-   "acc": "0001493152-26-052084",
-   "form": "SCHEDULE 13D",
-   "link": "https://www.sec.gov/Archives/edgar/data/1914805/000149315226052084/0001493152-26-052084-index.htm",
-   "updated": "2026-11-16T09:20:59-05:00",
-   "filers": [
-    "Chia Teck Lim"
-   ],
-   "filer_ciks": [
-    "0001948695"
-   ],
-   "issuer": "CBL International Ltd",
-   "issuer_cik": "0001914805",
-   "ticker": "BANL",
-   "group": "13D",
-   "cap": 6769136.124827862,
-   "cap_src": "yahoo",
-   "pct": 41.5,
-   "event_date": "11/06/2026",
-   "converted": "history"
-  },
-  "0001213900-26-120162": {
-   "acc": "0001213900-26-120162",
-   "form": "SCHEDULE 13D/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1987240/000121390026120162/0001213900-26-120162-index.htm",
-   "updated": "2026-11-16T08:05:17-05:00",
-   "filers": [
-    "Schmid Anette"
-   ],
-   "filer_ciks": [
-    "0002023157"
-   ],
-   "issuer": "SCHMID Group N.V.",
-   "issuer_cik": "0001987240",
-   "ticker": "SHMD",
-   "group": "13D",
-   "cap": 128751612.30519247,
-   "cap_src": "yahoo",
-   "pct": 38.84,
-   "event_date": "11/12/2026"
-  },
-  "0001193805-26-001478": {
-   "acc": "0001193805-26-001478",
-   "form": "SCHEDULE 13D/A",
-   "link": "https://www.sec.gov/Archives/edgar/data/1227636/000119380526001478/0001193805-26-001478-index.htm",
-   "updated": "2026-11-16T07:30:20-05:00",
-   "filers": [
-    "Chernett Jorey"
-   ],
-   "filer_ciks": [
-    "0002042077"
-   ],
-   "issuer": "Neuronetics, Inc.",
-   "issuer_cik": "0001227636",
-   "ticker": "STIM",
-   "group": "13D",
-   "cap": 120597888.75,
-   "cap_src": "yahoo",
-   "pct": 2.7,
-   "event_date": "11/13/2026"
-  },
   "0001104659-26-128741": {
    "acc": "0001104659-26-128741",
    "form": "SCHEDULE 13G",
@@ -28842,6 +28781,86 @@
    "cap_src": "yahoo",
    "pct": 3.1,
    "event_date": "10/22/2026"
+  },
+  "0001493152-26-058925": {
+   "acc": "0001493152-26-058925",
+   "form": "SCHEDULE 13D",
+   "link": "https://www.sec.gov/Archives/edgar/data/1574235/000149315226058925/0001493152-26-058925-index.htm",
+   "updated": "2026-12-30T20:09:23-05:00",
+   "filers": [
+    "Winograd Jerold"
+   ],
+   "filer_ciks": [
+    "0002163122"
+   ],
+   "issuer": "Eos SENOLYTIX, Inc.",
+   "issuer_cik": "0001574235",
+   "ticker": "MTXL",
+   "group": "13D",
+   "cap": 5032841.84,
+   "cap_src": "yahoo",
+   "pct": 9.9905,
+   "event_date": "12/24/2026"
+  },
+  "0001162893-26-000006": {
+   "acc": "0001162893-26-000006",
+   "form": "SCHEDULE 13G",
+   "link": "https://www.sec.gov/Archives/edgar/data/716634/000116289326000006/0001162893-26-000006-index.htm",
+   "updated": "2026-12-30T20:46:05-05:00",
+   "filers": [
+    "STABOSZ TIMOTHY J"
+   ],
+   "filer_ciks": [
+    "0001162893"
+   ],
+   "issuer": "READING INTERNATIONAL INC",
+   "issuer_cik": "0000716634",
+   "ticker": "RDI",
+   "group": "13G",
+   "cap": 41431128.56021643,
+   "cap_src": "yahoo",
+   "pct": 6.6,
+   "event_date": "12/30/2026"
+  },
+  "0001213900-26-134190": {
+   "acc": "0001213900-26-134190",
+   "form": "SCHEDULE 13G/A",
+   "link": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026134190/0001213900-26-134190-index.htm",
+   "updated": "2026-12-30T20:29:41-05:00",
+   "filers": [
+    "SUBIN NEIL S"
+   ],
+   "filer_ciks": [
+    "0001201333"
+   ],
+   "issuer": "Optimum Communications, Inc.",
+   "issuer_cik": "0001702780",
+   "ticker": "OPTU",
+   "group": "13G",
+   "cap": 146469720.3131652,
+   "cap_src": "yahoo",
+   "pct": 7.6,
+   "event_date": "12/28/2026"
+  },
+  "0001162893-26-000005": {
+   "acc": "0001162893-26-000005",
+   "form": "SCHEDULE 13G",
+   "link": "https://www.sec.gov/Archives/edgar/data/1547546/000116289326000005/0001162893-26-000005-index.htm",
+   "updated": "2026-12-30T20:09:28-05:00",
+   "filers": [
+    "STABOSZ TIMOTHY J"
+   ],
+   "filer_ciks": [
+    "0001162893"
+   ],
+   "issuer": "Lument Finance Trust, Inc.",
+   "issuer_cik": "0001547546",
+   "ticker": "LFT",
+   "group": "13G",
+   "cap": 17293437.359485626,
+   "cap_src": "yahoo",
+   "pct": 5.8,
+   "event_date": "12/22/2026"
   }
  },
  "seen": {
@@ -37488,7 +37507,17 @@
   "0001999371-26-028801": "2026-12-30T23:42:18.373971+00:00",
   "0000911916-26-000083": "2026-12-31T01:06:19.025720+00:00",
   "0000807249-26-000114": "2026-12-31T01:06:19.025720+00:00",
-  "0002165512-26-000004": "2026-12-31T01:06:19.025720+00:00"
+  "0002165512-26-000004": "2026-12-31T01:06:19.025720+00:00",
+  "0000950142-26-003406": "2026-12-31T09:32:25.245424+00:00",
+  "0000950142-26-003405": "2026-12-31T09:32:25.245424+00:00",
+  "0000950142-26-003404": "2026-12-31T09:32:25.245424+00:00",
+  "0000950142-26-003403": "2026-12-31T09:32:25.245424+00:00",
+  "0000950142-26-003402": "2026-12-31T09:32:25.245424+00:00",
+  "0000950142-26-003401": "2026-12-31T09:32:25.245424+00:00",
+  "0001493152-26-058925": "2026-12-31T09:32:25.245424+00:00",
+  "0001162893-26-000006": "2026-12-31T09:32:25.245424+00:00",
+  "0001213900-26-134190": "2026-12-31T09:32:25.245424+00:00",
+  "0001162893-26-000005": "2026-12-31T09:32:25.245424+00:00"
  },
  "caps": {
   "0001677250": {
@@ -62627,9 +62656,9 @@
    "checked": "2026-11-23T20:18:22.258570+00:00"
   },
   "0000716634": {
-   "cap": 43491240.754256845,
+   "cap": 41431128.56021643,
    "src": "yahoo",
-   "checked": "2026-12-10T03:15:26.992940+00:00"
+   "checked": "2026-12-31T09:32:25.245424+00:00"
   },
   "0000946563": {
    "cap": 18200295.588331223,
@@ -66120,361 +66149,6 @@
    },
    "groups": [
     "LEAD"
-   ]
-  },
-  "0001628280-26-074019": {
-   "acc": "0001628280-26-074019",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/1441236/000162828026074019/0001628280-26-074019-index.htm",
-   "updated": "2026-11-16T09:03:55-05:00",
-   "issuer": "Clearwater Paper Corp",
-   "issuer_cik": "0001441236",
-   "ticker": "CLW",
-   "cap": 262948584.7081833,
-   "cap_src": "yahoo",
-   "items": [
-    "5.02",
-    "7.01"
-   ],
-   "filers": [],
-   "tags": [
-    "Officer change"
-   ],
-   "snips": {
-    "Officer change": "Passarello and any person other than the Company pursuant to which he was appointed as Senior Vice President, Chief Financial Officer."
-   },
-   "groups": [
-    "LEAD"
-   ]
-  },
-  "0001683168-26-008775": {
-   "acc": "0001683168-26-008775",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/1355848/000168316826008775/0001683168-26-008775-index.htm",
-   "updated": "2026-11-16T09:00:15-05:00",
-   "issuer": "Kartoon Studios, Inc.",
-   "issuer_cik": "0001355848",
-   "ticker": "TOON",
-   "cap": 30106786.656863242,
-   "cap_src": "yahoo",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "filers": [],
-   "tags": [
-    "Capital allocation"
-   ],
-   "snips": {
-    "Capital allocation": "The Company\u2019s capital allocation priorities center on disciplined investment in owned intellectual property and opportunities to generate revenue across content, licensing and consumer products. \u00b7 Advanced the launch and commercialization strategy for Hundred Acre Wood through complementary agreements with Walmart Marketplace and Amazon Prime, combining television and streaming distribution with l"
-   },
-   "groups": [
-    "CAP"
-   ]
-  },
-  "0001213900-26-120186": {
-   "acc": "0001213900-26-120186",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/2080215/000121390026120186/0001213900-26-120186-index.htm",
-   "updated": "2026-11-16T08:35:18-05:00",
-   "issuer": "StableCoinX Inc.",
-   "issuer_cik": "0002080215",
-   "ticker": "USDE",
-   "cap": 151144767.8333521,
-   "cap_src": "yahoo",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "filers": [],
-   "tags": [
-    "New buyback"
-   ],
-   "snips": {
-    "New buyback": "Under the approved framework, the share of protocol revenue directed to ENA buybacks increases as USDe circulating supply reaches defined milestones."
-   },
-   "groups": [
-    "CAP"
-   ]
-  },
-  "0001493152-26-052048": {
-   "acc": "0001493152-26-052048",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/1774170/000149315226052048/0001493152-26-052048-index.htm",
-   "updated": "2026-11-16T08:23:07-05:00",
-   "issuer": "Powerfleet, Inc.",
-   "issuer_cik": "0001774170",
-   "ticker": "AIOT",
-   "cap": 299603900.06114244,
-   "cap_src": "yahoo",
-   "items": [
-    "5.02",
-    "8.01",
-    "9.01"
-   ],
-   "filers": [],
-   "tags": [
-    "Board change"
-   ],
-   "snips": {
-    "Board change": "Capel or Strosahl and the Company pursuant to which either was appointed to the Board. "
-   },
-   "groups": [
-    "LEAD"
-   ]
-  },
-  "0001104659-26-127680": {
-   "acc": "0001104659-26-127680",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/1860543/000110465926127680/0001104659-26-127680-index.htm",
-   "updated": "2026-11-16T08:20:26-05:00",
-   "issuer": "Cadre Holdings, Inc.",
-   "issuer_cik": "0001860543",
-   "ticker": "CDRE",
-   "cap": 1377759315.8079758,
-   "cap_src": "yahoo",
-   "items": [
-    "5.02"
-   ],
-   "filers": [],
-   "tags": [
-    "CFO change"
-   ],
-   "snips": {
-    "CFO change": "(the \u201cCompany\u201d) of his decision to resign as Chief Financial Officer of the Company, effective December 31, 2026."
-   },
-   "groups": [
-    "LEAD"
-   ]
-  },
-  "0001628280-26-074008": {
-   "acc": "0001628280-26-074008",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/715579/000162828026074008/0001628280-26-074008-index.htm",
-   "updated": "2026-11-16T08:15:25-05:00",
-   "issuer": "ACNB CORP",
-   "issuer_cik": "0000715579",
-   "ticker": "ACNB",
-   "cap": 681823409.1714478,
-   "cap_src": "yahoo",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "filers": [],
-   "tags": [
-    "Special dividend",
-    "Capital allocation"
-   ],
-   "snips": {
-    "Special dividend": "(\u201cTraditions\u201d) acquisition; closed two branches in April 2025 \u2022 Undertaking enterprise modernization and digital transformation Strong Profitability \u2022 1.87% return on average assets (\u201cROAA\u201d) and 14.67% return on average equity (\u201cROAE\u201d) Actively Managing Strong Capital Position \u2022 Strong capital position provides flexibility to return capital to shareholders and fund prudent growth of the bank \u2022 10.",
-    "Capital allocation": "(\u201cTraditions\u201d) acquisition; closed two branches in April 2025 \u2022 Undertaking enterprise modernization and digital transformation Strong Profitability \u2022 1.87% return on average assets (\u201cROAA\u201d) and 14.67% return on average equity (\u201cROAE\u201d) Actively Managing Strong Capital Position \u2022 Strong capital position provides flexibility to return capital to shareholders and fund prudent growth of the bank \u2022 10."
-   },
-   "groups": [
-    "CAP"
-   ]
-  },
-  "0001104659-26-127671": {
-   "acc": "0001104659-26-127671",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/2006986/000110465926127671/0001104659-26-127671-index.htm",
-   "updated": "2026-11-16T08:02:43-05:00",
-   "issuer": "Adagio Medical Holdings, Inc.",
-   "issuer_cik": "0002006986",
-   "ticker": "ADGM",
-   "cap": 1472576.8530840874,
-   "cap_src": "yahoo",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "filers": [],
-   "tags": [
-    "Strategic review"
-   ],
-   "snips": {
-    "Strategic review": "Recent Business Highlights: \u25cf Ultra-Low temperature ablation (\u201cULTA\u201d) featured in four podium presentations at the VT Symposium 2026 held October 9-10 in New York, with topics spanning clinical experience, comparative preclinical research and insights from FULCRUM-VT, with particular physician interest centered on the next-generation vCLAS Ultra catheter\u2019s handling, streamlined workflow, and abili"
-   },
-   "groups": [
-    "CAP"
-   ]
-  },
-  "0001437749-26-037017": {
-   "acc": "0001437749-26-037017",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/2119322/000143774926037017/0001437749-26-037017-index.htm",
-   "updated": "2026-11-16T08:00:48-05:00",
-   "issuer": "Digimarc Corp",
-   "issuer_cik": "0002119322",
-   "ticker": "DMRC",
-   "cap": 167534990.93,
-   "cap_src": "yahoo",
-   "items": [
-    "1.01",
-    "5.02",
-    "7.01",
-    "9.01"
-   ],
-   "filers": [],
-   "tags": [
-    "Activist settlement"
-   ],
-   "snips": {
-    "Activist settlement": "Pursuant to the Cooperation Agreement, Ocho agreed to vote all of the shares of the Common Stock that it beneficially owns and has the right to vote in accordance with the Board\u2019s recommendations with respect to the election, removal or replacement of any director of the Company and on all other proposals that may be the subject of shareholder action at shareholder meetings held prior to the Termi"
-   },
-   "groups": [
-    "ACT"
-   ]
-  },
-  "0001193125-26-462120": {
-   "acc": "0001193125-26-462120",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/1826600/000119312526462120/0001193125-26-462120-index.htm",
-   "updated": "2026-11-16T07:46:35-05:00",
-   "issuer": "Montauk Renewables, Inc.",
-   "issuer_cik": "0001826600",
-   "ticker": "MNTK",
-   "cap": 166539126.52138102,
-   "cap_src": "yahoo",
-   "items": [
-    "5.02"
-   ],
-   "filers": [],
-   "tags": [
-    "CFO change"
-   ],
-   "snips": {
-    "CFO change": "(the \u201cCompany\u201d) of his intention to resign from the position of Chief Financial Officer (\u201cCFO\u201d)."
-   },
-   "groups": [
-    "LEAD"
-   ]
-  },
-  "0001493152-26-051996": {
-   "acc": "0001493152-26-051996",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/1453593/000149315226051996/0001493152-26-051996-index.htm",
-   "updated": "2026-11-16T07:05:24-05:00",
-   "issuer": "Xtant Medical Holdings, Inc.",
-   "issuer_cik": "0001453593",
-   "ticker": "XTNT",
-   "cap": 29460470.680200458,
-   "cap_src": "yahoo",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "filers": [],
-   "tags": [
-    "Strategic review"
-   ],
-   "snips": {
-    "Strategic review": "Description 99.1 Press Release of Xtant Medical Holdings, Inc. dated November 16, 2026 entitled \u201cXtant Medical Reports Third Quarter 2026 Financial Results and Announces Board-led Strategic Review Process\u201d (furnished herewith) 104 Cover Page Interactive Data File (embedded within the Inline XBRL document) SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant"
-   },
-   "groups": [
-    "CAP"
-   ]
-  },
-  "0001855474-26-000003": {
-   "acc": "0001855474-26-000003",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/1855474/000185547426000003/0001855474-26-000003-index.htm",
-   "updated": "2026-11-16T07:05:14-05:00",
-   "issuer": "AirJoule Technologies Corp.",
-   "issuer_cik": "0001855474",
-   "ticker": "AIRJ",
-   "cap": 149628680.96201897,
-   "cap_src": "yahoo",
-   "items": [
-    "2.02",
-    "5.02",
-    "9.01"
-   ],
-   "filers": [],
-   "tags": [
-    "Board change"
-   ],
-   "snips": {
-    "Board change": "White has been appointed to serve on the Board\u2019s Audit Committee."
-   },
-   "groups": [
-    "LEAD"
-   ]
-  },
-  "0001040161-26-000051": {
-   "acc": "0001040161-26-000051",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/1040161/000104016126000051/0001040161-26-000051-index.htm",
-   "updated": "2026-11-16T06:24:03-05:00",
-   "issuer": "PIXELWORKS, INC",
-   "issuer_cik": "0001040161",
-   "ticker": "PXLW",
-   "cap": 35661171.619616985,
-   "cap_src": "yahoo",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "filers": [],
-   "tags": [
-    "Buyback increase"
-   ],
-   "snips": {
-    "Buyback increase": "Aman Chief Financial Officer  EX-99.1 2 sharerepurchaseplanprnov20.htm PRESS RELEASE Document Exhibit 99.1 Pixelworks Announces Board Authorization of Expanded Stock Repurchase Program PORTLAND, Ore., Nov. 16, 2026 \u2013 Pixelworks, Inc."
-   },
-   "groups": [
-    "CAP"
-   ]
-  },
-  "0001213900-26-120069": {
-   "acc": "0001213900-26-120069",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/1529113/000121390026120069/0001213900-26-120069-index.htm",
-   "updated": "2026-11-16T06:10:30-05:00",
-   "issuer": "XTI Aerospace, Inc.",
-   "issuer_cik": "0001529113",
-   "ticker": "XTIA",
-   "cap": 37319608.01346052,
-   "cap_src": "yahoo",
-   "items": [
-    "5.02",
-    "9.01"
-   ],
-   "filers": [],
-   "tags": [
-    "Officer change"
-   ],
-   "snips": {
-    "Officer change": "(b) Departure of Chief Operating Officer On November 9, 2026, Michael A."
-   },
-   "groups": [
-    "LEAD"
-   ]
-  },
-  "0001937653-26-000070": {
-   "acc": "0001937653-26-000070",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/1937653/000193765326000070/0001937653-26-000070-index.htm",
-   "updated": "2026-11-16T06:09:30-05:00",
-   "issuer": "Zymeworks Inc.",
-   "issuer_cik": "0001937653",
-   "ticker": "ZYME",
-   "cap": 1863540728.55307,
-   "cap_src": "yahoo",
-   "items": [
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "filers": [],
-   "tags": [
-    "New buyback"
-   ],
-   "snips": {
-    "New buyback": "(the \u201cCompany\u201d) issued a press release announcing that its Board of Directors had authorized a second 2026 share repurchase program (the \u201cSecond 2026 Share Repurchase Program\u201d) under which the Company may repurchase up to $200.0 million of its outstanding common stock, par value $0.00001 per share, through 2028."
-   },
-   "groups": [
-    "CAP"
    ]
   },
   "0001213900-26-121118": {
@@ -107839,6 +107513,12 @@
     "d": "2026-04-22",
     "acc": "0001104659-26-046851",
     "link": "https://www.sec.gov/Archives/edgar/data/1574235/000110465926046851/0001104659-26-046851-index.htm"
+   },
+   {
+    "t": "13D",
+    "d": "2026-12-30",
+    "acc": "0001493152-26-058925",
+    "link": "https://www.sec.gov/Archives/edgar/data/1574235/000149315226058925/0001493152-26-058925-index.htm"
    }
   ],
   "0002119292": [
@@ -214490,13 +214170,32 @@
   "0001104659-26-141751": "2026-12-31T01:06:19.025720+00:00",
   "0001493152-26-058919": "2026-12-31T01:06:19.025720+00:00",
   "0002104456-26-000039": "2026-12-31T01:06:19.025720+00:00",
-  "0000950103-26-020033": "2026-12-31T01:06:19.025720+00:00"
+  "0000950103-26-020033": "2026-12-31T01:06:19.025720+00:00",
+  "0001104659-26-141783": "2026-12-31T09:32:25.245424+00:00",
+  "0001193125-26-515680": "2026-12-31T09:32:25.245424+00:00",
+  "0001193125-26-515675": "2026-12-31T09:32:25.245424+00:00",
+  "0001649989-26-000016": "2026-12-31T09:32:25.245424+00:00",
+  "0001649989-26-000015": "2026-12-31T09:32:25.245424+00:00",
+  "0001649989-26-000014": "2026-12-31T09:32:25.245424+00:00",
+  "0001818383-26-000306": "2026-12-31T09:32:25.245424+00:00",
+  "0001649989-26-000013": "2026-12-31T09:32:25.245424+00:00",
+  "0002135005-26-000004": "2026-12-31T09:32:25.245424+00:00",
+  "0001213900-26-134196": "2026-12-31T09:32:25.245424+00:00",
+  "0001628280-26-081519": "2026-12-31T09:32:25.245424+00:00",
+  "0000912282-26-001740": "2026-12-31T09:32:25.245424+00:00",
+  "0001193125-26-515648": "2026-12-31T09:32:25.245424+00:00",
+  "0001213900-26-134187": "2026-12-31T09:32:25.245424+00:00",
+  "0001193125-26-515642": "2026-12-31T09:32:25.245424+00:00",
+  "0001193125-26-515641": "2026-12-31T09:32:25.245424+00:00",
+  "0002144747-26-000004": "2026-12-31T09:32:25.245424+00:00"
  },
  "f4_index": {
   "2026-12-21": "done",
   "2026-12-22": "done",
   "2026-12-23": "done",
-  "2026-12-28": "done"
+  "2026-12-28": "done",
+  "2026-12-30": "done",
+  "2026-12-29": "done"
  },
  "insiders": {
   "0001626878": {
