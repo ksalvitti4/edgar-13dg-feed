@@ -59746,62 +59746,6 @@
     "LEAD"
    ]
   },
-  "0001213900-26-121570": {
-   "acc": "0001213900-26-121570",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/2019505/000121390026121570/0001213900-26-121570-index.htm",
-   "updated": "2026-11-18T06:35:16-05:00",
-   "issuer": "Health In Tech, Inc.",
-   "issuer_cik": "0002019505",
-   "ticker": "HIT",
-   "cap": 25826462.72524059,
-   "cap_src": "yahoo",
-   "items": [
-    "5.02",
-    "7.01",
-    "9.01"
-   ],
-   "filers": [],
-   "tags": [
-    "CEO change",
-    "Board change"
-   ],
-   "snips": {
-    "CEO change": "Securities and Exchange Commission (the \u201cSEC\u201d) on November 12, 2026 and in the Quarterly Report on Form 10-Q for the quarter ended September 30, 2026 filed with the SEC on November 13, 2026, respectively, the stockholders of Health In Tech, Inc., a Nevada corporation (the \u201cCompany\u201d), elected Tim Cortes, age 60, to the Company\u2019s Board of Directors (the \u201cBoard\u201d), effective as of November 10, 2026, a",
-    "Board change": "Valauri will each serve as a member of the Board for a one-year term and until a successor is duly elected and qualified or until his or her earlier death, resignation, disqualification, or removal."
-   },
-   "groups": [
-    "LEAD"
-   ]
-  },
-  "0001193125-26-466131": {
-   "acc": "0001193125-26-466131",
-   "form": "8-K",
-   "link": "https://www.sec.gov/Archives/edgar/data/1708035/000119312526466131/0001193125-26-466131-index.htm",
-   "updated": "2026-11-18T06:12:36-05:00",
-   "issuer": "Ecovyst Inc.",
-   "issuer_cik": "0001708035",
-   "ticker": "ECVT",
-   "cap": 1048138375.5665207,
-   "cap_src": "yahoo",
-   "items": [
-    "5.02",
-    "7.01",
-    "9.01"
-   ],
-   "filers": [],
-   "tags": [
-    "CEO change",
-    "Board change"
-   ],
-   "snips": {
-    "CEO change": "[Interim] Bradley as Interim Chief Executive Officer of the Company, effective November 17, 2026, to serve until the appointment of a permanent Chief Executive Officer.",
-    "Board change": "Bitting resigned from the Board, effective November 17, 2026."
-   },
-   "groups": [
-    "LEAD"
-   ]
-  },
   "0001493152-26-053107": {
    "acc": "0001493152-26-053107",
    "form": "8-K",
@@ -80530,12 +80474,6 @@
     "d": "2026-03-03",
     "acc": "0001213900-26-022712",
     "link": "https://www.sec.gov/Archives/edgar/data/1959353/000121390026022712/0001213900-26-022712-index.htm"
-   },
-   {
-    "t": "Tender offer",
-    "d": "2025-12-02",
-    "acc": "0001213900-25-117241",
-    "link": "https://www.sec.gov/Archives/edgar/data/1959353/000121390025117241/0001213900-25-117241-index.htm"
    }
   ],
   "0000318306": [
@@ -82396,12 +82334,6 @@
     "d": "2026-07-29",
     "acc": "0001808834-26-000101",
     "link": "https://www.sec.gov/Archives/edgar/data/1808834/000180883426000101/0001808834-26-000101-index.htm"
-   },
-   {
-    "t": "Capital allocation",
-    "d": "2025-12-02",
-    "acc": "0001808834-25-000118",
-    "link": "https://www.sec.gov/Archives/edgar/data/1808834/000180883425000118/0001808834-25-000118-index.htm"
    },
    {
     "t": "New buyback",
@@ -88464,12 +88396,6 @@
     "d": "2025-12-03",
     "acc": "0000921895-25-003262",
     "link": "https://www.sec.gov/Archives/edgar/data/1704720/000092189525003262/0000921895-25-003262-index.htm"
-   },
-   {
-    "t": "Proxy fight",
-    "d": "2025-12-02",
-    "acc": "0000921895-25-003250",
-    "link": "https://www.sec.gov/Archives/edgar/data/1704720/000092189525003250/0000921895-25-003250-index.htm"
    },
    {
     "t": "13D Item 4",
@@ -172464,24 +172390,6 @@
  "buys": {
   "0002020932": [
    {
-    "acc": "0001445826-26-000020",
-    "key": "0001445826",
-    "owner": "Epstein David R",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-19T06:32:06-05:00",
-    "usd": 27850,
-    "shares": 5000.0,
-    "price": 5.57,
-    "pct_added": 9.1,
-    "new_position": false,
-    "plan": false,
-    "issuer": "AgomAb Therapeutics NV",
-    "ticker": "AGMB",
-    "link": "https://www.sec.gov/Archives/edgar/data/2020932/000144582626000020/0001445826-26-000020-index.htm"
-   },
-   {
     "acc": "0001445826-26-000024",
     "key": "0001445826",
     "owner": "Epstein David R",
@@ -172537,24 +172445,6 @@
    }
   ],
   "0001729173": [
-   {
-    "acc": "0001493152-26-053008",
-    "key": "0001764279",
-    "owner": "Dai Kun",
-    "role": "Chief Executive Officer, Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T09:00:08-05:00",
-    "usd": 4278,
-    "shares": 5393.0,
-    "price": 0.7932,
-    "pct_added": 2.6,
-    "new_position": false,
-    "plan": true,
-    "issuer": "Uxin Ltd",
-    "ticker": "UXIN",
-    "link": "https://www.sec.gov/Archives/edgar/data/1729173/000149315226053008/0001493152-26-053008-index.htm"
-   },
    {
     "acc": "0001493152-26-053178",
     "key": "0001764279",
@@ -172938,24 +172828,6 @@
   ],
   "0000818972": [
    {
-    "acc": "0001510281-26-000453",
-    "key": "0001510281",
-    "owner": "Saba Capital Management, L.P.",
-    "role": "10% owner",
-    "insider": false,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T18:32:17-05:00",
-    "usd": 204143,
-    "shares": 35380.0,
-    "price": 5.77,
-    "pct_added": 0.5,
-    "new_position": false,
-    "plan": false,
-    "issuer": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
-    "ticker": "LEO",
-    "link": "https://www.sec.gov/Archives/edgar/data/818972/000151028126000453/0001510281-26-000453-index.htm"
-   },
-   {
     "acc": "0001510281-26-000459",
     "key": "0001510281",
     "owner": "Saba Capital Management, L.P.",
@@ -173304,24 +173176,6 @@
   ],
   "0002025416": [
    {
-    "acc": "0002109337-26-000018",
-    "key": "0002109337",
-    "owner": "WANG CHUN KAI",
-    "role": "Chief Executive Officer, Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T06:23:37-05:00",
-    "usd": 8159,
-    "shares": 3690.0,
-    "price": 2.211,
-    "pct_added": 0.1,
-    "new_position": false,
-    "plan": false,
-    "issuer": "OBOOK HOLDINGS INC.",
-    "ticker": "OWLS",
-    "link": "https://www.sec.gov/Archives/edgar/data/2025416/000210933726000018/0002109337-26-000018-index.htm"
-   },
-   {
     "acc": "0002109337-26-000019",
     "key": "0002109337",
     "owner": "WANG CHUN KAI",
@@ -173539,24 +173393,6 @@
    }
   ],
   "0001782303": [
-   {
-    "acc": "0001178579-26-000025",
-    "key": "0001178579",
-    "owner": "TANG KEVIN + 1 related",
-    "role": "10% owner",
-    "insider": false,
-    "d": "2026-11-17",
-    "filed": "2026-11-17T17:18:09-05:00",
-    "usd": 33149,
-    "shares": 13812.0,
-    "price": 2.4,
-    "pct_added": 0.5,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Boundless Bio, Inc.",
-    "ticker": "BOLD",
-    "link": "https://www.sec.gov/Archives/edgar/data/1782303/000117857926000025/0001178579-26-000025-index.htm"
-   },
    {
     "acc": "0001178579-26-000026",
     "key": "0001178579",
@@ -174253,24 +174089,6 @@
    }
   ],
   "0000887396": [
-   {
-    "acc": "0001072613-26-000912",
-    "key": "0001865291",
-    "owner": "Energy Evolution Master Fund, Ltd.",
-    "role": "10% owner",
-    "insider": false,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T18:01:02-05:00",
-    "usd": 85169,
-    "shares": 33161.0,
-    "price": 2.5684,
-    "pct_added": 0.3,
-    "new_position": false,
-    "plan": false,
-    "issuer": "EMPIRE PETROLEUM CORP",
-    "ticker": "EP",
-    "link": "https://www.sec.gov/Archives/edgar/data/887396/000107261326000912/0001072613-26-000912-index.htm"
-   },
    {
     "acc": "0001072613-26-000923",
     "key": "0001865291",
@@ -175048,24 +174866,6 @@
   ],
   "0001559053": [
    {
-    "acc": "0001045463-26-000027",
-    "key": "0001045463",
-    "owner": "SCULLY WILLIAM P",
-    "role": "10% owner",
-    "insider": false,
-    "d": "2026-11-17",
-    "filed": "2026-11-19T14:02:28-05:00",
-    "usd": 404680,
-    "shares": 50000.0,
-    "price": 8.0936,
-    "pct_added": 5.1,
-    "new_position": false,
-    "plan": false,
-    "issuer": "PROTHENA CORP PUBLIC LTD CO",
-    "ticker": "PRTA",
-    "link": "https://www.sec.gov/Archives/edgar/data/1559053/000104546326000027/0001045463-26-000027-index.htm"
-   },
-   {
     "acc": "0001045463-26-000028",
     "key": "0001045463",
     "owner": "SCULLY WILLIAM P",
@@ -175159,42 +174959,6 @@
    }
   ],
   "0000351998": [
-   {
-    "acc": "0000351998-26-000020",
-    "key": "0001977418",
-    "owner": "Wentworth William O.",
-    "role": "President, Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-17T20:00:00-04:00",
-    "usd": 50798,
-    "shares": 20000.0,
-    "price": 2.5399,
-    "pct_added": 37.2,
-    "new_position": false,
-    "plan": false,
-    "issuer": "DATA I/O CORP",
-    "ticker": "DAIO",
-    "link": "https://www.sec.gov/Archives/edgar/data/351998/000035199826000020/0000351998-26-000020-index.htm"
-   },
-   {
-    "acc": "0001325533-26-000014",
-    "key": "0001325533",
-    "owner": "Red Oak Partners, LLC + 3 related",
-    "role": "10% owner",
-    "insider": false,
-    "d": "2026-11-17",
-    "filed": "2026-11-19T16:00:29-05:00",
-    "usd": 819,
-    "shares": 324.0,
-    "price": 2.527,
-    "pct_added": 0.2,
-    "new_position": false,
-    "plan": false,
-    "issuer": "DATA I/O CORP",
-    "ticker": "DAIO",
-    "link": "https://www.sec.gov/Archives/edgar/data/351998/000132553326000014/0001325533-26-000014-index.htm"
-   },
    {
     "acc": "0000351998-26-000022",
     "key": "0001977418",
@@ -176034,26 +175798,6 @@
     "link": "https://www.sec.gov/Archives/edgar/data/1901637/000143774926040019/0001437749-26-040019-index.htm"
    }
   ],
-  "0000890541": [
-   {
-    "acc": "0000890541-26-000016",
-    "key": "0002121809",
-    "owner": "Real Jorge Luis",
-    "role": "Chief Legal Officer",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-17T15:39:19-05:00",
-    "usd": 124988,
-    "shares": 2525.0,
-    "price": 49.5,
-    "pct_added": 16.5,
-    "new_position": false,
-    "plan": false,
-    "issuer": "BLADEX, INC.",
-    "ticker": "BLX",
-    "link": "https://www.sec.gov/Archives/edgar/data/890541/000089054126000016/0000890541-26-000016-index.htm"
-   }
-  ],
   "0001041368": [
    {
     "acc": "0002128637-26-000011",
@@ -176113,24 +175857,6 @@
    }
   ],
   "0001132651": [
-   {
-    "acc": "0001391715-26-000003",
-    "key": "0001391715",
-    "owner": "Bauer Scott T",
-    "role": "Other",
-    "insider": false,
-    "d": "2026-11-17",
-    "filed": "2026-11-19T12:00:03-05:00",
-    "usd": 3780,
-    "shares": 112.0,
-    "price": 33.75,
-    "pct_added": 2.7,
-    "new_position": false,
-    "plan": false,
-    "issuer": "AMES NATIONAL CORP",
-    "ticker": "ATLO",
-    "link": "https://www.sec.gov/Archives/edgar/data/1132651/000139171526000003/0001391715-26-000003-index.htm"
-   },
    {
     "acc": "0002128910-26-000002",
     "key": "0002128910",
@@ -176412,24 +176138,6 @@
   ],
   "0001803914": [
    {
-    "acc": "0001012975-26-001082",
-    "key": "0002044274",
-    "owner": "Docler Holding S.a r.l. + 3 related",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-17T19:00:27-05:00",
-    "usd": 368463,
-    "shares": 292347.0,
-    "price": 1.2604,
-    "pct_added": 1.5,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Playboy, Inc.",
-    "ticker": "PLBY",
-    "link": "https://www.sec.gov/Archives/edgar/data/1803914/000101297526001082/0001012975-26-001082-index.htm"
-   },
-   {
     "acc": "0001012975-26-001097",
     "key": "0002044274",
     "owner": "Docler Holding S.a r.l. + 3 related",
@@ -176690,24 +176398,6 @@
   ],
   "0000752642": [
    {
-    "acc": "0000752642-26-000138",
-    "key": "0001232894",
-    "owner": "HIRSCH MATTHEW I",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-17T15:59:29-05:00",
-    "usd": 41910,
-    "shares": 3000.0,
-    "price": 13.97,
-    "pct_added": 4.6,
-    "new_position": false,
-    "plan": false,
-    "issuer": "UMH PROPERTIES, INC.",
-    "ticker": "UMH",
-    "link": "https://www.sec.gov/Archives/edgar/data/752642/000075264226000138/0000752642-26-000138-index.htm"
-   },
-   {
     "acc": "0000752642-26-000139",
     "key": "0001517513",
     "owner": "Carus Jeffrey A",
@@ -176877,24 +176567,6 @@
    }
   ],
   "0000800457": [
-   {
-    "acc": "0000935596-26-000031",
-    "key": "0000935596",
-    "owner": "DONEGAL MUTUAL INSURANCE CO",
-    "role": "10% owner",
-    "insider": false,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T08:40:55-05:00",
-    "usd": 263297,
-    "shares": 13761.0,
-    "price": 19.1336,
-    "pct_added": 0.1,
-    "new_position": false,
-    "plan": false,
-    "issuer": "DONEGAL GROUP INC",
-    "ticker": "DGICB",
-    "link": "https://www.sec.gov/Archives/edgar/data/800457/000093559626000031/0000935596-26-000031-index.htm"
-   },
    {
     "acc": "0000935596-26-000032",
     "key": "0000935596",
@@ -177470,26 +177142,6 @@
     "link": "https://www.sec.gov/Archives/edgar/data/1779128/000162828026076347/0001628280-26-076347-index.htm"
    }
   ],
-  "0001086434": [
-   {
-    "acc": "0001976408-26-000951",
-    "key": "0001215547",
-    "owner": "ADLERSBERG SHABTAI",
-    "role": "President and CEO",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T08:18:41-05:00",
-    "usd": 25229,
-    "shares": 3000.0,
-    "price": 8.4096,
-    "pct_added": 0.1,
-    "new_position": false,
-    "plan": false,
-    "issuer": "AUDIOCODES LTD",
-    "ticker": "AUDC",
-    "link": "https://www.sec.gov/Archives/edgar/data/1086434/000197640826000951/0001976408-26-000951-index.htm"
-   }
-  ],
   "0001713334": [
    {
     "acc": "0001193125-26-467675",
@@ -177783,24 +177435,6 @@
    }
   ],
   "0001620393": [
-   {
-    "acc": "0001437749-26-037782",
-    "key": "0002034963",
-    "owner": "Richards Paul",
-    "role": "See Remarks",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-19T20:40:25-05:00",
-    "usd": 14740,
-    "shares": 1000.0,
-    "price": 14.74,
-    "pct_added": 2.7,
-    "new_position": false,
-    "plan": false,
-    "issuer": "NexPoint Residential Trust, Inc.",
-    "ticker": "NXRT",
-    "link": "https://www.sec.gov/Archives/edgar/data/1620393/000143774926037782/0001437749-26-037782-index.htm"
-   },
    {
     "acc": "0001437749-26-040674",
     "key": "0001228922",
@@ -178220,24 +177854,6 @@
   ],
   "0001641281": [
    {
-    "acc": "0001104659-26-129252",
-    "key": "0002068530",
-    "owner": "Coastlands Capital LP",
-    "role": "10% owner",
-    "insider": false,
-    "d": "2026-11-17",
-    "filed": "2026-11-17T20:42:48-05:00",
-    "usd": 309922,
-    "shares": 53094.0,
-    "price": 5.8372,
-    "pct_added": 11.5,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Bolt Biotherapeutics, Inc.",
-    "ticker": "BOLT",
-    "link": "https://www.sec.gov/Archives/edgar/data/1641281/000110465926129252/0001104659-26-129252-index.htm"
-   },
-   {
     "acc": "0001193125-26-472325",
     "key": "0001724190",
     "owner": "Quinn William P.",
@@ -178467,24 +178083,6 @@
    }
   ],
   "0001884516": [
-   {
-    "acc": "0001193125-26-467059",
-    "key": "0002050731",
-    "owner": "Rodriguez Aldo",
-    "role": "Vice President of Sales",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T16:01:05-05:00",
-    "usd": 45640,
-    "shares": 28500.0,
-    "price": 1.6014,
-    "pct_added": 22.2,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Drilling Tools International Corp",
-    "ticker": "DTI",
-    "link": "https://www.sec.gov/Archives/edgar/data/1884516/000119312526467059/0001193125-26-467059-index.htm"
-   },
    {
     "acc": "0001193125-26-468631",
     "key": "0001981953",
@@ -178770,24 +178368,6 @@
   ],
   "0000728387": [
    {
-    "acc": "0001193125-26-466236",
-    "key": "0001397331",
-    "owner": "Williamson Robert F III",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T08:20:04-05:00",
-    "usd": 20950,
-    "shares": 25000.0,
-    "price": 0.838,
-    "pct_added": 87.8,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Perspective Therapeutics, Inc.",
-    "ticker": "CATX",
-    "link": "https://www.sec.gov/Archives/edgar/data/728387/000119312526466236/0001193125-26-466236-index.htm"
-   },
-   {
     "acc": "0001193125-26-467852",
     "key": "0001397331",
     "owner": "Williamson Robert F III",
@@ -178901,24 +178481,6 @@
    }
   ],
   "0000319655": [
-   {
-    "acc": "0001104659-26-129810",
-    "key": "0001168602",
-    "owner": "OLIVER ERIC L + 2 related",
-    "role": "10% owner",
-    "insider": false,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T17:17:45-05:00",
-    "usd": 2579768,
-    "shares": 568883.0,
-    "price": 4.5348,
-    "pct_added": 10.5,
-    "new_position": false,
-    "plan": false,
-    "issuer": "SAN JUAN BASIN ROYALTY TRUST",
-    "ticker": "SJT",
-    "link": "https://www.sec.gov/Archives/edgar/data/319655/000110465926129810/0001104659-26-129810-index.htm"
-   },
    {
     "acc": "0001104659-26-130695",
     "key": "0001168602",
@@ -179666,24 +179228,6 @@
   ],
   "0001726173": [
    {
-    "acc": "0000921895-26-003217",
-    "key": "0001334430",
-    "owner": "BIGLARI, SARDAR + 2 related",
-    "role": "Chairman and CEO, Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T18:45:23-05:00",
-    "usd": 2152640,
-    "shares": 5443.0,
-    "price": 395.4878,
-    "pct_added": 0.4,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Biglari Holdings Inc.",
-    "ticker": "BH-A",
-    "link": "https://www.sec.gov/Archives/edgar/data/1726173/000092189526003217/0000921895-26-003217-index.htm"
-   },
-   {
     "acc": "0000921895-26-003247",
     "key": "0001334430",
     "owner": "BIGLARI, SARDAR + 2 related",
@@ -179777,24 +179321,6 @@
    }
   ],
   "0001861974": [
-   {
-    "acc": "0001104659-26-129915",
-    "key": "0001965904",
-    "owner": "Shen Ziyu",
-    "role": "Chief Executive Officer, Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-19T06:12:29-05:00",
-    "usd": 9742,
-    "shares": 13000.0,
-    "price": 0.7494,
-    "pct_added": null,
-    "new_position": true,
-    "plan": false,
-    "issuer": "ECARX Holdings Inc.",
-    "ticker": "ECX",
-    "link": "https://www.sec.gov/Archives/edgar/data/1861974/000110465926129915/0001104659-26-129915-index.htm"
-   },
    {
     "acc": "0001104659-26-130358",
     "key": "0001965904",
@@ -180302,24 +179828,6 @@
   ],
   "0001266806": [
    {
-    "acc": "0001753926-26-002195",
-    "key": "0001624919",
-    "owner": "Williams Gregg",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T16:30:33-05:00",
-    "usd": 33576,
-    "shares": 32029.0,
-    "price": 1.0483,
-    "pct_added": 0.1,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Vivani Medical, Inc.",
-    "ticker": "VANI",
-    "link": "https://www.sec.gov/Archives/edgar/data/1266806/000175392626002195/0001753926-26-002195-index.htm"
-   },
-   {
     "acc": "0001753926-26-002210",
     "key": "0001624919",
     "owner": "Williams Gregg",
@@ -180684,44 +180192,6 @@
     "link": "https://www.sec.gov/Archives/edgar/data/1750735/000175178926000004/0001751789-26-000004-index.htm"
    }
   ],
-  "0001750704": [
-   {
-    "acc": "0002127442-26-000011",
-    "key": "0002127442",
-    "owner": "Finelli Francis Alphonse",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T18:36:31-05:00",
-    "usd": 49194,
-    "shares": 2700.0,
-    "price": 18.22,
-    "pct_added": 6.7,
-    "new_position": false,
-    "plan": false,
-    "issuer": "HawkEye 360, Inc.",
-    "ticker": "HAWK",
-    "link": "https://www.sec.gov/Archives/edgar/data/1750704/000212744226000011/0002127442-26-000011-index.htm"
-   },
-   {
-    "acc": "0002127470-26-000006",
-    "key": "0002127470",
-    "owner": "Zeitouni Patrick Elie",
-    "role": "Chief Strategy Officer",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T16:15:25-05:00",
-    "usd": 4948,
-    "shares": 266.0,
-    "price": 18.6,
-    "pct_added": 0.3,
-    "new_position": false,
-    "plan": false,
-    "issuer": "HawkEye 360, Inc.",
-    "ticker": "HAWK",
-    "link": "https://www.sec.gov/Archives/edgar/data/1750704/000212747026000006/0002127470-26-000006-index.htm"
-   }
-  ],
   "0002105139": [
    {
     "acc": "0002145573-26-000002",
@@ -180892,42 +180362,6 @@
   ],
   "0000876343": [
    {
-    "acc": "0000919574-26-008200",
-    "key": "0001278386",
-    "owner": "BROADWOOD PARTNERS, L.P. + 2 related",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-19T17:58:45-05:00",
-    "usd": 770700,
-    "shares": 1000000.0,
-    "price": 0.7707,
-    "pct_added": 2.0,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Lineage Cell Therapeutics, Inc.",
-    "ticker": "LCTX",
-    "link": "https://www.sec.gov/Archives/edgar/data/876343/000091957426008200/0000919574-26-008200-index.htm"
-   },
-   {
-    "acc": "0001193125-26-468609",
-    "key": "0001509725",
-    "owner": "Mulroy Michael H.",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-19T16:16:02-05:00",
-    "usd": 26100,
-    "shares": 30000.0,
-    "price": 0.87,
-    "pct_added": 10.0,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Lineage Cell Therapeutics, Inc.",
-    "ticker": "LCTX",
-    "link": "https://www.sec.gov/Archives/edgar/data/876343/000119312526468609/0001193125-26-468609-index.htm"
-   },
-   {
     "acc": "0000919574-26-008296",
     "key": "0001278386",
     "owner": "BROADWOOD PARTNERS, L.P. + 2 related",
@@ -181004,42 +180438,6 @@
   ],
   "0000889971": [
    {
-    "acc": "0001437749-26-037387",
-    "key": "0002011553",
-    "owner": "Crider Kimberly Anne",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-17T16:05:06-05:00",
-    "usd": 636,
-    "shares": 100.0,
-    "price": 6.36,
-    "pct_added": 0.1,
-    "new_position": false,
-    "plan": false,
-    "issuer": "LIGHTPATH TECHNOLOGIES INC",
-    "ticker": "LPTH",
-    "link": "https://www.sec.gov/Archives/edgar/data/889971/000143774926037387/0001437749-26-037387-index.htm"
-   },
-   {
-    "acc": "0001437749-26-037384",
-    "key": "0001559097",
-    "owner": "Caylor Mark A",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-17T16:03:22-05:00",
-    "usd": 25000,
-    "shares": 3961.965,
-    "price": 6.31,
-    "pct_added": null,
-    "new_position": true,
-    "plan": false,
-    "issuer": "LIGHTPATH TECHNOLOGIES INC",
-    "ticker": "LPTH",
-    "link": "https://www.sec.gov/Archives/edgar/data/889971/000143774926037384/0001437749-26-037384-index.htm"
-   },
-   {
     "acc": "0001437749-26-038192",
     "key": "0001862203",
     "owner": "Miranda Albert",
@@ -181058,45 +180456,7 @@
     "link": "https://www.sec.gov/Archives/edgar/data/889971/000143774926038192/0001437749-26-038192-index.htm"
    }
   ],
-  "0001031235": [
-   {
-    "acc": "0001628873-26-000114",
-    "key": "0001127962",
-    "owner": "BURKE RUSSELL E III",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T16:08:17-05:00",
-    "usd": 4815,
-    "shares": 1000.0,
-    "price": 4.815,
-    "pct_added": 2.3,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Global Self Storage, Inc.",
-    "ticker": "SELF",
-    "link": "https://www.sec.gov/Archives/edgar/data/1031235/000162887326000114/0001628873-26-000114-index.htm"
-   }
-  ],
   "0002012706": [
-   {
-    "acc": "0001628280-26-075133",
-    "key": "0001200461",
-    "owner": "TANNENBAUM LEONARD M",
-    "role": "Executive Chairman, Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-19T17:21:20-05:00",
-    "usd": 10695,
-    "shares": 1601.0,
-    "price": 6.68,
-    "pct_added": 0.3,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Sunrise Realty Trust, Inc.",
-    "ticker": "SUNS",
-    "link": "https://www.sec.gov/Archives/edgar/data/2012706/000162828026075133/0001628280-26-075133-index.htm"
-   },
    {
     "acc": "0001628280-26-075460",
     "key": "0001200461",
@@ -181523,42 +180883,6 @@
    }
   ],
   "0001842279": [
-   {
-    "acc": "0001628280-26-074785",
-    "key": "0001827382",
-    "owner": "Nisar Nadeem",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T16:04:07-05:00",
-    "usd": 23800,
-    "shares": 20000.0,
-    "price": 1.19,
-    "pct_added": 7.5,
-    "new_position": false,
-    "plan": false,
-    "issuer": "OPAL Fuels Inc.",
-    "ticker": "OPAL",
-    "link": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026074785/0001628280-26-074785-index.htm"
-   },
-   {
-    "acc": "0001628280-26-074782",
-    "key": "0001933088",
-    "owner": "Comora Adam",
-    "role": "Co-Chief Executive Officer",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T16:02:47-05:00",
-    "usd": 61441,
-    "shares": 50000.0,
-    "price": 1.2288,
-    "pct_added": 9.8,
-    "new_position": false,
-    "plan": false,
-    "issuer": "OPAL Fuels Inc.",
-    "ticker": "OPAL",
-    "link": "https://www.sec.gov/Archives/edgar/data/1842279/000162828026074782/0001628280-26-074782-index.htm"
-   },
    {
     "acc": "0001628280-26-075249",
     "key": "0001839919",
@@ -182094,26 +181418,6 @@
     "link": "https://www.sec.gov/Archives/edgar/data/1410098/000121390026122769/0001213900-26-122769-index.htm"
    }
   ],
-  "0001560258": [
-   {
-    "acc": "0001493152-26-053157",
-    "key": "0002117241",
-    "owner": "Fox Michael",
-    "role": "See Remarks",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-19T07:00:30-05:00",
-    "usd": 13116,
-    "shares": 2500.0,
-    "price": 5.2464,
-    "pct_added": 1.9,
-    "new_position": false,
-    "plan": false,
-    "issuer": "electroCore, Inc.",
-    "ticker": "ECOR",
-    "link": "https://www.sec.gov/Archives/edgar/data/1560258/000149315226053157/0001493152-26-053157-index.htm"
-   }
-  ],
   "0001830033": [
    {
     "acc": "0001642974-26-000005",
@@ -182152,24 +181456,6 @@
     "issuer": "TriSalus Life Sciences, Inc.",
     "ticker": "TLSI",
     "link": "https://www.sec.gov/Archives/edgar/data/1826667/000162828026075100/0001628280-26-075100-index.htm"
-   },
-   {
-    "acc": "0001628280-26-075095",
-    "key": "0001811354",
-    "owner": "Gordon Gary B.",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-19T16:39:10-05:00",
-    "usd": 22000,
-    "shares": 10000.0,
-    "price": 2.2,
-    "pct_added": 13.8,
-    "new_position": false,
-    "plan": false,
-    "issuer": "TriSalus Life Sciences, Inc.",
-    "ticker": "TLSI",
-    "link": "https://www.sec.gov/Archives/edgar/data/1826667/000162828026075095/0001628280-26-075095-index.htm"
    },
    {
     "acc": "0001628280-26-080377",
@@ -182212,42 +181498,6 @@
   ],
   "0001528287": [
    {
-    "acc": "0001562229-26-000007",
-    "key": "0001562229",
-    "owner": "Williams Patrick F.",
-    "role": "Chief Financial Officer",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-17T17:10:42-05:00",
-    "usd": 99148,
-    "shares": 11891.0,
-    "price": 8.3381,
-    "pct_added": 17.6,
-    "new_position": false,
-    "plan": false,
-    "issuer": "NeuroPace Inc",
-    "ticker": "NPCE",
-    "link": "https://www.sec.gov/Archives/edgar/data/1528287/000156222926000007/0001562229-26-000007-index.htm"
-   },
-   {
-    "acc": "0001533175-26-000018",
-    "key": "0001533175",
-    "owner": "Becker Joel",
-    "role": "CHIEF EXECUTIVE OFFICER, Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-17T17:08:22-05:00",
-    "usd": 99293,
-    "shares": 11891.0,
-    "price": 8.3503,
-    "pct_added": 8.6,
-    "new_position": false,
-    "plan": false,
-    "issuer": "NeuroPace Inc",
-    "ticker": "NPCE",
-    "link": "https://www.sec.gov/Archives/edgar/data/1528287/000153317526000018/0001533175-26-000018-index.htm"
-   },
-   {
     "acc": "0001628280-26-074869",
     "key": "0001365493",
     "owner": "Huennekens R Scott",
@@ -182284,45 +181534,7 @@
     "link": "https://www.sec.gov/Archives/edgar/data/1528287/000185629626000009/0001856296-26-000009-index.htm"
    }
   ],
-  "0001355839": [
-   {
-    "acc": "0001213900-26-121462",
-    "key": "0001685908",
-    "owner": "Katz Jason",
-    "role": "Chief Executive Officer, Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-17T17:05:56-05:00",
-    "usd": 17453,
-    "shares": 10000.0,
-    "price": 1.7453,
-    "pct_added": 1.5,
-    "new_position": false,
-    "plan": false,
-    "issuer": "INTELLIGENT PROTECTION MANAGEMENT CORP.",
-    "ticker": "IPM",
-    "link": "https://www.sec.gov/Archives/edgar/data/1355839/000121390026121462/0001213900-26-121462-index.htm"
-   }
-  ],
   "0000737875": [
-   {
-    "acc": "0001814026-26-000004",
-    "key": "0001814026",
-    "owner": "Karas Michelle M.",
-    "role": "SVP & COO",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-17T16:44:07-05:00",
-    "usd": 1159,
-    "shares": 61.0,
-    "price": 19.0,
-    "pct_added": 7.0,
-    "new_position": false,
-    "plan": false,
-    "issuer": "FIRST KEYSTONE CORP",
-    "ticker": "FKYS",
-    "link": "https://www.sec.gov/Archives/edgar/data/737875/000181402626000004/0001814026-26-000004-index.htm"
-   },
    {
     "acc": "0001739774-26-000004",
     "key": "0001739774",
@@ -182436,24 +181648,6 @@
     "link": "https://www.sec.gov/Archives/edgar/data/1494891/000183204126000002/0001832041-26-000002-index.htm"
    },
    {
-    "acc": "0002097345-26-000018",
-    "key": "0002097345",
-    "owner": "Sachetta Eric",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-19T09:59:40-05:00",
-    "usd": 182973,
-    "shares": 81575.0,
-    "price": 2.243,
-    "pct_added": 27.7,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Sensus Healthcare, Inc.",
-    "ticker": "SRTS",
-    "link": "https://www.sec.gov/Archives/edgar/data/1494891/000209734526000018/0002097345-26-000018-index.htm"
-   },
-   {
     "acc": "0002097345-26-000020",
     "key": "0002097345",
     "owner": "Sachetta Eric",
@@ -182512,24 +181706,6 @@
   ],
   "0000101538": [
    {
-    "acc": "0001104659-26-129060",
-    "key": "0001399729",
-    "owner": "Bardswich Lloyd",
-    "role": "Dir, EVP & Chief Mining Eng, Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-17T16:12:15-05:00",
-    "usd": 12375,
-    "shares": 5000.0,
-    "price": 2.475,
-    "pct_added": 0.5,
-    "new_position": false,
-    "plan": false,
-    "issuer": "UNITED STATES ANTIMONY CORP",
-    "ticker": "UAMY",
-    "link": "https://www.sec.gov/Archives/edgar/data/101538/000110465926129060/0001104659-26-129060-index.htm"
-   },
-   {
     "acc": "0001104659-26-130328",
     "key": "0001399729",
     "owner": "Bardswich Lloyd",
@@ -182549,24 +181725,6 @@
    }
   ],
   "0001676163": [
-   {
-    "acc": "0001213900-26-121405",
-    "key": "0001570020",
-    "owner": "Sudhir Srivastava",
-    "role": "Chairman and CEO, Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-17T16:10:11-05:00",
-    "usd": 300000,
-    "shares": 100000.0,
-    "price": 3.0,
-    "pct_added": 0.1,
-    "new_position": false,
-    "plan": false,
-    "issuer": "SS Innovations International, Inc.",
-    "ticker": "SSII",
-    "link": "https://www.sec.gov/Archives/edgar/data/1676163/000121390026121405/0001213900-26-121405-index.htm"
-   },
    {
     "acc": "0001213900-26-123787",
     "key": "0002035070",
@@ -182788,26 +181946,6 @@
     "link": "https://www.sec.gov/Archives/edgar/data/1878313/000187831326000109/0001878313-26-000109-index.htm"
    }
   ],
-  "0001041514": [
-   {
-    "acc": "0001062993-26-006150",
-    "key": "0002040624",
-    "owner": "Smith Daniel Luke",
-    "role": "Group CFO, Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-17T16:05:35-05:00",
-    "usd": 24360,
-    "shares": 7000.0,
-    "price": 3.48,
-    "pct_added": 3.1,
-    "new_position": false,
-    "plan": false,
-    "issuer": "LESAKA TECHNOLOGIES INC",
-    "ticker": "LSAK",
-    "link": "https://www.sec.gov/Archives/edgar/data/1041514/000106299326006150/0001062993-26-006150-index.htm"
-   }
-  ],
   "0001966983": [
    {
     "acc": "0000912282-26-001535",
@@ -182848,24 +181986,6 @@
   ],
   "0001841330": [
    {
-    "acc": "0001104659-26-129251",
-    "key": "0002068530",
-    "owner": "Coastlands Capital LP",
-    "role": "10% owner",
-    "insider": false,
-    "d": "2026-11-17",
-    "filed": "2026-11-17T20:42:13-05:00",
-    "usd": 805944,
-    "shares": 1667514.0,
-    "price": 0.4833,
-    "pct_added": 43.5,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Pasithea Therapeutics Corp.",
-    "ticker": "KTTA",
-    "link": "https://www.sec.gov/Archives/edgar/data/1841330/000110465926129251/0001104659-26-129251-index.htm"
-   },
-   {
     "acc": "0001213900-26-130578",
     "key": "0001565536",
     "owner": "Schneiderman Daniel H",
@@ -182903,24 +182023,6 @@
    }
   ],
   "0001841761": [
-   {
-    "acc": "0001841761-26-000125",
-    "key": "0002157622",
-    "owner": "van den Bosch Flip",
-    "role": "Principal Financial Officer",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T18:18:44-05:00",
-    "usd": 4670,
-    "shares": 5500.0,
-    "price": 0.8491,
-    "pct_added": 6.7,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Grove Collaborative Holdings, Inc.",
-    "ticker": "GROV",
-    "link": "https://www.sec.gov/Archives/edgar/data/1841761/000184176126000125/0001841761-26-000125-index.htm"
-   },
    {
     "acc": "0001841761-26-000127",
     "key": "0001832413",
@@ -183013,96 +182115,6 @@
    }
   ],
   "0002094433": [
-   {
-    "acc": "0001193125-26-465843",
-    "key": "0001707712",
-    "owner": "Fleming Ned N III",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-17T18:49:25-05:00",
-    "usd": 238000,
-    "shares": 40000.0,
-    "price": 5.95,
-    "pct_added": null,
-    "new_position": true,
-    "plan": false,
-    "issuer": "Suncrete, Inc.",
-    "ticker": "RMIX",
-    "link": "https://www.sec.gov/Archives/edgar/data/2094433/000119312526465843/0001193125-26-465843-index.htm"
-   },
-   {
-    "acc": "0001193125-26-465839",
-    "key": "0002117324",
-    "owner": "Wentroth Thomas G.",
-    "role": "Chief Financial Officer",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-17T18:45:18-05:00",
-    "usd": 995,
-    "shares": 165.0,
-    "price": 6.03,
-    "pct_added": null,
-    "new_position": true,
-    "plan": false,
-    "issuer": "Suncrete, Inc.",
-    "ticker": "RMIX",
-    "link": "https://www.sec.gov/Archives/edgar/data/2094433/000119312526465839/0001193125-26-465839-index.htm"
-   },
-   {
-    "acc": "0001193125-26-467423",
-    "key": "0001739134",
-    "owner": "Matteson Mark R",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T19:18:07-05:00",
-    "usd": 55100,
-    "shares": 10000.0,
-    "price": 5.51,
-    "pct_added": null,
-    "new_position": true,
-    "plan": false,
-    "issuer": "Suncrete, Inc.",
-    "ticker": "RMIX",
-    "link": "https://www.sec.gov/Archives/edgar/data/2094433/000119312526467423/0001193125-26-467423-index.htm"
-   },
-   {
-    "acc": "0001193125-26-467421",
-    "key": "0002128204",
-    "owner": "Jones Mark Alan",
-    "role": "Chief Operating Officer",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T19:17:08-05:00",
-    "usd": 50064,
-    "shares": 8400.0,
-    "price": 5.96,
-    "pct_added": 0.9,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Suncrete, Inc.",
-    "ticker": "RMIX",
-    "link": "https://www.sec.gov/Archives/edgar/data/2094433/000119312526467421/0001193125-26-467421-index.htm"
-   },
-   {
-    "acc": "0001193125-26-467469",
-    "key": "0002115820",
-    "owner": "Johnston Bretton A.",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T20:17:44-05:00",
-    "usd": 11860,
-    "shares": 2000.0,
-    "price": 5.93,
-    "pct_added": null,
-    "new_position": true,
-    "plan": false,
-    "issuer": "Suncrete, Inc.",
-    "ticker": "RMIX",
-    "link": "https://www.sec.gov/Archives/edgar/data/2094433/000119312526467469/0001193125-26-467469-index.htm"
-   },
    {
     "acc": "0001193125-26-467461",
     "key": "0002124337",
@@ -183254,42 +182266,6 @@
   ],
   "0001562151": [
    {
-    "acc": "0001628280-26-074448",
-    "key": "0001568794",
-    "owner": "Cumming John D.",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-17T20:00:00-04:00",
-    "usd": 100676,
-    "shares": 26212.0,
-    "price": 3.8408,
-    "pct_added": 2.2,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Crimson Wine Group, Ltd",
-    "ticker": "CWGL",
-    "link": "https://www.sec.gov/Archives/edgar/data/1562151/000162828026074448/0001628280-26-074448-index.htm"
-   },
-   {
-    "acc": "0001628280-26-074450",
-    "key": "0000924255",
-    "owner": "STEINBERG JOSEPH S",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-17T20:00:00-04:00",
-    "usd": 100680,
-    "shares": 26213.0,
-    "price": 3.8408,
-    "pct_added": 2.1,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Crimson Wine Group, Ltd",
-    "ticker": "CWGL",
-    "link": "https://www.sec.gov/Archives/edgar/data/1562151/000162828026074450/0001628280-26-074450-index.htm"
-   },
-   {
     "acc": "0001628280-26-075443",
     "key": "0000924255",
     "owner": "STEINBERG JOSEPH S",
@@ -183396,26 +182372,6 @@
     "issuer": "Crimson Wine Group, Ltd",
     "ticker": "CWGL",
     "link": "https://www.sec.gov/Archives/edgar/data/1562151/000162828026078587/0001628280-26-078587-index.htm"
-   }
-  ],
-  "0002039072": [
-   {
-    "acc": "0001683168-26-008903",
-    "key": "0001599629",
-    "owner": "King Susan M",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-17T20:00:00-04:00",
-    "usd": 980,
-    "shares": 10000.0,
-    "price": 0.098,
-    "pct_added": 200.0,
-    "new_position": false,
-    "plan": false,
-    "issuer": "DAVION HEALTHCARE PLC",
-    "ticker": "DAVI",
-    "link": "https://www.sec.gov/Archives/edgar/data/2039072/000168316826008903/0001683168-26-008903-index.htm"
    }
   ],
   "0001089872": [
@@ -183583,24 +182539,6 @@
    }
   ],
   "0001495240": [
-   {
-    "acc": "0001566732-26-000002",
-    "key": "0001566732",
-    "owner": "Parrish Lewis",
-    "role": "Chief Financial Officer",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-17T20:00:00-04:00",
-    "usd": 6470,
-    "shares": 1000.0,
-    "price": 6.47,
-    "pct_added": 28.6,
-    "new_position": false,
-    "plan": false,
-    "issuer": "GLADSTONE LAND Corp",
-    "ticker": "LAND",
-    "link": "https://www.sec.gov/Archives/edgar/data/1495240/000156673226000002/0001566732-26-000002-index.htm"
-   },
    {
     "acc": "0002127991-26-000004",
     "key": "0002127991",
@@ -183786,24 +182724,6 @@
   ],
   "0001681348": [
    {
-    "acc": "0001493152-26-053023",
-    "key": "0001641024",
-    "owner": "Chin Kevin",
-    "role": "Chairman & CEO, Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T10:45:04-05:00",
-    "usd": 553910,
-    "shares": 287000.0,
-    "price": 1.93,
-    "pct_added": 9.3,
-    "new_position": false,
-    "plan": false,
-    "issuer": "VivoPower PLC",
-    "ticker": "VIVO",
-    "link": "https://www.sec.gov/Archives/edgar/data/1681348/000149315226053023/0001493152-26-053023-index.htm"
-   },
-   {
     "acc": "0001493152-26-054124",
     "key": "0001641024",
     "owner": "Chin Kevin",
@@ -183880,24 +182800,6 @@
   ],
   "0001411342": [
    {
-    "acc": "0001628280-26-074680",
-    "key": "0001474801",
-    "owner": "Penn Laurence",
-    "role": "CEO and President, Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T10:04:19-05:00",
-    "usd": 106540,
-    "shares": 10000.0,
-    "price": 10.654,
-    "pct_added": 9.5,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Ellington Financial Inc.",
-    "ticker": "EFC",
-    "link": "https://www.sec.gov/Archives/edgar/data/1411342/000162828026074680/0001628280-26-074680-index.htm"
-   },
-   {
     "acc": "0001628280-26-074987",
     "key": "0001474808",
     "owner": "Vranos Michael W",
@@ -183934,65 +182836,7 @@
     "link": "https://www.sec.gov/Archives/edgar/data/1411342/000162828026081470/0001628280-26-081470-index.htm"
    }
   ],
-  "0001464790": [
-   {
-    "acc": "0001213900-26-121662",
-    "key": "0001207269",
-    "owner": "RILEY BRYANT R",
-    "role": "Chairman and Co-CEO, Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T10:02:31-05:00",
-    "usd": 116767,
-    "shares": 38000.0,
-    "price": 3.0728,
-    "pct_added": null,
-    "new_position": false,
-    "plan": false,
-    "issuer": "BRC Group Holdings, Inc.",
-    "ticker": "RILY",
-    "link": "https://www.sec.gov/Archives/edgar/data/1464790/000121390026121662/0001213900-26-121662-index.htm"
-   }
-  ],
-  "0001738021": [
-   {
-    "acc": "0001171843-26-007547",
-    "key": "0001505148",
-    "owner": "Lerner Neil",
-    "role": "Chief Accounting Officer",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T08:33:15-05:00",
-    "usd": 5900,
-    "shares": 10000.0,
-    "price": 0.59,
-    "pct_added": 2.4,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Compass Therapeutics, Inc.",
-    "ticker": "CMPX",
-    "link": "https://www.sec.gov/Archives/edgar/data/1738021/000117184326007547/0001171843-26-007547-index.htm"
-   }
-  ],
   "0001998768": [
-   {
-    "acc": "0001213900-26-121626",
-    "key": "0002059487",
-    "owner": "Rice Amy F.",
-    "role": "President and COO",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T08:30:30-05:00",
-    "usd": 8568,
-    "shares": 3400.0,
-    "price": 2.52,
-    "pct_added": 10.0,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Proficient Auto Logistics, Inc",
-    "ticker": "PAL",
-    "link": "https://www.sec.gov/Archives/edgar/data/1998768/000121390026121626/0001213900-26-121626-index.htm"
-   },
    {
     "acc": "0001213900-26-122314",
     "key": "0001789756",
@@ -184088,24 +182932,6 @@
   ],
   "0001282648": [
    {
-    "acc": "0001327420-26-000004",
-    "key": "0001327420",
-    "owner": "ROGERS WILLIAM D",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T17:50:59-05:00",
-    "usd": 18192,
-    "shares": 30000.0,
-    "price": 0.6064,
-    "pct_added": 41.7,
-    "new_position": false,
-    "plan": false,
-    "issuer": "BATTALION OIL CORP",
-    "ticker": "BATL",
-    "link": "https://www.sec.gov/Archives/edgar/data/1282648/000132742026000004/0001327420-26-000004-index.htm"
-   },
-   {
     "acc": "0001545974-26-000003",
     "key": "0001545974",
     "owner": "Hinds Gregory S.",
@@ -184125,24 +182951,6 @@
    }
   ],
   "0001918080": [
-   {
-    "acc": "0001213900-26-121900",
-    "key": "0001951825",
-    "owner": "Whitten-Doolin Paula Beck",
-    "role": "GC and Corporate Secretary",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T17:24:10-05:00",
-    "usd": 860,
-    "shares": 400.0,
-    "price": 2.15,
-    "pct_added": 0.5,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Deep Isolation Nuclear, Inc.",
-    "ticker": "DBHL",
-    "link": "https://www.sec.gov/Archives/edgar/data/1918080/000121390026121900/0001213900-26-121900-index.htm"
-   },
    {
     "acc": "0001213900-26-122226",
     "key": "0002062355",
@@ -184164,24 +182972,6 @@
   ],
   "0001434728": [
    {
-    "acc": "0001628280-26-074877",
-    "key": "0001696663",
-    "owner": "Cohn Andrew M.",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T17:17:52-05:00",
-    "usd": 169910,
-    "shares": 24699.0,
-    "price": 6.8792,
-    "pct_added": 0.9,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Global Water Resources, Inc.",
-    "ticker": "GWRS",
-    "link": "https://www.sec.gov/Archives/edgar/data/1434728/000162828026074877/0001628280-26-074877-index.htm"
-   },
-   {
     "acc": "0001628280-26-081399",
     "key": "0001696663",
     "owner": "Cohn Andrew M.",
@@ -184198,26 +182988,6 @@
     "issuer": "Global Water Resources, Inc.",
     "ticker": "GWRS",
     "link": "https://www.sec.gov/Archives/edgar/data/1434728/000162828026081399/0001628280-26-081399-index.htm"
-   }
-  ],
-  "0001821175": [
-   {
-    "acc": "0001493152-26-053097",
-    "key": "0001888499",
-    "owner": "Beckley Stanley",
-    "role": "Chief Accounting Officer",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T17:00:30-05:00",
-    "usd": 9919,
-    "shares": 2624.0,
-    "price": 3.78,
-    "pct_added": 10.5,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Motorsport Games Inc.",
-    "ticker": "MSGM",
-    "link": "https://www.sec.gov/Archives/edgar/data/1821175/000149315226053097/0001493152-26-053097-index.htm"
    }
   ],
   "0001839530": [
@@ -184314,24 +183084,6 @@
   ],
   "0001196298": [
    {
-    "acc": "0000914190-26-000181",
-    "key": "0001179697",
-    "owner": "Amron Arthur H",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T16:57:06-05:00",
-    "usd": 22075,
-    "shares": 7500.0,
-    "price": 2.9433,
-    "pct_added": 4.6,
-    "new_position": false,
-    "plan": false,
-    "issuer": "NEPHROS INC",
-    "ticker": "NEPH",
-    "link": "https://www.sec.gov/Archives/edgar/data/1196298/000091419026000181/0000914190-26-000181-index.htm"
-   },
-   {
     "acc": "0000914190-26-000220",
     "key": "0001409510",
     "owner": "Doft David B.",
@@ -184370,24 +183122,6 @@
   ],
   "0000717538": [
    {
-    "acc": "0002045771-26-000010",
-    "key": "0002045771",
-    "owner": "White Daniel James",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T16:43:13-05:00",
-    "usd": 99837,
-    "shares": 2644.0,
-    "price": 37.76,
-    "pct_added": 31.2,
-    "new_position": false,
-    "plan": false,
-    "issuer": "ARROW FINANCIAL CORP",
-    "ticker": "AROW",
-    "link": "https://www.sec.gov/Archives/edgar/data/717538/000204577126000010/0002045771-26-000010-index.htm"
-   },
-   {
     "acc": "0001729837-26-000004",
     "key": "0001729837",
     "owner": "Wise Andrew J",
@@ -184425,24 +183159,6 @@
    }
   ],
   "0001287098": [
-   {
-    "acc": "0000905148-26-005032",
-    "key": "0001874571",
-    "owner": "Masoud Maher",
-    "role": "President and CEO, Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T16:38:12-05:00",
-    "usd": 120780,
-    "shares": 100000.0,
-    "price": 1.2078,
-    "pct_added": 21.1,
-    "new_position": false,
-    "plan": false,
-    "issuer": "MAXCYTE, INC.",
-    "ticker": "MXCT",
-    "link": "https://www.sec.gov/Archives/edgar/data/1287098/000090514826005032/0000905148-26-005032-index.htm"
-   },
    {
     "acc": "0000905148-26-005123",
     "key": "0002128046",
@@ -184484,24 +183200,6 @@
   ],
   "0001696556": [
    {
-    "acc": "0001623963-26-000003",
-    "key": "0001623963",
-    "owner": "Morris Scott James",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T16:24:05-05:00",
-    "usd": 100385,
-    "shares": 8500.0,
-    "price": 11.81,
-    "pct_added": 223.3,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Once Upon a Farm, PBC",
-    "ticker": "OFRM",
-    "link": "https://www.sec.gov/Archives/edgar/data/1696556/000162396326000003/0001623963-26-000003-index.htm"
-   },
-   {
     "acc": "0000905148-26-005096",
     "key": "0002083657",
     "owner": "Garner Jennifer Anne",
@@ -184539,24 +183237,6 @@
    }
   ],
   "0001069530": [
-   {
-    "acc": "0001437749-26-037712",
-    "key": "0001562371",
-    "owner": "Barry Richard",
-    "role": "President & CEO, Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-19T16:02:24-05:00",
-    "usd": 63804,
-    "shares": 132926.0,
-    "price": 0.48,
-    "pct_added": 7.5,
-    "new_position": false,
-    "plan": false,
-    "issuer": "FILANA THERAPEUTICS, INC.",
-    "ticker": "FLNA",
-    "link": "https://www.sec.gov/Archives/edgar/data/1069530/000143774926037712/0001437749-26-037712-index.htm"
-   },
    {
     "acc": "0001437749-26-037807",
     "key": "0002001911",
@@ -184722,81 +183402,7 @@
     "link": "https://www.sec.gov/Archives/edgar/data/1325964/000140025326000031/0001400253-26-000031-index.htm"
    }
   ],
-  "0001262104": [
-   {
-    "acc": "0001193125-26-467053",
-    "key": "0001955965",
-    "owner": "Flynn James P",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T16:00:05-05:00",
-    "usd": 21548,
-    "shares": 27450.0,
-    "price": 0.785,
-    "pct_added": 22.0,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Lite Strategy, Inc.",
-    "ticker": "LITS",
-    "link": "https://www.sec.gov/Archives/edgar/data/1262104/000119312526467053/0001193125-26-467053-index.htm"
-   }
-  ],
   "0001289340": [
-   {
-    "acc": "0001062993-26-006179",
-    "key": "0001023009",
-    "owner": "Isaac Paul J",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T15:37:22-05:00",
-    "usd": 10900,
-    "shares": 13300.0,
-    "price": 0.8195,
-    "pct_added": 0.5,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Stereotaxis, Inc.",
-    "ticker": "STXS",
-    "link": "https://www.sec.gov/Archives/edgar/data/1289340/000106299326006179/0001062993-26-006179-index.htm"
-   },
-   {
-    "acc": "0001493152-26-053131",
-    "key": "0001325119",
-    "owner": "Benfer David",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T21:45:04-05:00",
-    "usd": 24870,
-    "shares": 30000.0,
-    "price": 0.829,
-    "pct_added": 14.3,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Stereotaxis, Inc.",
-    "ticker": "STXS",
-    "link": "https://www.sec.gov/Archives/edgar/data/1289340/000149315226053131/0001493152-26-053131-index.htm"
-   },
-   {
-    "acc": "0001493152-26-053130",
-    "key": "0001685893",
-    "owner": "Menawat Arun Swarup",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T21:45:02-05:00",
-    "usd": 99984,
-    "shares": 121561.0,
-    "price": 0.8225,
-    "pct_added": 11.7,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Stereotaxis, Inc.",
-    "ticker": "STXS",
-    "link": "https://www.sec.gov/Archives/edgar/data/1289340/000149315226053130/0001493152-26-053130-index.htm"
-   },
    {
     "acc": "0001493152-26-054896",
     "key": "0001622164",
@@ -185000,26 +183606,6 @@
     "link": "https://www.sec.gov/Archives/edgar/data/1529113/000121390026131091/0001213900-26-131091-index.htm"
    }
   ],
-  "0000006176": [
-   {
-    "acc": "0001193125-26-466806",
-    "key": "0001012714",
-    "owner": "GERMAN MICHAEL I",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-18T20:00:00-04:00",
-    "usd": 9705,
-    "shares": 1624.0,
-    "price": 5.9759,
-    "pct_added": 0.7,
-    "new_position": false,
-    "plan": false,
-    "issuer": "AMPCO PITTSBURGH CORP",
-    "ticker": "AP",
-    "link": "https://www.sec.gov/Archives/edgar/data/6176/000119312526466806/0001193125-26-466806-index.htm"
-   }
-  ],
   "0000318833": [
    {
     "acc": "0001782810-26-000013",
@@ -185168,24 +183754,6 @@
     "issuer": "HMH Holding Inc",
     "ticker": "HMH",
     "link": "https://www.sec.gov/Archives/edgar/data/2021880/000162828026075039/0001628280-26-075039-index.htm"
-   },
-   {
-    "acc": "0001628280-26-075005",
-    "key": "0002035200",
-    "owner": "McGee Thomas W.",
-    "role": "Chief Financial Officer",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-19T11:56:08-05:00",
-    "usd": 1647972,
-    "shares": 140000.0,
-    "price": 11.7712,
-    "pct_added": 254.6,
-    "new_position": false,
-    "plan": false,
-    "issuer": "HMH Holding Inc",
-    "ticker": "HMH",
-    "link": "https://www.sec.gov/Archives/edgar/data/2021880/000162828026075005/0001628280-26-075005-index.htm"
    }
   ],
   "0000932781": [
@@ -185792,26 +184360,6 @@
     "link": "https://www.sec.gov/Archives/edgar/data/1437958/000101996626000012/0001019966-26-000012-index.htm"
    }
   ],
-  "0001502292": [
-   {
-    "acc": "0001193125-26-468062",
-    "key": "0002009117",
-    "owner": "Smith James Grant",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-19T11:41:25-05:00",
-    "usd": 7650,
-    "shares": 1700.0,
-    "price": 4.5,
-    "pct_added": 10.7,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Presurance Holdings, Inc.",
-    "ticker": "PRHI",
-    "link": "https://www.sec.gov/Archives/edgar/data/1502292/000119312526468062/0001193125-26-468062-index.htm"
-   }
-  ],
   "0001537435": [
    {
     "acc": "0001496259-26-000005",
@@ -185960,24 +184508,6 @@
   ],
   "0001019034": [
    {
-    "acc": "0001437749-26-037627",
-    "key": "0001246138",
-    "owner": "DEPASQUALE MICHAEL W",
-    "role": "Chief Executive Officer, Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-19T08:07:16-05:00",
-    "usd": 3793,
-    "shares": 1986.0,
-    "price": 1.91,
-    "pct_added": 18.4,
-    "new_position": false,
-    "plan": false,
-    "issuer": "BIO KEY INTERNATIONAL INC",
-    "ticker": "BKYI",
-    "link": "https://www.sec.gov/Archives/edgar/data/1019034/000143774926037627/0001437749-26-037627-index.htm"
-   },
-   {
     "acc": "0001437749-26-037980",
     "key": "0001246138",
     "owner": "DEPASQUALE MICHAEL W",
@@ -185997,42 +184527,6 @@
    }
   ],
   "0001502377": [
-   {
-    "acc": "0001193125-26-467841",
-    "key": "0001561025",
-    "owner": "Van Nieuwenhuyse Rick",
-    "role": "CEO, Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-19T08:00:03-05:00",
-    "usd": 101097,
-    "shares": 9258.0,
-    "price": 10.92,
-    "pct_added": 1.7,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Contango Silver & Gold Inc.",
-    "ticker": "CTGO",
-    "link": "https://www.sec.gov/Archives/edgar/data/1502377/000119312526467841/0001193125-26-467841-index.htm"
-   },
-   {
-    "acc": "0001193125-26-467775",
-    "key": "0001182585",
-    "owner": "JUNEAU JOHN B",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-19T07:00:03-05:00",
-    "usd": 198738,
-    "shares": 18300.0,
-    "price": 10.86,
-    "pct_added": 5.2,
-    "new_position": false,
-    "plan": false,
-    "issuer": "Contango Silver & Gold Inc.",
-    "ticker": "CTGO",
-    "link": "https://www.sec.gov/Archives/edgar/data/1502377/000119312526467775/0001193125-26-467775-index.htm"
-   },
    {
     "acc": "0001193125-26-469338",
     "key": "0001182585",
@@ -186346,26 +184840,6 @@
     "issuer": "Virtuix Holdings Inc.",
     "ticker": "VTIX",
     "link": "https://www.sec.gov/Archives/edgar/data/1606242/000121390026129129/0001213900-26-129129-index.htm"
-   }
-  ],
-  "0001575793": [
-   {
-    "acc": "0001225208-26-009078",
-    "key": "0001277307",
-    "owner": "ROBERSON DAVID EARLE",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-19T20:04:22-05:00",
-    "usd": 9540,
-    "shares": 1325.0,
-    "price": 7.2,
-    "pct_added": null,
-    "new_position": true,
-    "plan": false,
-    "issuer": "Energous Corp",
-    "ticker": "WATT",
-    "link": "https://www.sec.gov/Archives/edgar/data/1575793/000122520826009078/0001225208-26-009078-index.htm"
    }
   ],
   "0001855474": [
@@ -186948,24 +185422,6 @@
   ],
   "0001357459": [
    {
-    "acc": "0001493152-26-053267",
-    "key": "0001536555",
-    "owner": "Baltera Robert Jr.",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-19T16:28:07-05:00",
-    "usd": 50285,
-    "shares": 50000.0,
-    "price": 1.0057,
-    "pct_added": 10.8,
-    "new_position": false,
-    "plan": false,
-    "issuer": "PALISADE BIO, INC.",
-    "ticker": "PALI",
-    "link": "https://www.sec.gov/Archives/edgar/data/1357459/000149315226053267/0001493152-26-053267-index.htm"
-   },
-   {
     "acc": "0001493152-26-053769",
     "key": "0001620013",
     "owner": "Williams Donald Allen",
@@ -187059,24 +185515,6 @@
    }
   ],
   "0001851961": [
-   {
-    "acc": "0000929638-26-004380",
-    "key": "0002007757",
-    "owner": "Shin Hyunsoo",
-    "role": "Director",
-    "insider": true,
-    "d": "2026-11-17",
-    "filed": "2026-11-19T16:16:17-05:00",
-    "usd": 57500,
-    "shares": 50000.0,
-    "price": 1.15,
-    "pct_added": 6.0,
-    "new_position": false,
-    "plan": false,
-    "issuer": "GCT Semiconductor Holding, Inc.",
-    "ticker": "GCTS",
-    "link": "https://www.sec.gov/Archives/edgar/data/1851961/000092963826004380/0000929638-26-004380-index.htm"
-   },
    {
     "acc": "0000929638-26-004392",
     "key": "0002007757",
@@ -203622,256 +202060,6 @@
   ]
  },
  "seen4": {
-  "0000919574-26-008576": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-081032": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-081030": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-081028": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-081026": "2026-12-23T02:31:31.119295+00:00",
-  "0001510281-26-000569": "2026-12-23T02:31:31.119295+00:00",
-  "0002098873-26-000008": "2026-12-23T02:31:31.119295+00:00",
-  "0001510281-26-000568": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-081023": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-081022": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-081020": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-081015": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-081013": "2026-12-23T02:31:31.119295+00:00",
-  "0000908834-26-000633": "2026-12-23T02:31:31.119295+00:00",
-  "0001510281-26-000567": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-081008": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-081007": "2026-12-23T02:31:31.119295+00:00",
-  "0002051270-26-000015": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-507113": "2026-12-23T02:31:31.119295+00:00",
-  "0002067752-26-000004": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-507111": "2026-12-23T02:31:31.119295+00:00",
-  "0001510281-26-000566": "2026-12-23T02:31:31.119295+00:00",
-  "0001079973-26-001652": "2026-12-23T02:31:31.119295+00:00",
-  "0001510281-26-000565": "2026-12-23T02:31:31.119295+00:00",
-  "0002022654-26-000006": "2026-12-23T02:31:31.119295+00:00",
-  "0002023434-26-000002": "2026-12-23T02:31:31.119295+00:00",
-  "0001510281-26-000564": "2026-12-23T02:31:31.119295+00:00",
-  "0001571521-26-000007": "2026-12-23T02:31:31.119295+00:00",
-  "0002115578-26-000009": "2026-12-23T02:31:31.119295+00:00",
-  "0001034957-26-000101": "2026-12-23T02:31:31.119295+00:00",
-  "0001034957-26-000099": "2026-12-23T02:31:31.119295+00:00",
-  "0001510281-26-000563": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-507099": "2026-12-23T02:31:31.119295+00:00",
-  "0001231919-26-001772": "2026-12-23T02:31:31.119295+00:00",
-  "0001231919-26-001770": "2026-12-23T02:31:31.119295+00:00",
-  "0001034957-26-000097": "2026-12-23T02:31:31.119295+00:00",
-  "0001231919-26-001768": "2026-12-23T02:31:31.119295+00:00",
-  "0001231919-26-001766": "2026-12-23T02:31:31.119295+00:00",
-  "0001771961-26-000018": "2026-12-23T02:31:31.119295+00:00",
-  "0001258394-26-000024": "2026-12-23T02:31:31.119295+00:00",
-  "0001104659-26-140210": "2026-12-23T02:31:31.119295+00:00",
-  "0001104659-26-140209": "2026-12-23T02:31:31.119295+00:00",
-  "0001577526-26-000208": "2026-12-23T02:31:31.119295+00:00",
-  "0001050797-26-000172": "2026-12-23T02:31:31.119295+00:00",
-  "0001050797-26-000171": "2026-12-23T02:31:31.119295+00:00",
-  "0001104659-26-140207": "2026-12-23T02:31:31.119295+00:00",
-  "0001104659-26-140206": "2026-12-23T02:31:31.119295+00:00",
-  "0001437749-26-040617": "2026-12-23T02:31:31.119295+00:00",
-  "0001104659-26-140204": "2026-12-23T02:31:31.119295+00:00",
-  "0001160077-26-000016": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-507087": "2026-12-23T02:31:31.119295+00:00",
-  "0001140361-26-049287": "2026-12-23T02:31:31.119295+00:00",
-  "0002126704-26-000009": "2026-12-23T02:31:31.119295+00:00",
-  "0000919574-26-008574": "2026-12-23T02:31:31.119295+00:00",
-  "0002119764-26-000071": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-080994": "2026-12-23T02:31:31.119295+00:00",
-  "0001773152-26-000010": "2026-12-23T02:31:31.119295+00:00",
-  "0002163031-26-000007": "2026-12-23T02:31:31.119295+00:00",
-  "0001049521-26-000109": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-080993": "2026-12-23T02:31:31.119295+00:00",
-  "0000921895-26-003370": "2026-12-23T02:31:31.119295+00:00",
-  "0001917783-26-000009": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-080991": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-507069": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-080989": "2026-12-23T02:31:31.119295+00:00",
-  "0001214659-26-015732": "2026-12-23T02:31:31.119295+00:00",
-  "0001493152-26-057947": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-080987": "2026-12-23T02:31:31.119295+00:00",
-  "0001493152-26-057945": "2026-12-23T02:31:31.119295+00:00",
-  "0001474432-26-000121": "2026-12-23T02:31:31.119295+00:00",
-  "0001474432-26-000120": "2026-12-23T02:31:31.119295+00:00",
-  "0001474432-26-000119": "2026-12-23T02:31:31.119295+00:00",
-  "0001100682-26-000171": "2026-12-23T02:31:31.119295+00:00",
-  "0001474432-26-000118": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-507066": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-507065": "2026-12-23T02:31:31.119295+00:00",
-  "0001474432-26-000117": "2026-12-23T02:31:31.119295+00:00",
-  "0000950103-26-019691": "2026-12-23T02:31:31.119295+00:00",
-  "0002095575-26-000001": "2026-12-23T02:31:31.119295+00:00",
-  "0000950103-26-019690": "2026-12-23T02:31:31.119295+00:00",
-  "0001903739-26-000017": "2026-12-23T02:31:31.119295+00:00",
-  "0001654737-26-000016": "2026-12-23T02:31:31.119295+00:00",
-  "0001437749-26-040609": "2026-12-23T02:31:31.119295+00:00",
-  "0001437749-26-040608": "2026-12-23T02:31:31.119295+00:00",
-  "0001437749-26-040607": "2026-12-23T02:31:31.119295+00:00",
-  "0001398905-26-000025": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-080983": "2026-12-23T02:31:31.119295+00:00",
-  "0001838139-26-000045": "2026-12-23T02:31:31.119295+00:00",
-  "0001437749-26-040605": "2026-12-23T02:31:31.119295+00:00",
-  "0000897069-26-002068": "2026-12-23T02:31:31.119295+00:00",
-  "0000935703-26-000147": "2026-12-23T02:31:31.119295+00:00",
-  "0002070979-26-000343": "2026-12-23T02:31:31.119295+00:00",
-  "0000897069-26-002066": "2026-12-23T02:31:31.119295+00:00",
-  "0001654954-26-010797": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-507048": "2026-12-23T02:31:31.119295+00:00",
-  "0001733998-26-000169": "2026-12-23T02:31:31.119295+00:00",
-  "0001855767-26-000020": "2026-12-23T02:31:31.119295+00:00",
-  "0002170826-26-000004": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-507044": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-507043": "2026-12-23T02:31:31.119295+00:00",
-  "0001703634-26-000010": "2026-12-23T02:31:31.119295+00:00",
-  "0001859690-26-000209": "2026-12-23T02:31:31.119295+00:00",
-  "0001666120-26-000060": "2026-12-23T02:31:31.119295+00:00",
-  "0000794170-26-000156": "2026-12-23T02:31:31.119295+00:00",
-  "0001859690-26-000208": "2026-12-23T02:31:31.119295+00:00",
-  "0001666121-26-000045": "2026-12-23T02:31:31.119295+00:00",
-  "0000794170-26-000154": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-507032": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-080965": "2026-12-23T02:31:31.119295+00:00",
-  "0001859690-26-000207": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-080964": "2026-12-23T02:31:31.119295+00:00",
-  "0001801170-26-000329": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-507031": "2026-12-23T02:31:31.119295+00:00",
-  "0001801170-26-000328": "2026-12-23T02:31:31.119295+00:00",
-  "0001859690-26-000206": "2026-12-23T02:31:31.119295+00:00",
-  "0000794170-26-000152": "2026-12-23T02:31:31.119295+00:00",
-  "0001859690-26-000205": "2026-12-23T02:31:31.119295+00:00",
-  "0001493152-26-057933": "2026-12-23T02:31:31.119295+00:00",
-  "0000950103-26-019689": "2026-12-23T02:31:31.119295+00:00",
-  "0000794170-26-000150": "2026-12-23T02:31:31.119295+00:00",
-  "0000950103-26-019688": "2026-12-23T02:31:31.119295+00:00",
-  "0000950103-26-019687": "2026-12-23T02:31:31.119295+00:00",
-  "0001853943-26-000010": "2026-12-23T02:31:31.119295+00:00",
-  "0000950103-26-019686": "2026-12-23T02:31:31.119295+00:00",
-  "0000950103-26-019685": "2026-12-23T02:31:31.119295+00:00",
-  "0001262388-26-000025": "2026-12-23T02:31:31.119295+00:00",
-  "0001496862-26-000017": "2026-12-23T02:31:31.119295+00:00",
-  "0000059478-26-000131": "2026-12-23T02:31:31.119295+00:00",
-  "0001366868-26-000050": "2026-12-23T02:31:31.119295+00:00",
-  "0000950103-26-019684": "2026-12-23T02:31:31.119295+00:00",
-  "0000794170-26-000148": "2026-12-23T02:31:31.119295+00:00",
-  "0000059478-26-000129": "2026-12-23T02:31:31.119295+00:00",
-  "0001185829-26-000002": "2026-12-23T02:31:31.119295+00:00",
-  "0001287611-26-000010": "2026-12-23T02:31:31.119295+00:00",
-  "0001310215-26-000023": "2026-12-23T02:31:31.119295+00:00",
-  "0000794170-26-000146": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-080956": "2026-12-23T02:31:31.119295+00:00",
-  "0001065088-26-000267": "2026-12-23T02:31:31.119295+00:00",
-  "0000794170-26-000144": "2026-12-23T02:31:31.119295+00:00",
-  "0000919574-26-008572": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-507007": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-507006": "2026-12-23T02:31:31.119295+00:00",
-  "0000794170-26-000142": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-507001": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-080954": "2026-12-23T02:31:31.119295+00:00",
-  "0000794170-26-000140": "2026-12-23T02:31:31.119295+00:00",
-  "0001525221-26-000110": "2026-12-23T02:31:31.119295+00:00",
-  "0001861460-26-000013": "2026-12-23T02:31:31.119295+00:00",
-  "0001212449-26-000013": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-080951": "2026-12-23T02:31:31.119295+00:00",
-  "0000794170-26-000138": "2026-12-23T02:31:31.119295+00:00",
-  "0001254781-26-000041": "2026-12-23T02:31:31.119295+00:00",
-  "0001436655-26-000006": "2026-12-23T02:31:31.119295+00:00",
-  "0001814777-26-000032": "2026-12-23T02:31:31.119295+00:00",
-  "0002053652-26-000012": "2026-12-23T02:31:31.119295+00:00",
-  "0001400954-26-000019": "2026-12-23T02:31:31.119295+00:00",
-  "0000794170-26-000136": "2026-12-23T02:31:31.119295+00:00",
-  "0001974890-26-000007": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506985": "2026-12-23T02:31:31.119295+00:00",
-  "0001753539-26-000181": "2026-12-23T02:31:31.119295+00:00",
-  "0002043837-26-000012": "2026-12-23T02:31:31.119295+00:00",
-  "0001859449-26-000009": "2026-12-23T02:31:31.119295+00:00",
-  "0001349983-26-000021": "2026-12-23T02:31:31.119295+00:00",
-  "0001999371-26-028333": "2026-12-23T02:31:31.119295+00:00",
-  "0002143460-26-000007": "2026-12-23T02:31:31.119295+00:00",
-  "0001753926-26-002481": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506977": "2026-12-23T02:31:31.119295+00:00",
-  "0001692175-26-000020": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506976": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506975": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506983": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506974": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506982": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506973": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506981": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506971": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506980": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506972": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506970": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506979": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506978": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506969": "2026-12-23T02:31:31.119295+00:00",
-  "0000794170-26-000134": "2026-12-23T02:31:31.119295+00:00",
-  "0002010033-26-000010": "2026-12-23T02:31:31.119295+00:00",
-  "0001999371-26-028330": "2026-12-23T02:31:31.119295+00:00",
-  "0001288542-26-000010": "2026-12-23T02:31:31.119295+00:00",
-  "0001917246-26-000018": "2026-12-23T02:31:31.119295+00:00",
-  "0001594166-26-000013": "2026-12-23T02:31:31.119295+00:00",
-  "0000794170-26-000132": "2026-12-23T02:31:31.119295+00:00",
-  "0002044148-26-000011": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506960": "2026-12-23T02:31:31.119295+00:00",
-  "0001470831-26-001080": "2026-12-23T02:31:31.119295+00:00",
-  "0002099655-26-000010": "2026-12-23T02:31:31.119295+00:00",
-  "0001130464-26-000164": "2026-12-23T02:31:31.119295+00:00",
-  "0001130464-26-000163": "2026-12-23T02:31:31.119295+00:00",
-  "0001315758-26-000022": "2026-12-23T02:31:31.119295+00:00",
-  "0001130464-26-000162": "2026-12-23T02:31:31.119295+00:00",
-  "0001130464-26-000161": "2026-12-23T02:31:31.119295+00:00",
-  "0001130464-26-000160": "2026-12-23T02:31:31.119295+00:00",
-  "0001184681-26-000010": "2026-12-23T02:31:31.119295+00:00",
-  "0001130464-26-000159": "2026-12-23T02:31:31.119295+00:00",
-  "0001130464-26-000158": "2026-12-23T02:31:31.119295+00:00",
-  "0001130464-26-000157": "2026-12-23T02:31:31.119295+00:00",
-  "0001130464-26-000156": "2026-12-23T02:31:31.119295+00:00",
-  "0001130464-26-000155": "2026-12-23T02:31:31.119295+00:00",
-  "0001197020-26-000004": "2026-12-23T02:31:31.119295+00:00",
-  "0001575917-26-000012": "2026-12-23T02:31:31.119295+00:00",
-  "0001035422-26-000025": "2026-12-23T02:31:31.119295+00:00",
-  "0001754424-26-000005": "2026-12-23T02:31:31.119295+00:00",
-  "0002159306-26-000002": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506951": "2026-12-23T02:31:31.119295+00:00",
-  "0002045771-26-000012": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506949": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506948": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506947": "2026-12-23T02:31:31.119295+00:00",
-  "0001318830-26-000002": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506943": "2026-12-23T02:31:31.119295+00:00",
-  "0001031296-26-000150": "2026-12-23T02:31:31.119295+00:00",
-  "0001777676-26-000008": "2026-12-23T02:31:31.119295+00:00",
-  "0001654954-26-010795": "2026-12-23T02:31:31.119295+00:00",
-  "0002169121-26-000007": "2026-12-23T02:31:31.119295+00:00",
-  "0001768267-26-000050": "2026-12-23T02:31:31.119295+00:00",
-  "0001968932-26-000010": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506941": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506940": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506938": "2026-12-23T02:31:31.119295+00:00",
-  "0001740940-26-000008": "2026-12-23T02:31:31.119295+00:00",
-  "0001142618-26-000007": "2026-12-23T02:31:31.119295+00:00",
-  "0002170750-26-000004": "2026-12-23T02:31:31.119295+00:00",
-  "0002013086-26-000005": "2026-12-23T02:31:31.119295+00:00",
-  "0001620093-26-000013": "2026-12-23T02:31:31.119295+00:00",
-  "0001754045-26-000014": "2026-12-23T02:31:31.119295+00:00",
-  "0001476765-26-000098": "2026-12-23T02:31:31.119295+00:00",
-  "0001178913-26-005852": "2026-12-23T02:31:31.119295+00:00",
-  "0000858877-26-000222": "2026-12-23T02:31:31.119295+00:00",
-  "0001178913-26-005850": "2026-12-23T02:31:31.119295+00:00",
-  "0001240666-26-000008": "2026-12-23T02:31:31.119295+00:00",
-  "0001193125-26-506927": "2026-12-23T02:31:31.119295+00:00",
-  "0001754181-26-000015": "2026-12-23T02:31:31.119295+00:00",
-  "0001070235-26-000176": "2026-12-23T02:31:31.119295+00:00",
-  "0001654954-26-010792": "2026-12-23T02:31:31.119295+00:00",
-  "0001070235-26-000175": "2026-12-23T02:31:31.119295+00:00",
-  "0001070235-26-000174": "2026-12-23T02:31:31.119295+00:00",
-  "0001178913-26-005848": "2026-12-23T02:31:31.119295+00:00",
-  "0001070235-26-000173": "2026-12-23T02:31:31.119295+00:00",
-  "0001070235-26-000172": "2026-12-23T02:31:31.119295+00:00",
-  "0001683168-26-009741": "2026-12-23T02:31:31.119295+00:00",
-  "0001628280-26-080925": "2026-12-23T02:31:31.119295+00:00",
-  "0001688490-26-000009": "2026-12-23T02:31:31.119295+00:00",
-  "0001178913-26-005846": "2026-12-23T02:31:31.119295+00:00",
   "0002114118-26-000002": "2026-12-23T11:35:27.925831+00:00",
   "0001104659-26-140274": "2026-12-23T11:35:27.925831+00:00",
   "0001104659-26-140272": "2026-12-23T11:35:27.925831+00:00",
@@ -205644,7 +203832,6 @@
   "0001193125-26-516549": "2027-01-01T07:07:36.215792+00:00"
  },
  "f4_index": {
-  "2026-12-22": "done",
   "2026-12-23": "done",
   "2026-12-28": "done",
   "2026-12-30": "done",
@@ -208291,19 +206478,19 @@
    "cap": 2050718560.0,
    "kind": "Large buy",
    "n": 2,
-   "total": 3755576,
+   "total": 2427674,
    "people": [
     {
      "owner": "Casdin Partners Master Fund, L.P. + 7 related",
      "role": "Director",
      "insider": true,
-     "usd": 3755576,
-     "first": "2026-12-02",
+     "usd": 2427674,
+     "first": "2026-12-07",
      "plan": false,
      "pct_added": 4.4,
      "new_position": false,
      "link": "https://www.sec.gov/Archives/edgar/data/1162194/000091957426008421/0000919574-26-008421-index.htm",
-     "n": 3,
+     "n": 2,
      "last": "2026-12-09"
     }
    ],
@@ -209039,9 +207226,9 @@
      "last": "2026-12-17"
     }
    ],
-   "start": "2026-11-02",
+   "start": "2026-12-03",
    "link": "https://www.sec.gov/Archives/edgar/data/862831/000119312526501306/0001193125-26-501306-index.htm",
-   "updated": "2026-12-17T22:12:17.602538+00:00"
+   "updated": "2027-01-02T06:39:16.154198+00:00"
   },
   "0001853138": {
    "cik": "0001853138",
@@ -210101,35 +208288,22 @@
    "issuer": "American Bitcoin Corp.",
    "ticker": "ABTC",
    "cap": 358285751.07590103,
-   "kind": "Cluster",
+   "kind": "Large buy",
    "n": 2,
-   "total": 6426692,
+   "total": 2119018,
    "people": [
     {
      "owner": "Mateen Justin",
      "role": "Director",
      "insider": true,
-     "usd": 6157610,
-     "first": "2026-12-02",
+     "usd": 2119018,
+     "first": "2026-12-04",
      "plan": false,
-     "pct_added": 173.1,
+     "pct_added": 36.0,
      "new_position": false,
      "link": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526490050/0001193125-26-490050-index.htm",
-     "n": 2,
-     "last": "2026-12-04"
-    },
-    {
-     "owner": "Busch Richard",
-     "role": "Director",
-     "insider": true,
-     "usd": 269082,
-     "first": "2026-12-02",
-     "plan": false,
-     "pct_added": 36.5,
-     "new_position": false,
-     "link": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526487358/0001193125-26-487358-index.htm",
      "n": 1,
-     "last": "2026-12-02"
+     "last": "2026-12-04"
     }
    ],
    "start": "2026-12-02",
@@ -210449,7 +208623,7 @@
    "cap": 501254486.7412834,
    "kind": "Cluster",
    "n": 4,
-   "total": 1648989,
+   "total": 1552438,
    "people": [
     {
      "owner": "Fitzgerald Charles",
@@ -210476,19 +208650,6 @@
      "link": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026081327/0001628280-26-081327-index.htm",
      "n": 3,
      "last": "2026-12-28"
-    },
-    {
-     "owner": "Decker Mark Okey Jr",
-     "role": "CEO and President, Director",
-     "insider": true,
-     "usd": 96551,
-     "first": "2026-12-02",
-     "plan": false,
-     "pct_added": 4.0,
-     "new_position": false,
-     "link": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026077478/0001628280-26-077478-index.htm",
-     "n": 1,
-     "last": "2026-12-02"
     },
     {
      "owner": "Whitlock Matthew Fitzsimmons",
@@ -210596,19 +208757,19 @@
    "cap": 228932235.0,
    "kind": "Large buy",
    "n": 1,
-   "total": 1612068,
+   "total": 1462082,
    "people": [
     {
      "owner": "Yang Donghao",
      "role": "Chief Financial Officer, Director",
      "insider": true,
-     "usd": 1612068,
-     "first": "2026-12-02",
+     "usd": 1462082,
+     "first": "2026-12-04",
      "plan": false,
-     "pct_added": 14.4,
+     "pct_added": 13.0,
      "new_position": false,
      "link": "https://www.sec.gov/Archives/edgar/data/1819580/000119312526513915/0001193125-26-513915-index.htm",
-     "n": 10,
+     "n": 9,
      "last": "2026-12-29"
     }
    ],
@@ -210795,19 +208956,19 @@
    "cap": 13012730.851650238,
    "kind": "Large buy",
    "n": 1,
-   "total": 571001,
+   "total": 406001,
    "people": [
     {
      "owner": "Siokas Grigorios",
      "role": "Chief Executive Officer, Director",
      "insider": true,
-     "usd": 571001,
-     "first": "2026-12-02",
+     "usd": 406001,
+     "first": "2026-12-04",
      "plan": false,
-     "pct_added": 26.7,
+     "pct_added": 18.4,
      "new_position": false,
      "link": "https://www.sec.gov/Archives/edgar/data/1474167/000147793226007603/0001477932-26-007603-index.htm",
-     "n": 5,
+     "n": 4,
      "last": "2026-12-16"
     }
    ],
